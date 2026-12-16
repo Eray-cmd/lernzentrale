@@ -1,0 +1,1228 @@
+{
+"cards": [
+{
+"id": "AVR-01",
+"f": "AVR",
+"q": "Was ist ein Verwaltungsakt (VA)? Nenne die sechs Merkmale.",
+"a": "§ 35 Satz 1 VwVfG: Maßnahme, Behörde, auf dem Gebiet des öffentlichen Rechts, Regelung, Einzelfall, Außenwirkung.",
+"bild": "Ein VA ist wie ein Brief vom Amt, der für genau dich etwas verbindlich festlegt."
+},
+{
+"id": "AVR-02",
+"f": "AVR",
+"q": "Wo steht die Definition der Behörde?",
+"a": "§ 1 Abs. 2 VwVfG NRW. Im VwVfG des Bundes steht sie in § 1 Abs. 4. Auswendig lernen musst du sie nicht.",
+"bild": ""
+},
+{
+"id": "AVR-03",
+"f": "AVR",
+"q": "Wann ist eine Maßnahme dem öffentlichen Recht zuzuordnen?",
+"a": "Nach der modifizierten Subjektstheorie: Die Norm, auf die sich die Behörde stützt, berechtigt oder verpflichtet ausschließlich einen Hoheitsträger.",
+"bild": "Nur der Staat darf diesen Hebel ziehen, kein Bürger."
+},
+{
+"id": "AVR-04",
+"f": "AVR",
+"q": "Was bedeutet „Regelung“ beim VA?",
+"a": "Die Behörde will eine Rechtsfolge verbindlich setzen: Sie gebietet, verbietet, gestaltet oder stellt etwas fest. Ein Widerruf ist immer eine Regelung durch Rechtsgestaltung.",
+"bild": ""
+},
+{
+"id": "AVR-05",
+"f": "AVR",
+"q": "Ist eine Anhörung (§ 28 VwVfG) selbst ein VA?",
+"a": "Nein. Sie ist nur eine vorbereitende Maßnahme. Entschieden wird damit noch nichts.",
+"bild": ""
+},
+{
+"id": "AVR-06",
+"f": "AVR",
+"q": "Was ist eine Allgemeinverfügung? Nenne ein Beispiel.",
+"a": "§ 35 Satz 2 VwVfG: ein VA für einen bestimmten oder bestimmbaren Personenkreis. Beispiel: ein Verkehrszeichen wie das absolute Halteverbot.",
+"bild": "Ein Schild spricht zu allen, die in diese Straße kommen."
+},
+{
+"id": "AVR-07",
+"f": "AVR",
+"q": "Was bedeutet „Außenwirkung“?",
+"a": "Die Regelung wirkt nach außen auf eine Person außerhalb der Verwaltung. Rein interne Weisungen haben keine Außenwirkung.",
+"bild": ""
+},
+{
+"id": "AVR-08",
+"f": "AVR",
+"q": "Beamte bekommen …, Angestellte bekommen …?",
+"a": "Beamte bekommen Verwaltungsakte (z. B. die Ernennung), Angestellte bekommen Verträge (Arbeitsrecht).",
+"bild": ""
+},
+{
+"id": "AVR-09",
+"f": "AVR",
+"q": "Was ist der Unterschied zwischen Ermächtigungs-, Anspruchs- und Aufgabennorm?",
+"a": "Ermächtigungsnorm: erlaubt der Behörde einen Eingriff. Anspruchsnorm: gibt dem Bürger ein Recht auf etwas. Aufgabennorm: sagt nur, wofür die Behörde zuständig ist, und erlaubt keinen Eingriff.",
+"bild": ""
+},
+{
+"id": "AVR-10",
+"f": "AVR",
+"q": "Ist § 1 OBG NRW eine Ermächtigungsgrundlage?",
+"a": "Nein! § 1 OBG ist nur eine Aufgabennorm. Das ist die größte Klausurfalle.",
+"bild": ""
+},
+{
+"id": "AVR-11",
+"f": "AVR",
+"q": "Wann muss die Behörde anhören (§ 28 Abs. 1 VwVfG)?",
+"a": "Vor einem VA, der in Rechte eines Beteiligten eingreift. Beteiligter nach § 13, Eingriff in ein Grundrecht nennen, z. B. Art. 12 GG bei Gewerbe oder Gaststätte.",
+"bild": ""
+},
+{
+"id": "AVR-12",
+"f": "AVR",
+"q": "Wann darf die Anhörung entfallen? Nenne zwei Beispiele.",
+"a": "§ 28 Abs. 2 VwVfG, zum Beispiel bei Gefahr im Verzug oder bei einer Allgemeinverfügung, die öffentlich bekannt gegeben wird.",
+"bild": ""
+},
+{
+"id": "AVR-13",
+"f": "AVR",
+"q": "Wie lang muss die Frist zur Stellungnahme bei der Anhörung sein?",
+"a": "Angemessen. Bei Eile kann eine Woche reichen, oft gelten zwei Wochen. Der Betroffene muss nicht antworten, die Gelegenheit genügt.",
+"bild": ""
+},
+{
+"id": "AVR-14",
+"f": "AVR",
+"q": "Wann gilt ein Bescheid mit einfacher Post als bekannt gegeben?",
+"a": "Laut Dozent am vierten Tag nach Aufgabe zur Post (§ 41 Abs. 2 VwVfG). Samstag, Sonntag oder Feiertag spielen für die Bekanntgabe keine Rolle.",
+"bild": ""
+},
+{
+"id": "AVR-15",
+"f": "AVR",
+"q": "Fristende fällt auf einen Samstag. Was passiert?",
+"a": "Die Frist endet erst am nächsten Werktag. Das gilt nur für das Fristende, nicht für die Bekanntgabe.",
+"bild": ""
+},
+{
+"id": "AVR-16",
+"f": "AVR",
+"q": "Was regeln §§ 20 und 21 VwVfG?",
+"a": "§ 20: ausgeschlossene Personen, z. B. Angehörige eines Beteiligten dürfen nicht mitwirken. § 21: Besorgnis der Befangenheit.",
+"bild": ""
+},
+{
+"id": "AVR-17",
+"f": "AVR",
+"q": "Was verlangt § 39 VwVfG?",
+"a": "Eine Begründung: die wesentlichen tatsächlichen und rechtlichen Gründe. Bei Ermessen auch, warum so entschieden wurde.",
+"bild": ""
+},
+{
+"id": "AVR-18",
+"f": "AVR",
+"q": "Was sagt § 46 VwVfG?",
+"a": "Form- und Verfahrensfehler sind unbeachtlich, wenn offensichtlich ist, dass sie die Entscheidung nicht beeinflusst haben. Merksatz: „Jeder andere hätte genauso entschieden.“",
+"bild": ""
+},
+{
+"id": "AVR-19",
+"f": "AVR",
+"q": "Tatbestand und Rechtsfolge: Was ist was?",
+"a": "Jede Norm ist ein Wenn-dann-Satz. Wenn die Voraussetzungen vorliegen (Tatbestand), dann tritt die Rechtsfolge ein.",
+"bild": "Wenn es regnet (Tatbestand), dann nimmst du den Schirm (Rechtsfolge)."
+},
+{
+"id": "AVR-20",
+"f": "AVR",
+"q": "Wo stehen unbestimmte Rechtsbegriffe, wo steht das Ermessen?",
+"a": "Unbestimmte Rechtsbegriffe (z. B. „unzuverlässig“) stehen im Tatbestand. Ermessen steht in der Rechtsfolge.",
+"bild": ""
+},
+{
+"id": "AVR-21",
+"f": "AVR",
+"q": "„Muss“, „soll“, „kann“: Was bedeuten sie?",
+"a": "Muss oder ist zu: gebunden, kein Ermessen. Soll: in der Regel so, Ausnahme im atypischen Fall. Kann oder darf: Ermessen.",
+"bild": ""
+},
+{
+"id": "AVR-22",
+"f": "AVR",
+"q": "Was prüfst du bei einer gebundenen Entscheidung nicht?",
+"a": "Kein Ermessen und keine Verhältnismäßigkeit. Liegt der Tatbestand vor, muss die Behörde so handeln.",
+"bild": ""
+},
+{
+"id": "AVR-23",
+"f": "AVR",
+"q": "Entschließungs- und Auswahlermessen: Was ist der Unterschied?",
+"a": "Entschließungsermessen: ob die Behörde handelt. Auswahlermessen: wie (welches Mittel) und gegen wen.",
+"bild": ""
+},
+{
+"id": "AVR-24",
+"f": "AVR",
+"q": "Was verlangt § 40 VwVfG?",
+"a": "Die Behörde muss ihr Ermessen entsprechend dem Zweck der Ermächtigung ausüben und die gesetzlichen Grenzen einhalten: pflichtgemäßes Ermessen.",
+"bild": ""
+},
+{
+"id": "AVR-25",
+"f": "AVR",
+"q": "Die drei Ermessensfehler?",
+"a": "Ermessensnichtgebrauch, Ermessensüberschreitung, Ermessensfehlgebrauch.",
+"bild": "Der Rahmen ist eine Blase: nicht benutzt, aus der Blase raus, aus falschen Gründen benutzt."
+},
+{
+"id": "AVR-26",
+"f": "AVR",
+"q": "Woran erkennst du Ermessensnichtgebrauch?",
+"a": "Die Behörde sagt „zwingend“, „muss“ oder „haben wir schon immer so gemacht“, obwohl das Gesetz „kann“ sagt.",
+"bild": ""
+},
+{
+"id": "AVR-27",
+"f": "AVR",
+"q": "Gebührenrahmen 20 bis 100 €, die Behörde nimmt 10 €. Welcher Fehler?",
+"a": "Ermessensüberschreitung! Alles außerhalb des Rahmens ist Überschreitung, auch zu wenig. Nicht „Unterschreitung“ schreiben.",
+"bild": ""
+},
+{
+"id": "AVR-28",
+"f": "AVR",
+"q": "Woran erkennst du Ermessensfehlgebrauch?",
+"a": "Zweckfremde Motive: Sympathie, Feindschaft, VIP-Behandlung, persönliche Vorteile.",
+"bild": ""
+},
+{
+"id": "AVR-29",
+"f": "AVR",
+"q": "Die drei Stufen der Verhältnismäßigkeit?",
+"a": "Geeignet (fördert das Ziel), erforderlich (kein milderes, gleich wirksames Mittel), angemessen (Nutzen und Belastung stehen im Verhältnis).",
+"bild": ""
+},
+{
+"id": "AVR-30",
+"f": "AVR",
+"q": "Was ist eine Ermessensreduzierung auf null?",
+"a": "Das Gesetz sagt „kann“, aber wegen großer Gefahr für wichtige Rechtsgüter wie Leben oder Gesundheit bleibt nur eine richtige Entscheidung. Die Behörde muss handeln.",
+"bild": ""
+},
+{
+"id": "AVR-31",
+"f": "AVR",
+"q": "Wirt verstößt nach vielen Jahren zum ersten Mal. Sofort Erlaubnis widerrufen?",
+"a": "In der Regel nein. Erst mildere Mittel wie ein Hinweis, die Anhörung oder ein Bußgeld. Das folgt aus der Verhältnismäßigkeit.",
+"bild": ""
+},
+{
+"id": "AVR-32",
+"f": "AVR",
+"q": "Was sagt die Normenpyramide?",
+"a": "Grundgesetz, dann formelles Gesetz, dann Rechtsverordnung, dann Satzung. Unten darf nicht gegen oben verstoßen. Bundesrecht bricht Landesrecht, EU-Recht hat Anwendungsvorrang.",
+"bild": ""
+},
+{
+"id": "AVR-33",
+"f": "AVR",
+"q": "Was sagt Art. 20 Abs. 3 GG für die Verwaltung?",
+"a": "Die Verwaltung ist an Gesetz und Recht gebunden. Vorbehalt des Gesetzes: kein Eingriff ohne Gesetz.",
+"bild": ""
+},
+{
+"id": "AVR-34",
+"f": "AVR",
+"q": "Was ist die erste Aufgabe der AVR-Klausur laut Dozent?",
+"a": "Gutachtlich prüfen, ob ein Verwaltungsakt vorliegt, z. B. beim Widerruf einer Gaststättenerlaubnis oder einer Gewerbeuntersagung. Höchstens 50 Minuten einplanen.",
+"bild": ""
+},
+{
+"id": "AVR-35",
+"f": "AVR",
+"q": "Musst du „NRW“ hinter VwVfG schreiben?",
+"a": "Nein, „VwVfG“ reicht. Das spart in der Klausur Zeit.",
+"bild": ""
+},
+{
+"id": "AVR-36",
+"f": "AVR",
+"q": "Was sind Nebenbestimmungen (§ 36 VwVfG)?",
+"a": "Zusätze zur Hauptregelung eines VA, z. B. zu einer Genehmigung: Befristung, Bedingung, Widerrufsvorbehalt, Auflage. Laut Dozent beliebte Zusatzaufgabe.",
+"bild": ""
+},
+{
+"id": "KFM-01",
+"f": "KFM",
+"q": "Was ist Doppik?",
+"a": "Doppelte Buchführung in Konten: Jeder Vorfall wird auf zwei Konten gebucht, Soll an Haben.",
+"bild": ""
+},
+{
+"id": "KFM-02",
+"f": "KFM",
+"q": "Welche Kontenklassen gibt es (erste Ziffer)?",
+"a": "0 und 1 Aktiva, 2 und 3 Passiva, 4 Ertrag, 5 Aufwand, 6 Einzahlung, 7 Auszahlung.",
+"bild": "0-1 hab ich, 2-3 schulde ich, 4 rein, 5 raus, 6 Geld rein, 7 Geld raus."
+},
+{
+"id": "KFM-03",
+"f": "KFM",
+"q": "Was ist die Grundformel der Bilanz?",
+"a": "Vermögen minus Schulden = Eigenkapital (Reinvermögen). Beide Seiten sind immer gleich groß.",
+"bild": ""
+},
+{
+"id": "KFM-04",
+"f": "KFM",
+"q": "Inventur, Inventar, Bilanz: Was ist was?",
+"a": "Inventur: alles zählen und bewerten. Inventar: die Liste davon. Bilanz: die kurze Übersicht, links Vermögen, rechts Kapital.",
+"bild": ""
+},
+{
+"id": "KFM-05",
+"f": "KFM",
+"q": "Das Drei-Komponenten-System?",
+"a": "Ergebnisrechnung (Erträge und Aufwand), Finanzrechnung (Einzahlungen und Auszahlungen), Bilanz (Vermögen und Kapital).",
+"bild": ""
+},
+{
+"id": "KFM-06",
+"f": "KFM",
+"q": "Aufwand und Auszahlung: Was ist der Unterschied?",
+"a": "Aufwand ist Werteverbrauch (Ergebnisrechnung). Auszahlung ist Geld, das abfließt (Finanzrechnung). Abschreibung ist Aufwand ohne Auszahlung.",
+"bild": ""
+},
+{
+"id": "KFM-07",
+"f": "KFM",
+"q": "Woran erkennst du sofort, ob die Finanzrechnung betroffen ist?",
+"a": "Steht Konto 18 (liquide Mittel) im Buchungssatz, ist Geld geflossen. Kein 18 heißt Strich in der Finanzrechnung.",
+"bild": ""
+},
+{
+"id": "KFM-08",
+"f": "KFM",
+"q": "Was ist der „Plus-20-Trick“?",
+"a": "Steht Aufwand oder Ertrag zusammen mit Konto 18 im Satz, rechnest du vorne plus 2 für das Finanzkonto: 50 wird 70, 41 wird 61, 52 wird 72.",
+"bild": ""
+},
+{
+"id": "KFM-09",
+"f": "KFM",
+"q": "Liquide Mittel (18) stehen im Haben. Einzahlung oder Auszahlung?",
+"a": "Auszahlung (Konto 7x). Im Soll wäre es eine Einzahlung (6x).",
+"bild": ""
+},
+{
+"id": "KFM-10",
+"f": "KFM",
+"q": "Wann klappt der Plus-20-Trick nicht?",
+"a": "Wenn kein Aufwand oder Ertrag im Satz steht: Investitions- oder Finanzierungstätigkeit. Oder wenn vorher eine Forderung oder Verbindlichkeit gebucht wurde.",
+"bild": ""
+},
+{
+"id": "KFM-11",
+"f": "KFM",
+"q": "Welche Konten sind Investitions-, welche Finanzierungstätigkeit?",
+"a": "Investition: 68 Einzahlung, 78 Auszahlung. Finanzierung (Kredite): 69 Einzahlung, 79 Auszahlung.",
+"bild": ""
+},
+{
+"id": "KFM-12",
+"f": "KFM",
+"q": "Fahrzeug bar gekauft. Buchungssatz?",
+"a": "07 an 18. Ergebnisrechnung: nichts. Finanzrechnung: Investitionsauszahlung.",
+"bild": ""
+},
+{
+"id": "KFM-13",
+"f": "KFM",
+"q": "Abschreibung auf ein Fahrzeug. Buchungssatz?",
+"a": "57 an 07. Aufwand in der Ergebnisrechnung, in der Finanzrechnung ein Strich.",
+"bild": ""
+},
+{
+"id": "KFM-14",
+"f": "KFM",
+"q": "Wie rechnest du die AfA (Abschreibung) pro Jahr?",
+"a": "Anschaffungskosten geteilt durch Nutzungsdauer. Im ersten Jahr nur anteilig: ÷ 12 × Monate, der Anschaffungsmonat zählt voll.",
+"bild": ""
+},
+{
+"id": "KFM-15",
+"f": "KFM",
+"q": "Auto für 20.000 €, Nutzungsdauer 4 Jahre, gekauft im Oktober. AfA im ersten Jahr?",
+"a": "20.000 ÷ 4 = 5.000 € pro Jahr. ÷ 12 × 3 Monate (Okt, Nov, Dez) = 1.250 €.",
+"bild": ""
+},
+{
+"id": "KFM-16",
+"f": "KFM",
+"q": "Was ist ein Sonderposten?",
+"a": "Ein Zuschuss für eine Investition, z. B. vom Land. Er wird über die Nutzungsdauer aufgelöst, genau wie der Gegenstand abgeschrieben wird.",
+"bild": "Der Sonderposten hat das gleiche Schicksal wie der Gegenstand."
+},
+{
+"id": "KFM-17",
+"f": "KFM",
+"q": "Investitionszuschuss erhalten und Sonderposten auflösen. Buchungssätze?",
+"a": "Erhalten: 18 an 23. Auflösen: 23 an 41 (Ertrag, kein Geld fließt).",
+"bild": ""
+},
+{
+"id": "KFM-18",
+"f": "KFM",
+"q": "Was sind geringwertige Wirtschaftsgüter (GWG)?",
+"a": "Gegenstände unter 800 €. Sie werden sofort als Aufwand gebucht statt über Jahre abgeschrieben.",
+"bild": ""
+},
+{
+"id": "KFM-19",
+"f": "KFM",
+"q": "Was ist eine Rückstellung?",
+"a": "Aufwand jetzt, Zahlung später. Die Kommune weiß, dass Kosten kommen, aber nicht genau wann oder wie hoch.",
+"bild": "Ein Sparschwein für eine Rechnung, die sicher kommt."
+},
+{
+"id": "KFM-20",
+"f": "KFM",
+"q": "Die drei Schritte einer Rückstellung?",
+"a": "1. Bilden: Aufwand an Rückstellung. 2. Nutzen: Rückstellung an Aufwand (höchstens bis zur Höhe der Rückstellung). 3. Rest auflösen: Rückstellung an 45 (Ertrag), nur wenn die Maßnahme abgeschlossen ist.",
+"bild": ""
+},
+{
+"id": "KFM-21",
+"f": "KFM",
+"q": "Welche Konten für welche Rückstellung?",
+"a": "25 Pensionen, 26 Deponien und Altlasten, 27 Instandhaltung, 28 sonstige (z. B. Urlaub, Überstunden, Prozesskosten).",
+"bild": ""
+},
+{
+"id": "KFM-22",
+"f": "KFM",
+"q": "Instandhaltungsrückstellung bilden. Buchungssatz?",
+"a": "52 an 27. Aufwand, kein Geld fließt.",
+"bild": ""
+},
+{
+"id": "KFM-23",
+"f": "KFM",
+"q": "Rückstellung 20.000 €, Rechnung kommt über 21.000 €. Wie viel nutzt du?",
+"a": "Nur 20.000 € (27 an 52). Die Rückstellung ist das Limit. Die restlichen 1.000 € bleiben Aufwand.",
+"bild": ""
+},
+{
+"id": "KFM-24",
+"f": "KFM",
+"q": "Was ist eine Zuschreibung? Konto?",
+"a": "Ein Gegenstand wird wieder mehr wert, z. B. Aktien oder ein Gebäude, das doch nicht abgerissen wird. Immer Konto 45 im Haben: 03 bzw. 11 an 45.",
+"bild": ""
+},
+{
+"id": "KFM-25",
+"f": "KFM",
+"q": "Kredit für eine Investition aufgenommen. Buchungssatz?",
+"a": "18 an 32. Für die Liquidität (Kassenkredit) wäre es 18 an 33. Finanzrechnung: Finanzierungseinzahlung.",
+"bild": ""
+},
+{
+"id": "KFM-26",
+"f": "KFM",
+"q": "Zeilen der Finanzrechnung bei Krediten?",
+"a": "33 und 34: Kredit aufnehmen (Einzahlung). 35 und 36: tilgen (Auszahlung). Investitionskredit ist die niedrigere Nummer, Liquiditätskredit die höhere.",
+"bild": ""
+},
+{
+"id": "KFM-27",
+"f": "KFM",
+"q": "Was ist Rechnungsabgrenzung?",
+"a": "Eine Zahlung gehört zeitlich in ein anderes Jahr. Beispiel: Versicherung im Dezember für das nächste Jahr bezahlt. Der Aufwand gehört ins neue Jahr.",
+"bild": ""
+},
+{
+"id": "KFM-28",
+"f": "KFM",
+"q": "Kauf von Anlagevermögen und Abschreibung: In welchen Plan?",
+"a": "Kauf: Finanzplan (Investition). Abschreibung: Ergebnisplan (Aufwand).",
+"bild": ""
+},
+{
+"id": "KFM-29",
+"f": "KFM",
+"q": "Wann ist der Haushalt ausgeglichen (§ 75 Abs. 2 GO)?",
+"a": "Wenn die Erträge die Aufwendungen erreichen oder übersteigen (Satz 2, originär). Oder wenn ein Fehlbetrag durch die Ausgleichsrücklage gedeckt wird (Satz 3, fiktiv).",
+"bild": ""
+},
+{
+"id": "KFM-30",
+"f": "KFM",
+"q": "Fehlbetrag 3,2 Mio. €, Ausgleichsrücklage 1,5 Mio. €. Haushaltsausgleich?",
+"a": "Nein. 1,5 Mio. € kommen aus der Ausgleichsrücklage, 1,7 Mio. € aus der allgemeinen Rücklage. Kein Haushaltsausgleich.",
+"bild": "Die Ausgleichsrücklage ist das Portemonnaie in der Schublade."
+},
+{
+"id": "KFM-31",
+"f": "KFM",
+"q": "Wann besteht eine Anzeigepflicht (laut Dozent § 75 Abs. 5 GO)?",
+"a": "Wenn das Ist schlechter ist als geplant und dabei ein Minus herauskommt: Plan Überschuss, Ist Minus; oder Plan Fehlbetrag, Ist noch schlechter.",
+"bild": ""
+},
+{
+"id": "KFM-32",
+"f": "KFM",
+"q": "Hat ein Verein Anspruch auf Geld, nur weil er im Haushaltsplan steht?",
+"a": "Nein. § 79 Abs. 4 GO: Durch den Haushaltsplan entstehen keine Ansprüche oder Verbindlichkeiten gegenüber Dritten.",
+"bild": ""
+},
+{
+"id": "KFM-33",
+"f": "KFM",
+"q": "Kommune und Privatwirtschaft: Was ist das Ziel?",
+"a": "Kommune: Aufgaben erfüllen, sparsam (Minimalprinzip). Privatwirtschaft: Gewinn.",
+"bild": ""
+},
+{
+"id": "KFM-34",
+"f": "KFM",
+"q": "Wie viel der KFM-Klausur sind Buchungssätze?",
+"a": "Ungefähr 40 %. Wer Buchungssätze sicher kann, hat schon fast bestanden.",
+"bild": ""
+},
+{
+"id": "KR-01",
+"f": "KR",
+"q": "Woher hat die Gemeinde das Recht, sich selbst zu verwalten?",
+"a": "Art. 28 Abs. 2 Satz 1 GG, Art. 78 Landesverfassung NRW, §§ 1, 2 GO: Sie darf alle örtlichen Angelegenheiten selbst regeln.",
+"bild": ""
+},
+{
+"id": "KR-02",
+"f": "KR",
+"q": "Welche zwei Organe hat die Gemeinde?",
+"a": "Den Rat (das „Parlament“ der Gemeinde) und den Bürgermeister (Chef der Verwaltung).",
+"bild": ""
+},
+{
+"id": "KR-03",
+"f": "KR",
+"q": "Ist der Bürgermeister Ratsmitglied?",
+"a": "Ja, kraft Gesetzes (§ 40 Abs. 2 Satz 2 GO). Er leitet die Ratssitzung und hat eine Stimme.",
+"bild": ""
+},
+{
+"id": "KR-04",
+"f": "KR",
+"q": "Was regelt § 41 GO?",
+"a": "Den abschließenden Zuständigkeitskatalog des Rates, z. B. Buchstabe f Satzungen, l Veräußerung von Vermögen, m öffentliche Einrichtungen.",
+"bild": ""
+},
+{
+"id": "KR-05",
+"f": "KR",
+"q": "Wann ist der Rat beschlussfähig (§ 49 GO)?",
+"a": "Wenn mehr als die Hälfte der gesetzlichen Mitglieder anwesend ist. Satz 2: Er gilt als beschlussfähig, solange die Beschlussunfähigkeit nicht festgestellt ist.",
+"bild": ""
+},
+{
+"id": "KR-06",
+"f": "KR",
+"q": "Wie wird abgestimmt (§ 50 GO)?",
+"a": "Mit Stimmenmehrheit. Enthaltungen zählen nicht. Bei Stimmengleichheit ist der Antrag abgelehnt.",
+"bild": ""
+},
+{
+"id": "KR-07",
+"f": "KR",
+"q": "Mit welcher Mehrheit wird die Hauptsatzung beschlossen?",
+"a": "Mit der Mehrheit der gesetzlichen Mitgliederzahl (§ 7 Abs. 3 Satz 3 GO). Achtung: nicht § 49 Abs. 1 Satz 2.",
+"bild": ""
+},
+{
+"id": "KR-08",
+"f": "KR",
+"q": "Satzung oder Verordnung: Was braucht eine Extra-Erlaubnis?",
+"a": "Die Verordnung braucht eine besondere Ermächtigung (z. B. § 27 Abs. 1 OBG). Die Satzung nicht, sie stützt sich auf die Generalklausel § 7 GO.",
+"bild": ""
+},
+{
+"id": "KR-09",
+"f": "KR",
+"q": "Was sind die vier Rechte aus dem freien Mandat (§ 43 Abs. 1 GO)?",
+"a": "Mitwirkung, Information, Störungsbeseitigung, Gleichbehandlung. Immer alle vier nennen!",
+"bild": ""
+},
+{
+"id": "KR-10",
+"f": "KR",
+"q": "Gibt es Fraktionszwang?",
+"a": "Nein. Ratsmitglieder sind nur ihrem Gewissen verpflichtet und an Aufträge nicht gebunden (§ 43 Abs. 1 GO). Fraktionsdisziplin gibt es tatsächlich, verbindlich ist sie rechtlich nicht.",
+"bild": ""
+},
+{
+"id": "KR-11",
+"f": "KR",
+"q": "Widerspruch und Beanstandung (§ 54 GO): Was ist der Unterschied?",
+"a": "Widerspruch (Abs. 1): Der Bürgermeister kann widersprechen, wenn er das Wohl der Gemeinde gefährdet sieht. Beanstandung (Abs. 2): Bei rechtswidrigen Beschlüssen muss er beanstanden. Beides hat aufschiebende Wirkung.",
+"bild": "Kann widersprechen, muss beanstanden."
+},
+{
+"id": "KR-12",
+"f": "KR",
+"q": "Was darf die Aufsichtsbehörde nach § 122 GO?",
+"a": "Beschlüsse des Rates beanstanden und aufheben.",
+"bild": ""
+},
+{
+"id": "KR-13",
+"f": "KR",
+"q": "Die Prüfung der Befangenheit (§ 31 GO) in Kurzform?",
+"a": "Persönlicher Anwendungsbereich, maßgeblicher Personenkreis, möglicher Vor- oder Nachteil, unmittelbar, dann Ausnahmen nach Abs. 3 prüfen.",
+"bild": "Person + Vorteil oder Nachteil + unmittelbar, dann Ausnahme."
+},
+{
+"id": "KR-14",
+"f": "KR",
+"q": "Wann ist ein Vor- oder Nachteil unmittelbar?",
+"a": "Wenn kein wesentlicher Zwischenschritt mehr nötig ist. Fehlt z. B. noch das Vergabeverfahren, ist es nicht unmittelbar.",
+"bild": ""
+},
+{
+"id": "KR-15",
+"f": "KR",
+"q": "Wer ist „Betreffender“ in § 31 Abs. 2 GO?",
+"a": "Nach herrschender Meinung nur das Ratsmitglied selbst, nicht seine Angehörigen.",
+"bild": ""
+},
+{
+"id": "KR-16",
+"f": "KR",
+"q": "Wer gehört zu den Angehörigen (§ 31 Abs. 5 GO)?",
+"a": "Unter anderem Ehegatten und Lebenspartner, Verwandte in gerader Linie und Geschwister.",
+"bild": ""
+},
+{
+"id": "KR-17",
+"f": "KR",
+"q": "Eine neue Steuer trifft alle Hauseigentümer, auch ein Ratsmitglied. Befangen?",
+"a": "Nein. Gruppeninteresse: § 31 Abs. 3 Nr. 1 GO. Er ist nur als Teil einer Gruppe betroffen.",
+"bild": ""
+},
+{
+"id": "KR-18",
+"f": "KR",
+"q": "Ratsmitglied A wird zum Beigeordneten gewählt. Darf seine Ehefrau im Rat mitstimmen?",
+"a": "Ja. Zwischenergebnis ist zwar ein Mitwirkungsverbot, aber die Ausnahme § 31 Abs. 3 Nr. 3 GO (Wahlen nach § 71) greift. A selbst darf nicht mitstimmen, denn er steht selbst zur Wahl.",
+"bild": ""
+},
+{
+"id": "KR-19",
+"f": "KR",
+"q": "Was muss ein befangenes Ratsmitglied tun (§ 31 Abs. 4 GO)?",
+"a": "Die Befangenheit anzeigen und den Sitzungsraum verlassen. Bei einer öffentlichen Sitzung darf es sich im Zuschauerbereich aufhalten.",
+"bild": ""
+},
+{
+"id": "KR-20",
+"f": "KR",
+"q": "Ein Befangener hat mitgestimmt. Ist der Beschluss rechtswidrig?",
+"a": "Nur wenn seine Stimme entscheidend für das Ergebnis war (§ 31 Abs. 6 GO). Rechne nach: Wie wäre es ohne ihn ausgegangen?",
+"bild": ""
+},
+{
+"id": "KR-21",
+"f": "KR",
+"q": "Was ist ein Einwohnerantrag (§ 25 GO)?",
+"a": "Einwohner ab 14 Jahren, die seit mindestens drei Monaten in der Gemeinde wohnen, können beantragen, dass sich der Rat mit einer Sache befasst. Der Rat muss beraten und entscheiden, aber nicht zustimmen.",
+"bild": ""
+},
+{
+"id": "KR-22",
+"f": "KR",
+"q": "Einwohner oder Bürger: Was ist der Unterschied (§ 21 GO)?",
+"a": "Einwohner: wohnt in der Gemeinde. Bürger: Einwohner, der an Kommunalwahlen teilnehmen darf.",
+"bild": ""
+},
+{
+"id": "KR-23",
+"f": "KR",
+"q": "Bürgerbegehren: Wonach richten sich Gemeindegröße und Prozent?",
+"a": "Die Gemeindegröße nach Einwohnern, der Prozentsatz wird aber von den Bürgern berechnet. Häufige Falle!",
+"bild": ""
+},
+{
+"id": "KR-24",
+"f": "KR",
+"q": "Quorum beim Bürgerbegehren (§ 26 Abs. 4 GO)?",
+"a": "Bis 10.000 Einwohner 10 %, bis 20.000 9 %, bis 30.000 8 %, bis 50.000 7 %, bis 100.000 6 %, bis 200.000 5 %, bis 500.000 4 %, darüber 3 % der Bürger.",
+"bild": ""
+},
+{
+"id": "KR-25",
+"f": "KR",
+"q": "Frist für ein Bürgerbegehren gegen einen Ratsbeschluss?",
+"a": "6 Wochen nach Bekanntmachung des Beschlusses. Wurde der Beschluss nicht bekannt gemacht: 3 Monate, gehemmt bis zur Kostenschätzung.",
+"bild": ""
+},
+{
+"id": "KR-26",
+"f": "KR",
+"q": "Was ist der Negativkatalog (§ 26 Abs. 5 GO)?",
+"a": "Eine abschließende Liste von Themen, zu denen kein Bürgerbegehren zulässig ist, z. B. die Haushaltssatzung.",
+"bild": ""
+},
+{
+"id": "KR-27",
+"f": "KR",
+"q": "Was regelt § 8 GO?",
+"a": "Öffentliche Einrichtungen (z. B. Stadthalle, Schwimmbad). Alle Einwohner dürfen sie im Rahmen des geltenden Rechts nutzen (Abs. 2). Abs. 4 erweitert das auf Personenvereinigungen.",
+"bild": ""
+},
+{
+"id": "KR-28",
+"f": "KR",
+"q": "Eine nicht verbotene Partei will die Stadthalle. Darf die Stadt wegen der Inhalte ablehnen?",
+"a": "Grundsätzlich nein. Nur das Bundesverfassungsgericht verbietet Parteien. Grenze: Würde eine Straftat wie Volksverhetzung begangen, ist Ausschluss möglich.",
+"bild": ""
+},
+{
+"id": "KR-29",
+"f": "KR",
+"q": "Was regelt § 9 GO?",
+"a": "Anschluss- und Benutzungszwang per Satzung, aber nur für die dort genannten Einrichtungen, z. B. Wasser, Kanal, Fernwärme. Ein Gasnetz gehört nicht dazu.",
+"bild": ""
+},
+{
+"id": "KR-30",
+"f": "KR",
+"q": "Wie wird der Bürgermeister gewählt (§ 46c KWahlG)?",
+"a": "Gewählt ist, wer mehr als die Hälfte der gültigen Stimmen hat. Sonst Stichwahl zwischen den zwei Besten. Bei Stimmengleichheit entscheidet das Los.",
+"bild": ""
+},
+{
+"id": "KR-31",
+"f": "KR",
+"q": "Wer leitet die Ratssitzung, wenn der Bürgermeister fehlt?",
+"a": "Der ehrenamtliche Stellvertreter (§ 67 GO). Der allgemeine Vertreter (Beigeordneter, § 68 GO) vertritt nur in der Verwaltung.",
+"bild": ""
+},
+{
+"id": "KR-32",
+"f": "KR",
+"q": "Was darf der Bürgermeister bei Störungen (§ 51 GO)?",
+"a": "Er leitet die Sitzung, sorgt für Ordnung und hat das Hausrecht. Möglich sind Ordnungsgeld und der Ausschluss für bis zu 5 Sitzungen.",
+"bild": ""
+},
+{
+"id": "KR-33",
+"f": "KR",
+"q": "Punkte in der Klausur gibt es wofür?",
+"a": "Für den Weg, nicht nur für das Ergebnis. Jeder Prüfungspunkt im Gutachtenstil.",
+"bild": ""
+}
+],
+"quiz": [
+{
+"id": "QAVR-01",
+"f": "AVR",
+"q": "Welche Norm ist KEINE Ermächtigungsgrundlage?",
+"o": [
+"§ 1 OBG NRW",
+"§ 15 Abs. 2 GastG",
+"§ 35 GewO"
+],
+"ok": 0,
+"why": "§ 1 OBG beschreibt nur die Aufgabe der Ordnungsbehörde. Für einen Eingriff braucht es eine Ermächtigung."
+},
+{
+"id": "QAVR-02",
+"f": "AVR",
+"q": "Gebührenrahmen 20 bis 100 €, festgesetzt werden 10 €. Welcher Fehler?",
+"o": [
+"Ermessensnichtgebrauch",
+"Ermessensüberschreitung",
+"Ermessensfehlgebrauch"
+],
+"ok": 1,
+"why": "Alles außerhalb des Rahmens ist Überschreitung, auch nach unten."
+},
+{
+"id": "QAVR-03",
+"f": "AVR",
+"q": "Der Sachbearbeiter schreibt: „Wir müssen die Erlaubnis zwingend widerrufen.“ Im Gesetz steht „kann“.",
+"o": [
+"Ermessensnichtgebrauch",
+"Ermessensüberschreitung",
+"Kein Fehler"
+],
+"ok": 0,
+"why": "Er glaubt, er habe keine Wahl, und nutzt sein Ermessen gar nicht."
+},
+{
+"id": "QAVR-04",
+"f": "AVR",
+"q": "Wo steht das Ermessen in einer Norm?",
+"o": [
+"Im Tatbestand",
+"In der Rechtsfolge",
+"In der Überschrift"
+],
+"ok": 1,
+"why": "Unbestimmte Rechtsbegriffe stehen im Tatbestand, das Ermessen in der Rechtsfolge."
+},
+{
+"id": "QAVR-05",
+"f": "AVR",
+"q": "Ist die Anhörung nach § 28 VwVfG ein Verwaltungsakt?",
+"o": [
+"Ja, immer",
+"Nein, sie bereitet nur vor",
+"Nur bei Gewerbe"
+],
+"ok": 1,
+"why": "Die Anhörung regelt nichts verbindlich. Sie ist eine vorbereitende Maßnahme."
+},
+{
+"id": "QAVR-06",
+"f": "AVR",
+"q": "Ein Verkehrszeichen ist …",
+"o": [
+"ein Realakt",
+"eine Allgemeinverfügung",
+"eine Satzung"
+],
+"ok": 1,
+"why": "§ 35 Satz 2 VwVfG: ein VA für einen bestimmbaren Personenkreis."
+},
+{
+"id": "QAVR-07",
+"f": "AVR",
+"q": "Was gehört NICHT zur Verhältnismäßigkeit?",
+"o": [
+"geeignet",
+"erforderlich",
+"zuständig"
+],
+"ok": 2,
+"why": "Die drei Stufen sind geeignet, erforderlich, angemessen. Zuständigkeit gehört zur formellen Rechtmäßigkeit."
+},
+{
+"id": "QAVR-08",
+"f": "AVR",
+"q": "Eine Behörde erteilt dem Freund des Amtsleiters eine Erlaubnis, anderen nicht.",
+"o": [
+"Ermessensfehlgebrauch",
+"Ermessensnichtgebrauch",
+"Ermessensreduzierung auf null"
+],
+"ok": 0,
+"why": "Zweckfremdes Motiv (Sympathie) ist Fehlgebrauch."
+},
+{
+"id": "QAVR-09",
+"f": "AVR",
+"q": "„Soll“ im Gesetz bedeutet …",
+"o": [
+"freies Ermessen",
+"in der Regel so, Ausnahme im atypischen Fall",
+"Verbot"
+],
+"ok": 1,
+"why": "Soll ist eine Regel mit Ausnahmemöglichkeit."
+},
+{
+"id": "QAVR-10",
+"f": "AVR",
+"q": "Bescheid am 09.10. zur Post gegeben. Wann gilt er laut Dozent als bekannt gegeben?",
+"o": [
+"09.10.",
+"13.10.",
+"09.11."
+],
+"ok": 1,
+"why": "Vierter Tag nach Aufgabe zur Post: 13.10."
+},
+{
+"id": "QKFM-01",
+"f": "KFM",
+"q": "Fahrzeug bar gekauft. Richtiger Buchungssatz?",
+"o": [
+"07 an 18",
+"18 an 07",
+"57 an 07"
+],
+"ok": 0,
+"why": "Das Fahrzeug (07) wird mehr, die liquiden Mittel (18) werden weniger."
+},
+{
+"id": "QKFM-02",
+"f": "KFM",
+"q": "Abschreibung: Was passiert in der Finanzrechnung?",
+"o": [
+"Auszahlung",
+"Einzahlung",
+"Nichts (Strich)"
+],
+"ok": 2,
+"why": "Bei der Abschreibung fließt kein Geld. Kein Konto 18, also Strich."
+},
+{
+"id": "QKFM-03",
+"f": "KFM",
+"q": "Gehälter werden überwiesen (50 an 18). Welches Finanzkonto?",
+"o": [
+"60",
+"70",
+"52"
+],
+"ok": 1,
+"why": "Plus-20-Trick: 50 wird 70."
+},
+{
+"id": "QKFM-04",
+"f": "KFM",
+"q": "Konto 4 steht für …",
+"o": [
+"Aufwand",
+"Ertrag",
+"Einzahlung"
+],
+"ok": 1,
+"why": "4 Ertrag, 5 Aufwand, 6 Einzahlung, 7 Auszahlung."
+},
+{
+"id": "QKFM-05",
+"f": "KFM",
+"q": "Investitionszuschuss vom Land erhalten. Buchungssatz?",
+"o": [
+"18 an 23",
+"23 an 41",
+"18 an 41"
+],
+"ok": 0,
+"why": "Der Zuschuss wird als Sonderposten (23) passiviert."
+},
+{
+"id": "QKFM-06",
+"f": "KFM",
+"q": "Gerät 12.000 €, Nutzungsdauer 6 Jahre, Kauf im Juli. AfA im ersten Jahr?",
+"o": [
+"2.000 €",
+"1.000 €",
+"1.166,67 €"
+],
+"ok": 1,
+"why": "12.000 ÷ 6 = 2.000 pro Jahr. Juli bis Dezember = 6 Monate: 2.000 ÷ 12 × 6 = 1.000 €."
+},
+{
+"id": "QKFM-07",
+"f": "KFM",
+"q": "Instandhaltungsrückstellung bilden?",
+"o": [
+"27 an 52",
+"52 an 27",
+"52 an 18"
+],
+"ok": 1,
+"why": "Bilden: Aufwand an Rückstellung, also 52 an 27."
+},
+{
+"id": "QKFM-08",
+"f": "KFM",
+"q": "Fehlbetrag 1 Mio. €, Ausgleichsrücklage 2 Mio. €.",
+"o": [
+"Originärer Ausgleich",
+"Fiktiver Ausgleich",
+"Kein Ausgleich"
+],
+"ok": 1,
+"why": "Die Ausgleichsrücklage reicht. § 75 Abs. 2 Satz 3 GO."
+},
+{
+"id": "QKFM-09",
+"f": "KFM",
+"q": "Kredit für Investition tilgen. Welche Finanzierungskonto-Gruppe?",
+"o": [
+"69",
+"79",
+"78"
+],
+"ok": 1,
+"why": "Finanzierung: 69 Einzahlung, 79 Auszahlung. Tilgen ist eine Auszahlung."
+},
+{
+"id": "QKFM-10",
+"f": "KFM",
+"q": "Plan: Überschuss. Ist: kleinerer Überschuss. Anzeigepflicht?",
+"o": [
+"Ja",
+"Nein"
+],
+"ok": 1,
+"why": "Nur wenn es schlechter ist und dabei ein Minus herauskommt."
+},
+{
+"id": "QKR-01",
+"f": "KR",
+"q": "Die zwei Organe der Gemeinde?",
+"o": [
+"Rat und Bürgermeister",
+"Rat und Ausschüsse",
+"Bürgermeister und Beigeordnete"
+],
+"ok": 0,
+"why": "Rat und Bürgermeister sind die Organe."
+},
+{
+"id": "QKR-02",
+"f": "KR",
+"q": "Was muss der Bürgermeister bei einem rechtswidrigen Ratsbeschluss tun?",
+"o": [
+"Widersprechen (kann)",
+"Beanstanden (muss)",
+"Nichts"
+],
+"ok": 1,
+"why": "§ 54 Abs. 2 GO: Er muss beanstanden."
+},
+{
+"id": "QKR-03",
+"f": "KR",
+"q": "Abstimmung 28 Ja, 28 Nein. Ergebnis?",
+"o": [
+"Angenommen",
+"Abgelehnt",
+"Wiederholen"
+],
+"ok": 1,
+"why": "Bei Stimmengleichheit ist der Antrag abgelehnt."
+},
+{
+"id": "QKR-04",
+"f": "KR",
+"q": "Welche Rechte gibt das freie Mandat? Wie viele musst du nennen?",
+"o": [
+"Zwei",
+"Drei",
+"Alle vier"
+],
+"ok": 2,
+"why": "Mitwirkung, Information, Störungsbeseitigung, Gleichbehandlung: immer alle vier."
+},
+{
+"id": "QKR-05",
+"f": "KR",
+"q": "Ratsmitglied hat ein Restaurant 300 m vom Kulturhaus, das abgerissen werden soll. Befangen?",
+"o": [
+"Ja",
+"Nein, der Vorteil ist nicht unmittelbar"
+],
+"ok": 1,
+"why": "Die Gäste entscheiden selbst, wohin sie gehen. Kein Automatismus."
+},
+{
+"id": "QKR-06",
+"f": "KR",
+"q": "Wonach berechnest du den Prozentsatz beim Bürgerbegehren?",
+"o": [
+"Nach Einwohnern",
+"Nach Bürgern",
+"Nach Ratsmitgliedern"
+],
+"ok": 1,
+"why": "Größe nach Einwohnern, Prozentsatz nach Bürgern."
+},
+{
+"id": "QKR-07",
+"f": "KR",
+"q": "Ab welchem Alter dürfen Einwohner einen Einwohnerantrag stellen?",
+"o": [
+"14",
+"16",
+"18"
+],
+"ok": 0,
+"why": "§ 25 GO: ab 14 Jahren."
+},
+{
+"id": "QKR-08",
+"f": "KR",
+"q": "Wer leitet die Ratssitzung, wenn der Bürgermeister fehlt?",
+"o": [
+"Der allgemeine Vertreter (§ 68)",
+"Der ehrenamtliche Stellvertreter (§ 67)",
+"Das älteste Ratsmitglied"
+],
+"ok": 1,
+"why": "§ 67 GO. Der allgemeine Vertreter ist für die Verwaltung zuständig."
+},
+{
+"id": "QKR-09",
+"f": "KR",
+"q": "Darf die Satzung einen Anschlusszwang an das städtische Gasnetz anordnen?",
+"o": [
+"Ja, § 9 GO",
+"Nein, Gas ist nicht in § 9 GO genannt"
+],
+"ok": 1,
+"why": "§ 9 GO nennt z. B. Wasser, Kanal, Fernwärme, nicht Gas."
+},
+{
+"id": "QKR-10",
+"f": "KR",
+"q": "Ehefrau stimmt bei der Wahl ihres Mannes zum Beigeordneten mit. Zulässig?",
+"o": [
+"Ja, § 31 Abs. 3 Nr. 3 GO",
+"Nein, sie ist Angehörige"
+],
+"ok": 0,
+"why": "Bei Wahlen nach § 71 gilt das Mitwirkungsverbot für Angehörige nicht."
+}
+],
+"cases": [
+{
+"id": "F-AVR-1",
+"f": "AVR",
+"t": "Widerruf der Gaststättenerlaubnis",
+"sv": "Der Oberbürgermeister der Stadt K. widerruft per Bescheid die Gaststättenerlaubnis von Wirt W., weil dieser seit Monaten Steuern nicht zahlt und keine Ratenzahlung vereinbart. Der Bescheid wird W. per Post zugeschickt.",
+"auf": "Prüfe im Gutachtenstil, ob der Widerruf ein Verwaltungsakt im Sinne des § 35 Satz 1 VwVfG ist.",
+"rub": [
+"Obersatz mit § 35 Satz 1 VwVfG",
+"Maßnahme: jedes zielgerichtete Handeln",
+"Behörde: § 1 Abs. 2 VwVfG NRW, OB nimmt Aufgaben der öffentlichen Verwaltung wahr (kurz, unstreitig)",
+"Öffentliches Recht: modifizierte Subjektstheorie, GastG berechtigt nur einen Hoheitsträger",
+"Regelung: Widerruf gestaltet die Rechtslage, nimmt das Recht weg",
+"Einzelfall: konkreter Sachverhalt, bestimmte Person W.",
+"Außenwirkung: W. steht außerhalb der Verwaltung",
+"Ergebnis: VA liegt vor",
+"Gutachtenstil: Obersatz, Definition, Subsumtion, Ergebnis je Merkmal"
+],
+"mus": "Alle sechs Merkmale liegen vor, der Widerruf ist ein VA. Besonders wichtig: Regelung (Rechtsgestaltung) und Außenwirkung sauber subsumieren."
+},
+{
+"id": "F-AVR-2",
+"f": "AVR",
+"t": "Anhörung vor Gewerbeuntersagung",
+"sv": "Die Stadt will Jochen M. die Ausübung seines Gewerbes untersagen, weil er Sozialversicherungsbeiträge seiner Mitarbeiter nicht abgeführt hat. Eine Anhörung findet nicht statt, weil der Sachbearbeiter meint, die Sache sei eindeutig.",
+"auf": "War eine Anhörung erforderlich? Prüfe kurz.",
+"rub": [
+"§ 28 Abs. 1 VwVfG nennen",
+"M. ist Beteiligter (§ 13 Abs. 1 Nr. 2 VwVfG)",
+"Eingriff in Rechte: Art. 12 GG (Berufsfreiheit)",
+"Keine Ausnahme nach § 28 Abs. 2 erkennbar (keine Gefahr im Verzug, keine Allgemeinverfügung)",
+"„Eindeutig“ ist kein Ausnahmegrund",
+"Ergebnis: Anhörung war erforderlich, Verfahrensfehler",
+"Ggf. Heilung oder § 46 VwVfG ansprechen"
+],
+"mus": "Ja, Anhörung nach § 28 Abs. 1 VwVfG war nötig. M. ist Beteiligter, es wird in Art. 12 GG eingegriffen, und keine Ausnahme des Abs. 2 greift."
+},
+{
+"id": "F-AVR-3",
+"f": "AVR",
+"t": "Ermessensfehler erkennen",
+"sv": "Für eine Sondernutzung sieht die Satzung eine Gebühr von 50 bis 300 € vor. Die Behörde setzt bei Herrn D. 400 € fest, weil er „ohnehin genug Geld hat“.",
+"auf": "Welche Ermessensfehler liegen vor? Begründe kurz.",
+"rub": [
+"Ermessensüberschreitung: 400 € liegt außerhalb des Rahmens",
+"Ermessensfehlgebrauch: zweckfremdes Motiv (Vermögen von D. ist kein Zweck der Gebühr)",
+"Kurz, drei bis vier Sätze je Fehler, kein Langgutachten",
+"Ergebnis: Festsetzung ermessensfehlerhaft, rechtswidrig"
+],
+"mus": "Überschreitung (außerhalb des Rahmens) und Fehlgebrauch (sachfremde Erwägung)."
+},
+{
+"id": "F-KFM-1",
+"f": "KFM",
+"t": "Fahrzeug mit Zuschuss",
+"sv": "Die Stadt kauft am 01.04. ein Fahrzeug für 40.000 € und bezahlt per Überweisung. Nutzungsdauer 8 Jahre. Das Land zahlt am selben Tag einen Investitionszuschuss von 16.000 €.",
+"auf": "Bilde alle Buchungssätze für dieses Jahr (Kauf, Zuschuss, Abschreibung, Auflösung Sonderposten) und gib die Beträge an.",
+"rub": [
+"Kauf: 07 an 18, 40.000 €",
+"Zuschuss: 18 an 23, 16.000 €",
+"AfA: 40.000 ÷ 8 = 5.000 €/Jahr, April bis Dezember 9 Monate = 3.750 €, 57 an 07",
+"Auflösung: 16.000 ÷ 8 = 2.000 €/Jahr, 9 Monate = 1.500 €, 23 an 41",
+"Finanzrechnung: Kauf Investitionsauszahlung, Zuschuss Investitionseinzahlung; AfA und Auflösung: Strich"
+],
+"mus": "07 an 18 40.000; 18 an 23 16.000; 57 an 07 3.750; 23 an 41 1.500."
+},
+{
+"id": "F-KFM-2",
+"f": "KFM",
+"t": "Rückstellung im Lebenszyklus",
+"sv": "Im Jahr 1 wird an der Schulmauer ein Schaden entdeckt. Geschätzte Kosten: 20.000 €. Im Jahr 2 wird repariert, die Rechnung über 18.000 € wird bezahlt. Die Maßnahme ist abgeschlossen.",
+"auf": "Bilde die Buchungssätze für Jahr 1 und Jahr 2.",
+"rub": [
+"Jahr 1: 52 an 27, 20.000 €",
+"Jahr 2: Rechnung 52 an 18, 18.000 €",
+"Inanspruchnahme: 27 an 52, 18.000 €",
+"Rest 2.000 € ertragswirksam auflösen: 27 an 45, weil abgeschlossen",
+"Saldierungsverbot beachtet: jede Bewegung eigener Satz"
+],
+"mus": "J1: 52 an 27 20.000. J2: 52 an 18 18.000; 27 an 52 18.000; 27 an 45 2.000."
+},
+{
+"id": "F-KFM-3",
+"f": "KFM",
+"t": "Haushaltsausgleich prüfen",
+"sv": "Die Ergebnisrechnung der Gemeinde G. weist einen Fehlbetrag von 2,4 Mio. € aus. Die Ausgleichsrücklage beträgt 0,9 Mio. €, die allgemeine Rücklage 30 Mio. €. Geplant war ein Überschuss von 0,2 Mio. €.",
+"auf": "Liegt ein Haushaltsausgleich vor? Besteht eine Anzeigepflicht?",
+"rub": [
+"Ergebnis: Fehlbetrag, also kein originärer Ausgleich (§ 75 Abs. 2 S. 2 GO)",
+"Ausgleichsrücklage 0,9 Mio. reicht nicht für 2,4 Mio.",
+"Erst Ausgleichsrücklage ganz, Rest 1,5 Mio. aus allgemeiner Rücklage",
+"Ergebnis: kein Haushaltsausgleich (§ 75 Abs. 2 GO)",
+"Anzeigepflicht: Plan Überschuss, Ist Minus → ja"
+],
+"mus": "Kein Ausgleich: 0,9 Mio. aus der Ausgleichsrücklage, 1,5 Mio. aus der allgemeinen Rücklage. Anzeigepflicht ja (Plan Plus, Ist Minus)."
+},
+{
+"id": "F-KR-1",
+"f": "KR",
+"t": "Befangenheit beim Kulturhaus",
+"sv": "Der Rat (56 Stimmberechtigte) beschließt über den Abriss des Kulturhauses. Ratsmitglied F besitzt das Nachbargrundstück direkt daneben und vermietet es. F stimmt mit Nein. Ergebnis: 28 Ja, 28 Nein.",
+"auf": "War F befangen? Welche Folgen hat das für den Beschluss?",
+"rub": [
+"Persönlicher Anwendungsbereich: Ratsmitglied",
+"Maßgeblicher Personenkreis: § 31 Abs. 1 Satz 1 Nr. 1 GO, er selbst",
+"Nachteil: Lärm, Staub, Mietminderung",
+"Unmittelbar: Verwaltung setzt Beschluss direkt um, kein Zwischenschritt",
+"Keine Ausnahme nach § 31 Abs. 3",
+"Ergebnis: befangen, durfte nicht mitstimmen",
+"Folge § 31 Abs. 6: ohne F 28 zu 27, Stimme war entscheidend, Beschluss rechtswidrig",
+"Bürgermeister muss beanstanden (§ 54 Abs. 2 GO), aufschiebende Wirkung"
+],
+"mus": "F war befangen. Seine Stimme war entscheidend (28:27 statt 28:28), der Beschluss ist rechtswidrig, der Bürgermeister muss beanstanden."
+},
+{
+"id": "F-KR-2",
+"f": "KR",
+"t": "Bürgerbegehren: Quorum",
+"sv": "Die Stadt S. hat 48.000 Einwohner, davon 39.000 Bürger. Eine Initiative sammelt 2.400 gültige Unterschriften für ein Bürgerbegehren.",
+"auf": "Ist das Quorum nach § 26 Abs. 4 GO erreicht?",
+"rub": [
+"Gemeindegröße nach Einwohnern: 48.000 → Stufe bis 50.000 Einwohner: 7 %",
+"Prozent von den Bürgern: 7 % von 39.000 = 2.730",
+"2.400 < 2.730 → Quorum nicht erreicht",
+"Falle benannt: Größe nach Einwohnern, Prozent nach Bürgern"
+],
+"mus": "Nein. 48.000 Einwohner heißt Stufe bis 50.000, also 7 %. 7 % von 39.000 Bürgern sind 2.730. 2.400 Unterschriften reichen nicht."
+},
+{
+"id": "F-KR-3",
+"f": "KR",
+"t": "Partei will die Stadthalle",
+"sv": "Der Kreisverband einer nicht verbotenen Partei mit Sitz in der Stadt beantragt die Stadthalle für eine Veranstaltung. Der Bürgermeister lehnt ab, weil ihm die Positionen der Partei nicht gefallen.",
+"auf": "Hat der Kreisverband einen Anspruch auf Nutzung?",
+"rub": [
+"Anspruchsgrundlage § 8 GO (nicht § 5 PartG, der nur Gleichbehandlung regelt)",
+"Stadthalle ist öffentliche Einrichtung",
+"§ 8 Abs. 2 nur Einwohner → § 8 Abs. 4: Personenvereinigungen mit Sitz in der Gemeinde",
+"Ablehnung wegen Inhalten unzulässig: Verbot nur durch BVerfG",
+"Grenze: Straftat (z. B. § 130 StGB) könnte Ausschluss rechtfertigen, hier nicht ersichtlich",
+"Ergebnis: Anspruch besteht"
+],
+"mus": "Ja, Anspruch aus § 8 Abs. 2 i. V. m. Abs. 4 GO. Inhaltliche Ablehnung ist unzulässig."
+}
+]
+}

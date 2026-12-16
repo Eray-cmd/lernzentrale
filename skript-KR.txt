@@ -1,0 +1,598 @@
+# Kommunalrecht NRW – Lernskript (einfach erklärt)
+
+
+## So benutzt du dieses Skript
+
+Die Kommunalrecht-Klausur dauert **240 Minuten** (4 Stunden). Laut Dozent besteht sie aus **Gutachten-Fällen** und ein paar **allgemeinen Wissensfragen**. Punkte gibt es vor allem für den **Weg zum Ergebnis**, nicht nur für das Ergebnis selbst.
+
+Dieses Skript ist aus deinen Vorlesungsaufnahmen (Juli bis November 2026) und den Anlagen des Dozenten gebaut. Jedes Kapitel hat dieselbe Form:
+
+- **Einfach gesagt:** das Thema in zwei, drei Sätzen, ohne Juristendeutsch.
+- **Das Wichtige:** die Paragraphen und Regeln, die du kennen musst.
+- **Prüfungsschema:** die Reihenfolge, in der du im Gutachten prüfst.
+- **Klausurfalle:** wo der Dozent schon viele hat durchfallen sehen.
+
+| Kapitel | Worum es geht | Wichtigste Normen | Kam in der Vorlesung am |
+| --- | --- | --- | --- |
+| Grundlagen | Was eine Gemeinde darf | Art. 28 II GG, Art. 78 LVerf, §§ 1, 2, 3 GO | Mai, 05.10. |
+| Organe | Rat und Bürgermeister | §§ 40, 41, 62, 67, 68 GO | 04.09., Organigramm |
+| Ratssitzung | Einladung, Beschlussfähigkeit, Abstimmung | §§ 47, 48, 49, 50, 51 GO | 17.07., 05.10., 07.10. |
+| Satzungen | Wie eine Satzung rechtmäßig wird | §§ 7, 8, 41 I 2 f GO | 05.10., 07.10. |
+| Freies Mandat | Rechte der Ratsmitglieder | § 43 I GO, § 54 GO, § 122 GO | 17.07., 11.09. |
+| Befangenheit | Wer nicht mitstimmen darf | § 31 GO | 02.10., 07.10. |
+| Bürgerbeteiligung | Bürgerbegehren, Einwohnerantrag | §§ 21, 25, 26 GO | 06.11., 20.11., 27.11. |
+| Klausurtechnik | Gutachtenstil, Punktabzüge | – | durchgehend |
+
+**Lerntipp vom Dozenten:** Lerne nicht ganze Gutachten auswendig. Lerne die **Schemata** und die **Frage hinter jedem Prüfungspunkt**. Bei einem neuen Fall gehst du dann einfach Kasten für Kasten durch.
+
+## Grundlagen: Was ist eine Gemeinde und was darf sie?
+
+**Einfach gesagt:** Die Gemeinde ist wie ein kleiner Staat im Staat. Sie darf alles selbst regeln, was „ihre Leute vor Ort“ betrifft: Schwimmbad, Friedhof, Kita-Gebühren, Hundesteuer. Das nennt man **kommunale Selbstverwaltung**. Rechtlich ist die Gemeinde eine **juristische Person des öffentlichen Rechts**.
+
+### Woher kommt dieses Recht? (Verbandskompetenz)
+
+Diese drei Normen nennst du in **jeder** Klausur, wenn es um die Verbandskompetenz geht:
+
+1. **Art. 28 Abs. 2 Satz 1 GG:** Gemeinden dürfen alle Angelegenheiten der örtlichen Gemeinschaft in eigener Verantwortung regeln.
+2. **Art. 78 Landesverfassung NRW:** dasselbe auf Landesebene.
+3. **§§ 1 und 2 GO NRW:** Wesen und Wirkungskreis der Gemeinde.
+
+**Örtliche Angelegenheiten** sind die Bedürfnisse, die in der örtlichen Gemeinschaft wurzeln. Beispiel aus der Vorlesung: eine Suchtberatungsstelle für Jugendliche der Stadt, ein städtischer Friedhof, die eigenen Stadtwerke.
+
+### Die sechs Hoheitsrechte (Anlage 5)
+
+| Hoheit | Was die Gemeinde darf | Beispiel |
+| --- | --- | --- |
+| Gebietshoheit | Regeln für alle auf ihrem Gebiet | örtliche Zuständigkeit, § 3 VwVfG NRW |
+| Planungshoheit | selbst planen, wie Flächen genutzt werden | Flächennutzungs- und Bebauungsplan |
+| Rechtsetzungshoheit | eigene Regeln per Satzung erlassen (§ 7 GO) | Haushaltssatzung, Hundesteuer, Hebesatz Grund- und Gewerbesteuer |
+| Organisationshoheit | innere und äußere Organisation selbst bestimmen | Organe bilden, Geschäftsordnung, Dezernate |
+| Personalhoheit | Personal selbst einstellen und entlassen | Ernennungen, Kündigungen |
+| Finanzhoheit | über eigene Finanzen entscheiden | Haushalt |
+
+**Merke zur Finanzhoheit:** In der Praxis ist sie stark eingeschränkt. Der größte Teil des Geldes geht in Pflichtaufgaben, die Bund und Land vorgeben. Für freiwillige Ausgaben bleibt wenig Spielraum.
+
+### Die Aufgaben einer Gemeinde (Anlage 4)
+
+1. **Freiwillige Selbstverwaltungsaufgaben:** Die Gemeinde entscheidet, ob und wie. Beispiele: Sportplätze, Theater, Stadthalle, Wirtschaftsförderung.
+2. **Pflichtige Selbstverwaltungsaufgaben:** Die Gemeinde muss, entscheidet aber, wie. Beispiele: Schulträgerschaft (§§ 78, 79 SchulG), Straßenbaulast für Gemeindestraßen (§ 47 StrWG NRW), Erschließung von Bauland (§ 123 BauGB).
+3. **Pflichtaufgaben zur Erfüllung nach Weisung (§ 3 Abs. 2 GO):** Das Land kann Weisungen geben. Beispiel: Ordnungsrecht (§§ 3, 9 OBG NRW).
+4. **Staatliche Auftragsangelegenheiten:** Beispiel: Mitwirkung bei Landtagswahlen.
+5. **Staatliche Aufgabenerledigung im Wege der Organleihe.**
+
+### Rangfolge der Rechtsquellen (Anlage 2)
+
+Von oben nach unten, das Höhere schlägt das Niedrigere:
+
+1. Völkerrecht
+2. Europarecht
+3. Grundgesetz
+4. Bundesgesetze
+5. Landesgesetze (dazu gehört auch die **GO NRW** selbst)
+6. Kommunalrecht der Gemeinde (Satzungen)
+
+**Warum das wichtig ist:** Eine Satzung darf nie gegen etwas weiter oben verstoßen. Genau das prüfst du bei der „materiellen Rechtmäßigkeit“ einer Satzung.
+
+## Organe der Gemeinde: Rat und Bürgermeister
+
+**Einfach gesagt:** Die Gemeinde hat genau **zwei Organe**: den **Rat** (das „Parlament“ der Stadt, das entscheidet) und den **Bürgermeister** (der Chef, der die Verwaltung führt und die Ratssitzungen leitet).
+
+### Der Rat
+
+- **Zuständigkeiten: § 41 GO.** Der Katalog in § 41 Abs. 1 Satz 2 (Buchstaben a bis u) ist **abschließend**. Was dort steht, entscheidet nur der Rat.
+- Die Buchstaben, die in den Fällen der Vorlesung vorkamen:
+  - **f:** Erlass, Änderung, Aufhebung von **Satzungen** (Friedhofssatzung)
+  - **l:** Veräußerung von **Eigenbetrieben** u. Ä. (Verkauf der Stadtwerke)
+  - **m:** Errichtung von **öffentlichen Einrichtungen** (Suchtberatungsstelle)
+- **Klausurfalle:** In einer Musterlösung stand bei der Suchtberatungsstelle Buchstabe „l“. Richtig ist **„m“**.
+- **Wie viele Ratsmitglieder?** Das steht nicht in der GO, sondern im **Kommunalwahlgesetz (§ 3 KWahlG)**. Es hängt von der Einwohnerzahl ab. Dazu kommt der Bürgermeister, der **kraft Gesetzes Ratsmitglied** ist (**§ 40 Abs. 2 Satz 2 GO**). Beispiel aus der Probeklausur: Stadt mit 38.150 Einwohnern → 44 Ratsmitglieder + Bürgermeister = **45**.
+
+### Der Bürgermeister: die Doppelrolle
+
+**Rolle 1: Chef der Verwaltung (§ 62 GO)**
+
+- Leitet und verteilt die Geschäfte.
+- Ist **Dienstvorgesetzter** aller Beschäftigten: Einstellungen, Ernennungen, Entlassungen.
+- Vertritt die Gemeinde nach außen, z. B. vor Gericht („Stadt Köln, vertreten durch die Oberbürgermeisterin“).
+- **Praxis-Merke:** Wer für die Stadt unterschreibt, schreibt **„i. A.“** (im Auftrag). Wer das vergisst, unterschreibt rechtlich so, als wäre er selbst der Bürgermeister.
+
+**Rolle 2: Ratsvorsitzender (§ 51 GO)**
+
+- Lädt zur Ratssitzung ein und setzt die **Tagesordnung** fest.
+- Leitet die Sitzung und hat das **Hausrecht**.
+- Bei groben Störungen: **Ordnungsgeld** (laut Vorlesung 250 bis 1.000 €, im Wiederholungsfall bis zum Doppelten) und **Ausschluss** von bis zu **fünf Sitzungen**. Beides geht zusammen.
+- **Pflicht zur Beanstandung (§ 54 Abs. 2 GO):** Verletzt ein Ratsbeschluss geltendes Recht, **muss** der Bürgermeister ihn beanstanden. Das ist kein Ermessen.
+
+### Die zwei Arten von Vertretern
+
+|  | Ehrenamtlicher Stellvertreter | Allgemeiner Vertreter (Vertreter im Amt) |
+| --- | --- | --- |
+| Norm | **§ 67 GO** | **§ 68 GO** |
+| Wer? | Ratsmitglied, vom Rat gewählt (oft mehrere) | ein Beigeordneter, meist der Erste Beigeordnete |
+| Macht was? | Leitet die **Ratssitzung** und **repräsentiert** (Jubiläen, Feste), § 67 Abs. 1 Satz 2 | Führt die **Verwaltung**, ist dann Dienstvorgesetzter |
+| Einladung und Tagesordnung? | **Ja, nach herrschender Meinung** (Wille des Landesgesetzgebers) | Nein |
+
+**Achtung, Korrektur des Dozenten:** Vor den Sommerferien hatte er gesagt, der Vertreter im Amt lade ein. Nach der Neufassung der GO gilt als **herrschende Meinung**: Der **ehrenamtliche Stellvertreter** (§ 67) lädt ein und setzt die Tagesordnung fest. Beides ist vertretbar, aber schreib die herrschende Meinung.
+
+### Beigeordnete
+
+- **Wahlbeamte auf acht Jahre**, vom Rat gewählt.
+- Leiten ein **Dezernat** (z. B. Kämmerer, Rechtsdezernent).
+- Der **technische Beigeordnete** muss nach Auffassung des Dozenten Ingenieur oder Architekt sein, weil er alle Baumaßnahmen verantwortet.
+
+### Organigramm einer Stadt (Beispiel Erftstadt)
+
+- Ganz oben die Bürgermeisterin, weil sie **Dienstvorgesetzte** ist (Personalhoheit).
+- Darunter die Dezernate. Manche Bürgermeister führen zusätzlich ein eigenes Dezernat („Chefsache“).
+- Abgesetzt davon stehen **unabhängige Stellen**: Rechnungsprüfungsamt, Gleichstellungsbeauftragte, Personalrat, Schwerbehindertenvertretung.
+- **Rechnungsprüfungsamt:** **nicht weisungsgebunden**. Es sucht sich selbst aus, was es prüft. Typische Prüffelder sind Vergaben und Beschaffung (korruptionsgefährdet) und Sozialausgaben.
+- **Geschichte, gut für die Klausur:** Früher gab es in NRW die **Doppelspitze** aus Bürgermeister (Repräsentant) und Stadtdirektor (Verwaltungschef). Sie wurde abgeschafft. Seitdem macht der Bürgermeister beides.
+
+## Die Ratssitzung: Einladung, Beschlussfähigkeit, Abstimmung
+
+**Einfach gesagt:** Damit ein Ratsbeschluss gilt, muss die Sitzung richtig ablaufen: Alle wurden rechtzeitig eingeladen, die Richtigen leiten die Sitzung, genug Leute sind da, und es wird richtig gezählt.
+
+### 1. Einladung und Informationen
+
+- Der Ratsvorsitzende lädt ein und setzt die Tagesordnung fest.
+- Bei **wesentlichen** Punkten muss er schon **mit der Einladung** schriftliche Unterlagen mitschicken. Mündlich in der Sitzung reicht dann nicht.
+- Beispiele für „wesentlich“: der **Haushaltsentwurf** und die **Wahl eines Beigeordneten** (Auswahlverfahren, Zahl der Bewerber, Lebenslauf und Qualifikation, Begründung der Auswahl).
+- Bei unwesentlichen Punkten darf er mündlich ergänzen.
+- **Wenn Unterlagen fehlen:** Ein Ratsmitglied stellt einen **Antrag auf Vertagung**. Damit verbunden ist die Aufforderung an den Bürgermeister, die Unterlagen bis zur nächsten Sitzung nachzuliefern.
+
+### 2. Wer leitet die Sitzung?
+
+Ist der Bürgermeister verhindert (z. B. krank), leitet der **ehrenamtliche Stellvertreter** die Sitzung (**§ 67 Abs. 1 Satz 2 GO**). Das ist kein Verstoß.
+
+### 3. Beschlussfähigkeit (§ 49 GO)
+
+- **Satz 1:** Der Rat ist beschlussfähig, wenn **mehr als die Hälfte der gesetzlichen Mitgliederzahl** anwesend ist.
+- **Satz 2 (Fiktion):** Er **gilt als beschlussfähig, solange die Beschlussunfähigkeit nicht festgestellt ist**. Wenn also niemand rügt, sind Beschlüsse trotzdem wirksam, auch wenn zu wenige da waren.
+- **Größte Klausurfalle: die Hauptsatzung.** Für die Hauptsatzung und ihre Änderung gilt die Fiktion **nicht**. Nach **§ 7 Abs. 3 Satz 3 GO** braucht man die **Mehrheit der gesetzlichen Mitgliederzahl**. Bei 40 Mitgliedern müssen also mindestens 21 **dafür stimmen**. Der Dozent sagt, das übersehen in Prüfungen sehr viele. Steht im Sachverhalt „Hauptsatzung“, muss es klingeln.
+- **Sonderfall:** Werden so viele Mitglieder ausgeschlossen, dass der Rat beschlussunfähig wird, bleibt er beschlussunfähig. Dann bleibt nur die Unterbrechung oder eine **Dringlichkeitsentscheidung**.
+
+### 4. Abstimmung (§ 50 GO)
+
+- Beschlüsse werden mit **Stimmenmehrheit** gefasst.
+- **Enthaltungen zählen nicht**, weder als Ja noch als Nein.
+- Beispiel Probeklausur: 11 Nein, 7 Ja, 11 Enthaltungen → **abgelehnt** (11 zu 7).
+
+### Beispielfall: Probeklausur „Suchtberatungsstelle“ (Anlage 15a)
+
+**Sachverhalt kurz:** Stadt W (38.150 Einwohner) will in einer leeren Grundschule eine Suchtberatungsstelle einrichten. Der Bürgermeister ist krank, sein ehrenamtlicher Stellvertreter leitet die Sitzung. Drei Ratsmitglieder mit Kindern an der Schule stimmen dagegen. Ergebnis: 11 Nein, 7 Ja, 11 Enthaltungen.
+
+**Lösung in Stichworten (so hat sie der Dozent besprochen):**
+
+1. **Einladung:** laut Sachverhalt form- und fristgerecht, ein Satz genügt.
+2. **Sitzungsleitung:** ehrenamtlicher Stellvertreter nach § 67 Abs. 1 Satz 2 GO, also kein Verstoß.
+3. **Verbandskompetenz:** Art. 28 Abs. 2 Satz 1 GG, Art. 78 LVerf, §§ 1, 2 GO. Ergänzend **§ 8 Abs. 1 GO**: Die Suchtberatung ist eine **soziale öffentliche Einrichtung**, also eine örtliche Angelegenheit.
+4. **Organkompetenz:** § 41 Abs. 1 Satz 2 **Buchstabe m** GO (Errichtung öffentlicher Einrichtungen).
+5. **Beschlussfähigkeit:** 44 + 1 = 45 gesetzliche Mitglieder (§ 3 KWahlG, § 40 Abs. 2 Satz 2 GO). Anwesend sind 29, also mehr als die Hälfte → beschlussfähig.
+6. **Befangenheit der drei Eltern:** Kinder sind **Angehörige** (§ 31 Abs. 5 GO). Ein Nachteil ist möglich (Konfrontation mit Drogenszene, herumliegende Spritzen). Er ist auch **unmittelbar**, denn die Verwaltung muss den Beschluss umsetzen. **Aber** § 31 Abs. 3 Nr. 1 GO greift: Der Nachteil trifft die **ganze Bevölkerungsgruppe der Schüler**. Also **kein** Mitwirkungsverbot, die drei durften mitstimmen.
+7. **Kontrollüberlegung:** Selbst ohne die drei wäre es 8 zu 7 dagegen gewesen, das Ergebnis bleibt gleich.
+8. **Ergebnis:** Die Sitzung verlief rechtmäßig, der Antrag ist abgelehnt.
+
+**Aufgabe 2 derselben Probeklausur (Bürgermeisterwahl):** Gewählt ist nur, wer **mehr als die Hälfte** der gültigen Stimmen hat (**§ 46c KWahlG**). A hat 46,7 %, also ist niemand gewählt → **Stichwahl** zwischen den zwei Bestplatzierten. B und C haben beide 21,3 %. Bei **Stimmengleichheit entscheidet das vom Wahlleiter gezogene Los**, wer gegen A in die Stichwahl geht. In der Stichwahl gewinnt, wer die meisten Stimmen hat.
+
+## Satzungen: Wann ist eine Satzung rechtmäßig?
+
+**Einfach gesagt:** Eine Satzung ist ein „Gesetz der Gemeinde“, z. B. die Friedhofssatzung oder die Hundesteuersatzung. Die Gemeinde darf sie **ohne besondere Erlaubnis** erlassen, weil das aus ihrem Selbstverwaltungsrecht folgt.
+
+### Satzung oder Verordnung? Der Unterschied
+
+|  | Satzung | Rechtsverordnung / ordnungsbehördliche Verordnung |
+| --- | --- | --- |
+| Braucht eine besondere Ermächtigung? | **Nein**, folgt aus der Selbstverwaltung (§ 7 GO als Generalklausel) | **Ja**, z. B. **§ 27 Abs. 1 OBG NRW** (Gefahrenabwehr) |
+| Beispiele | Hebesätze, Hundesteuer, Kita-Beiträge, Gebühren, Friedhofssatzung | Verordnung zur Abwehr von Gefahren für die öffentliche Sicherheit |
+| Staatsrechtliches Gegenstück | – | Art. 80 GG |
+
+### Prüfungsschema: Rechtmäßigkeit einer Satzung
+
+1. **Ermächtigungsgrundlage:** **§ 7 GO** (Generalklausel). Gibt es ein Fachgesetz, nennst du es mit: z. B. Bestattungsgesetz NRW i. V. m. § 7 GO.
+2. **Formelle Rechtmäßigkeit**
+   1. **Zuständigkeit**
+      - **Verbandskompetenz der Gemeinde:** Art. 28 Abs. 2 GG, Art. 78 LVerf, §§ 1, 2 GO. Es muss eine örtliche Angelegenheit sein.
+      - **Organkompetenz des Rates:** § 41 Abs. 1 Satz 2 **Buchstabe f** GO (Erlass, Änderung, Aufhebung von Satzungen).
+   2. **Verfahren**
+      - Vorbereitung, Einberufung, Einladung, Tagesordnung
+      - Durchführung: Beschlussfähigkeit (§ 49), Sitzungsleitung, Abstimmung und Mehrheit (§ 50), **Mitwirkungsverbote (§ 31)**
+   3. **Form:** schriftlich, ordnungsgemäß bekanntgemacht (Bekanntmachungsverordnung)
+3. **Materielle Rechtmäßigkeit**
+   1. Voraussetzungen der Ermächtigungsgrundlage liegen vor (es ist eine Satzung im Sinne des § 7).
+   2. **Kein Verstoß gegen höherrangiges Recht:** Landesgesetze (auch die GO selbst!), Bundesgesetze, Verfassungsrecht, Grundrechte.
+   3. **Verhältnismäßigkeit** (nur wenn der Fall Anlass gibt)
+
+**Wichtig zum Verfahren:** Steht im Sachverhalt nichts dazu, gehst du davon aus, dass alles in Ordnung war. Ein Satz reicht: „Mangels anderer Angaben im Sachverhalt ist von der Einhaltung der Verfahrens- und Formvorschriften auszugehen.“ Ausführlich prüfst du nur, wo der Sachverhalt Hinweise gibt.
+
+### Öffentliche Einrichtungen (§ 8 GO)
+
+- Die Gemeinde schafft öffentliche Einrichtungen für ihre Einwohner. Sie können **wirtschaftlich, sozial oder kulturell** sein (§ 8 Abs. 1).
+- **§ 8 Abs. 2:** **Alle Einwohner** sind berechtigt, sie zu benutzen.
+- Zuordnung aus der Vorlesung: **Friedhof = kulturell** (Friedhofskultur, sozial ist auch vertretbar), **Suchtberatungsstelle = sozial**.
+
+### Beispielfall: Friedhofssatzung
+
+§ 1 der geänderten Satzung soll lauten: „Ein Anspruch auf Benutzung der Friedhöfe besteht nicht. Das Betreten liegt im Ermessen der Friedhofsverwaltung.“
+
+- **Verbandskompetenz:** Die Stadt ist Trägerin des innerstädtischen Friedhofs, also örtliche Angelegenheit.
+- **Organkompetenz:** § 41 Abs. 1 Satz 2 Buchstabe f GO.
+- **Verfahren und Form:** keine Angaben, also in Ordnung.
+- **Materiell, Fehler 1:** „Kein Anspruch auf Benutzung“ verstößt gegen **§ 8 Abs. 2 GO**, denn danach dürfen alle Einwohner die Einrichtung nutzen.
+- **Materiell, Fehler 2:** „Ermessen der Friedhofsverwaltung“, wer den Friedhof betreten darf, gibt es in § 8 Abs. 2 nicht.
+- **Ergebnis:** § 1 der Satzung ist **materiell rechtswidrig** wegen Verstoßes gegen höherrangiges Recht (§ 8 GO).
+
+### Anschluss- und Benutzungszwang (§ 9 GO)
+
+Die Gemeinde darf **per Satzung** bei öffentlichem Bedürfnis vorschreiben, dass Grundstücke angeschlossen werden oder Einrichtungen benutzt werden müssen. Das gilt aber **nur für die Einrichtungen, die in § 9 stehen**: Wasserleitung, Kanalisation, ähnliche **der Volksgesundheit dienende** Einrichtungen, Fernwärme und Schlachthöfe.
+
+**Beispielfall (16.10.):** Eine Satzung schreibt den Anschluss an das **städtische Gasnetz** vor. Das Gasnetz ist keine ähnliche, der Volksgesundheit dienende Einrichtung, und Fernwärme ist es auch nicht. Die Satzung ist **materiell rechtswidrig**, weil sie gegen § 9 als Ermächtigungsgrundlage verstößt.
+
+### Zugang zu öffentlichen Einrichtungen: Fall „Partei will den Pavillon“ (16.10.)
+
+**Frage:** Hat der Kreisverband einer (nicht verbotenen) Partei mit Sitz in der Stadt einen **Anspruch**, den städtischen Pavillon für eine Veranstaltung zu nutzen?
+
+1. **§ 5 Abs. 1 Parteiengesetz** ist **keine** eigene Anspruchsgrundlage. Die Norm verlangt nur **Gleichbehandlung**, wenn die Stadt anderen Parteien schon Einrichtungen zur Verfügung stellt. Hier hatten keine anderen Parteien angemeldet, also passt die Norm nicht.
+2. **§ 8 GO** ist die richtige Anspruchsgrundlage.
+   - Der Pavillon ist eine **öffentliche Einrichtung**, die jeder Einwohner nutzen kann.
+   - Parteien gehören zum **kulturellen** Bereich, denn sie wirken an der politischen Willensbildung mit.
+   - **Hürde:** § 8 Abs. 2 spricht nur von „Einwohnern“. **Lösung: § 8 Abs. 4.** Danach gilt das auch für Personenvereinigungen, und Parteien sind Personenvereinigungen. Der Kreisverband hat seinen Sitz in der Stadt.
+3. **Darf die Stadt wegen der Inhalte der Partei ablehnen?** Grundsätzlich **nein**. Ob eine Partei verboten ist, entscheidet **nur das Bundesverfassungsgericht**. Bis dahin sind auch ihre Veranstaltungen zu schützen, notfalls mit Polizeischutz.
+4. **Die einzige Grenze laut Dozent:** Die Meinungsfreiheit (**Art. 5 GG**) gilt nicht schrankenlos. Sie kann durch **allgemeine Gesetze** eingeschränkt werden. Würde mit der Veranstaltung ein Straftatbestand wie **Volksverhetzung (§ 130 StGB)** verwirklicht, darf die Stadt die Partei von der Nutzung ausschließen. Als milderes Mittel wurden auch **Auflagen** diskutiert.
+
+**Merke:** Schrankenlos gilt nur **Art. 1 GG**, die Menschenwürde.
+
+## Rechte der Ratsmitglieder: das freie Mandat (§ 43 GO)
+
+**Einfach gesagt:** Ein Ratsmitglied ist niemandem Befehle schuldig. Es entscheidet nur nach seiner eigenen Überzeugung und dem Wohl der Allgemeinheit. Und es muss seine Arbeit auch wirklich machen können: Es muss Bescheid wissen, mitreden, ungestört reden und gleich behandelt werden.
+
+**§ 43 Abs. 1 GO:** Ratsmitglieder handeln „ausschließlich nach dem Gesetz in ihrer freien, nur durch Rücksicht auf das öffentliche Wohl bestimmten Überzeugung“ und sind „an Aufträge nicht gebunden“. Das Gegenstück im Bund ist **Art. 38 Abs. 1 Satz 2 GG** für Bundestagsabgeordnete.
+
+**Fraktionsdisziplin:** Formal widerspricht sie dem freien Mandat, denn es gibt keinen Zwang, wie die eigene Fraktion abzustimmen. Überzeugen darf man „Abweichler“, zwingen nicht. Das Spannungsverhältnis lässt sich nicht auflösen.
+
+### Die vier Rechte (von der Rechtsprechung entwickelt)
+
+| Recht | Was dazugehört |
+| --- | --- |
+| **Mitwirkungsrechte** | Teilnahme an Sitzungen, Rederecht, Antragsrecht (auch auf Akteneinsicht oder Änderung der Tagesordnung), Stimm- und Abstimmungsrecht |
+| **Informationsrechte** | Einladung zur Sitzung erhalten; zu den Tagesordnungspunkten die nötigen Infos bekommen, bei wesentlichen Punkten schriftlich vorab; Akteneinsicht |
+| **Störungsbeseitigungsrecht** | ungestört reden dürfen; der Vorsitzende muss bei Dauerstörungen eingreifen (§ 51 GO) |
+| **Gleichbehandlungsrechte** | alle bekommen dieselben Infos und Rechte, ohne Ansehen der Person; Redezeit wird nach Fraktionsstärke verteilt, aber jeder darf reden |
+
+**Klausurregel des Dozenten:** Nenne und beschreibe im Gutachten **immer alle vier** Rechte. Stelle erst danach fest, welche im Fall verletzt sind.
+
+### Prüfungsschema: Verletzung des freien Mandats (Anlage 9)
+
+1. **Gewährleistungsbereich**
+   1. **Persönliche Betroffenheit:** Ratsmitglied (§ 43 I GO), Bürgermeister (§ 40 II 2 i. V. m. § 43 I GO) oder Ausschussmitglied (§ 58 II 1 i. V. m. § 43 I GO). Ergibt sich das klar aus dem Sachverhalt, reicht ein Satz.
+   2. **Sachliche Betroffenheit:** Alle vier Rechte beschreiben, dann die betroffenen benennen.
+2. **Eingriff:** Wodurch?
+   1. durch eine Maßnahme des Vorsitzenden
+   2. durch einen Beschluss des Rates
+   3. durch Handlungen anderer Mitglieder
+3. **Rechtfertigung des Eingriffs**
+   1. **Rechtsgrundlage** (z. B. Geschäftsordnung, Ratsbeschluss)
+   2. **Tatbestand** der Rechtsgrundlage (Was genau soll geregelt werden?)
+   3. **Rechtsfolge:** rechtmäßig oder rechtswidrig?
+
+**Die Kurzform aus deiner Lernhilfe:** WAS ist betroffen? WOMIT wird eingegriffen? DARF man das? WAS GENAU wurde gemacht? WAS FOLGT daraus? ALSO rechtmäßig oder rechtswidrig?
+
+### Fall 1: Nur noch digitale Einladung (Anlage 10a)
+
+**Sachverhalt:** Die Geschäftsordnung soll so geändert werden, dass nur noch digital eingeladen wird. Ratsmitglied A hat keinen PC, will keinen kaufen und hat an seinem Wohnort kein stabiles Internet.
+
+1. **Persönlich betroffen:** A ist Ratsmitglied.
+2. **Sachlich betroffen:** das **Informationsrecht** (A erfährt nicht, dass und worüber getagt wird) und das **Mitwirkungsrecht** (wer nichts von der Sitzung weiß, kann nicht mitwirken).
+3. **Eingriff:** durch einen **Beschluss des Rates**.
+4. **Rechtsgrundlage:** die zu ändernde Geschäftsordnung. **Tatbestand:** Einladung nur in digitaler Form.
+5. **Rechtsfolge:** Verstoß gegen § 43 Abs. 1 GO, der Beschluss wäre **rechtswidrig**.
+
+**Praxislösung:** Die Geschäftsordnung lässt **beide Formen** zu, digital und Papier. Nur digital ginge erst, wenn nachweislich jeder in der Gemeinde Empfang hat.
+
+### Fall 2: „Keine Beschlüsse mit AfD-Stimmen“ (Anlage 10b, echter Fall aus Dortmund)
+
+**Sachverhalt:** Der alte Rat beschloss vor der Kommunalwahl 2025, dass nur Beschlüsse gelten, die ohne die Stimmen der AfD-Mitglieder zustande kommen. Der Beschluss gilt weiter. Der neue Bürgermeister will ihn nicht beanstanden.
+
+**Frage 1, Verstoß gegen das freie Mandat?**
+
+- **Obersatz:** „Zu prüfen ist, ob der ursprüngliche Ratsbeschluss (Zustandekommen von Beschlüssen nur ohne Stimmen der AfD-Ratsmitglieder) rechtswidrig ist. In Betracht kommt ein Verstoß gegen § 43 Abs. 1 GO.“
+- **Persönlich:** Die Betroffenen sind Ratsmitglieder.
+- **Sachlich:** **Mitwirkungsrecht** (ihre Stimmen zählen nicht, sie wirken an keinem Beschluss mit) und **Gleichbehandlungsrecht** (ihre Stimmen haben nicht denselben Zähl- und Erfolgswert).
+- **Eingriff:** durch den Beschluss des alten Rates.
+- **Ergebnis:** Verstoß gegen § 43 Abs. 1 GO, der Beschluss ist **rechtswidrig**.
+
+**Frage 2, muss der Bürgermeister beanstanden?** **Ja**, nach **§ 54 Abs. 2 GO** muss er rechtswidrige Ratsbeschlüsse beanstanden. Er hat dabei kein Ermessen. Weigert er sich, verletzt er seine Amtspflichten.
+
+**Frage 3, wer greift ein?** Die **Aufsichtsbehörde** nach **§ 122 GO** (Beanstandungs- und Aufhebungsrecht). Sie kann den Bürgermeister anweisen zu beanstanden und Beschlüsse aufheben. In Dortmund ist genau das passiert.
+
+**Frage 4, welche Wirkung hat die Beanstandung?** **Aufschiebende Wirkung:** Der Beschluss darf bis zum Ende des Verfahrens nicht ausgeführt werden.
+
+### Widerspruch und Beanstandung (§ 54 GO)
+
+- **§ 54 Abs. 1:** Der Bürgermeister **kann** Widerspruch gegen Ratsbeschlüsse einlegen.
+- **§ 54 Abs. 2:** Er **muss** rechtswidrige Ratsbeschlüsse beanstanden.
+- **§ 54 Abs. 3:** Dasselbe gilt für Ausschussbeschlüsse.
+- Zwischen der Sitzungsgewalt des Vorsitzenden (§ 51) und dem freien Mandat (§ 43) besteht ein **Spannungsverhältnis**.
+
+## Befangenheit und Mitwirkungsverbot (§ 31 GO)
+
+**Einfach gesagt:** Wer bei einer Entscheidung selbst etwas gewinnen oder verlieren kann, darf nicht mitreden und nicht mitstimmen. Das gilt auch, wenn es um die eigene Familie geht. Aber nur, wenn der Vorteil oder Nachteil **direkt** eintritt, ohne weiteren wichtigen Zwischenschritt.
+
+### Prüfungsschema (Anlage 11)
+
+1. **Persönlicher Anwendungsbereich:** Ratsmitglieder (§ 43 II GO), Bürgermeister (§ 50 VI GO), Mitglieder von Ausschüssen und Bezirksvertretungen (§ 43 II GO)
+2. **Maßgeblicher Personenkreis:** Wer ist von der Entscheidung betroffen?
+   1. das Mitglied selbst (§ 31 I 1 Nr. 1)
+   2. ein **Angehöriger** (§ 31 I 1 Nr. 2, wer Angehöriger ist, steht in **§ 31 V**)
+   3. eine vom Mitglied **vertretene** natürliche oder juristische Person (§ 31 I 1 Nr. 3)
+   4. das Mitglied ist in bestimmter Funktion beschäftigt oder tätig (**§ 31 II**, z. B. Nr. 1: gegen Entgelt beschäftigt, Nr. 2: Vorstandsmitglied)
+3. **Möglichkeit eines unmittelbaren Vor- oder Nachteils**
+   1. **Möglich:** Der Vor- oder Nachteil muss nicht sicher eintreten. Im Gesetz steht „bringen **kann**“.
+   2. **Unmittelbar (§ 31 I 2):** Die Entscheidung berührt die Person **direkt**. Es braucht eine direkte kausale Beziehung. **Es fehlt daran, wenn noch ein wesentlicher Zwischenschritt nötig ist.**
+4. **Kein Ausschluss nach § 31 III GO:** z. B. **Nr. 1**: Der Vor- oder Nachteil beruht nur darauf, dass jemand einer **Berufs- oder Bevölkerungsgruppe** angehört, deren gemeinsame Interessen berührt sind.
+5. **Rechtsfolge**
+   1. Der Befangene muss **den Sitzungsraum verlassen** (§ 31 IV).
+   2. Hat er trotzdem mitgestimmt, ist der Beschluss **rechtswidrig** und nach § 31 VI nichtig, **wenn seine Mitwirkung für das Abstimmungsergebnis entscheidend war**.
+
+**Kurzform aus deiner Lernmappe:** Person → Vor- oder Nachteil → Unmittelbarkeit → Ausnahme? → Ergebnis.
+
+### Die zwei wichtigsten Auslegungsregeln
+
+- **„Der Betreffende“ in § 31 Abs. 2:** Nach herrschender Meinung (Rechtsprechung) kann „Betreffender“ nur **das Ratsmitglied selbst** sein, **nicht** ein Angehöriger. Markiere dir das Wort im Gesetzestext!
+- **Gruppeninteressen (§ 31 Abs. 3 Nr. 1):** Erhöhung von Gewerbesteuer, Grundsteuer-Hebesatz oder Hundesteuer betrifft **alle** Unternehmer, Grundstückseigentümer oder Hundehalter. Deshalb dürfen betroffene Ratsmitglieder mitstimmen. Sonst wäre der Rat oft gar nicht beschlussfähig.
+
+### Fall 1: Zuschuss an die AWO, Bruder im Vorstand
+
+Ratsmitglied C stimmt über 20.000 € Zuschuss an einen AWO-Ortsverband (e. V.) ab. Der Bruder von C sitzt im Vorstand.
+
+- Der Bruder ist **Angehöriger** (§ 31 V).
+- Der Vorteil (das Geld) geht an den **Verein**, nicht an den Bruder selbst.
+- **Unmittelbar:** Ja. Hat der Rat den Zuschuss beschlossen, muss die Verwaltung auszahlen. Es gibt keinen wesentlichen Zwischenschritt mehr.
+- § 31 II Nr. 2 (Vorstand) passt eigentlich, **aber**: „Betreffender“ kann nur das Ratsmitglied selbst sein. Der Bruder ist kein Ratsmitglied.
+- **Ergebnis:** **Kein Mitwirkungsverbot**, C durfte mitstimmen.
+
+### Fall 2: Abriss des Kulturhauses
+
+- **E** besitzt ein Abrissunternehmen und hat schon Aufträge von der Stadt bekommen. Ein Vorteil ist möglich. Aber es geht nur um den **Grundsatzbeschluss** zum Abriss. Danach muss erst ein **Vergabeverfahren** laufen (Ausschreibung, Angebotsprüfung, Vergabevorschlag, Ratsbeschluss). Das ist ein wesentlicher Zwischenschritt, also **nicht unmittelbar**. E darf mitstimmen.
+- **F** ist **angestellter** Geschäftsführer einer GmbH, die ein Angebot für den **Neubau** abgegeben hat. Prüfe § 31 I 1 Nr. 1 i. V. m. **§ 31 II Nr. 1** (gegen Entgelt beschäftigt). Es kommt auf den Vorteil der **Firma** an, nicht auf F persönlich. F ist noch weiter weg als E: erst Vergabe des Abrisses, dann Abriss, dann Vergabe des Neubaus. Also **nicht unmittelbar**, F darf mitstimmen.
+- **Merke:** Erst wenn über den **konkreten Auftrag** abgestimmt wird und E sich beworben hat, wäre E befangen.
+
+### Fall Beigeordnetenwahl: Die Ausnahme in § 31 Abs. 3 (Vorlesung 18.09.)
+
+**Sachverhalt:** Ratsmitglied A soll vom Rat zum Beigeordneten gewählt werden. Seine Ehefrau B sitzt ebenfalls im Rat. Dürfen beide mitstimmen?
+
+**Wichtig:** Mehrere Personen prüfst du **einzeln**. Ganz am Ende fragst du immer: Greift eine **Ausnahme nach § 31 Abs. 3 GO**? Das Gesetz nennt erst den Grundsatz und danach die Ausnahmen.
+
+| Prüfungsschritt | A (steht selbst zur Wahl) | B (Ehefrau) |
+| --- | --- | --- |
+| Persönlicher Anwendungsbereich | Ratsmitglied | Ratsmitglied |
+| Maßgeblicher Personenkreis | er selbst (§ 31 I 1 Nr. 1) | Angehörige: Ehegatte (§ 31 I 1 Nr. 2 i. V. m. Abs. 5 Nr. 1) |
+| Vor- oder Nachteil | **Vorteil:** acht Jahre Wahlbeamter, herausgehobene Stellung als Dezernatsleiter, mehr Gehalt | derselbe Vorteil für den Ehemann |
+| Unmittelbar? | **Ja.** Nach der Wahl bekommt er direkt die Ernennungsurkunde, ohne weitere wesentliche Zwischenschritte. | **Ja** (wie bei A) |
+| Zwischenergebnis | Mitwirkungsverbot | Mitwirkungsverbot |
+| Ausnahme § 31 Abs. 3 Nr. 3 (Wahlen nach § 71) | **Greift nicht**, denn er steht **selbst** zur Wahl. | **Greift.** Bei der Wahl von Beigeordneten dürfen Angehörige mitstimmen. |
+| **Ergebnis** | **darf nicht mitstimmen** | **darf mitstimmen** |
+
+**Merke:** Beigeordnete sind kommunale **Wahlbeamte** und werden vom Rat für **acht Jahre** gewählt (§ 71 Abs. 1 GO). Schreib bei einem Mitwirkungsverbot erst „Zwischenergebnis“, bevor du die Ausnahmen prüfst.
+
+### Fall 3: Abriss des Kulturhauses, drei Ratsmitglieder (Lösung vom 05.10.)
+
+Den persönlichen Anwendungsbereich darfst du für alle drei **zusammen** prüfen, denn alle sind Ratsmitglieder (§ 43 Abs. 2 GO). Danach prüfst du jede Person einzeln.
+
+| Person | Maßgeblicher Personenkreis | Möglicher Vor- oder Nachteil | Unmittelbar? | Ergebnis |
+| --- | --- | --- | --- | --- |
+| **E** (Restaurant 300 m entfernt) | § 31 I 1 Nr. 1 (er selbst) | **Vorteil:** Ein Konkurrent fällt weg, er könnte mehr Umsatz machen. | **Nein.** Die Gäste entscheiden selbst, wo sie essen. Dass sie zu E gehen, ist kein Automatismus. | **durfte mitstimmen** |
+| **F** (Grundstück direkt daneben) | § 31 I 1 Nr. 1 (er selbst) | **Nachteil:** Lärm und Staub beim Abriss, bei Vermietung drohen Mietminderungen. | **Ja.** Die Verwaltung muss den Ratsbeschluss umsetzen. F kann sich Lärm und Staub nicht entziehen. | **durfte nicht mitstimmen** |
+| **G** (Anwalt, vertritt F familienrechtlich) | § 31 I 1 **Nr. 3** (vertritt eine natürliche Person) | **Keiner.** Die Familiensache hat nichts mit dem Abriss zu tun. | (nicht mehr zu prüfen) | **durfte mitstimmen** |
+
+**Folge für die Abstimmung (§ 31 Abs. 6 GO):**
+
+1. Das Ergebnis war **28 Ja zu 28 Nein**. Bei Stimmengleichheit gilt der Antrag als **abgelehnt** (§ 50 GO).
+2. Ohne die Nein-Stimme von F steht es **28 Ja zu 27 Nein**, und der Antrag wäre angenommen.
+3. Die Mitwirkung von F war also **entscheidend für das Ergebnis**. Der Ratsbeschluss ist **rechtswidrig**.
+4. Der Bürgermeister **muss beanstanden** (§ 54 Abs. 2 GO), mit **aufschiebender Wirkung**.
+
+**Gegenprobe des Dozenten:** Hättest du auch bei E die Unmittelbarkeit bejaht, wäre es 27 zu 27 gestanden, also wieder Gleichstand. Dann wäre keine Stimme entscheidend gewesen, und es gäbe keine Beanstandungspflicht.
+
+**Wann wäre E befangen?** Wenn im Sachverhalt stünde, dass E die Feiern und Veranstaltungen übernimmt, die im Kulturhaus gebucht waren. Dann wäre der Vorteil unmittelbar.
+
+### Fall 4: Werkvertrag mit der X-Bau GmbH (Lösung vom 05.10.)
+
+Die Überschrift sagt es: Es geht um den **Abschluss eines Werkvertrags**. Das Ausschreibungsverfahren ist schon gelaufen.
+
+- **E (Schwester ist leitende Angestellte der X-Bau GmbH):**
+  - Die Schwester ist **Angehörige** (§ 31 I 1 Nr. 2 i. V. m. Abs. 5 Nr. 3, Geschwister).
+  - Der Vorteil (Umsatz) entsteht bei der **Firma**. Er ist **unmittelbar**, denn der Vertrag wird nach dem Ratsbeschluss sofort geschlossen.
+  - § 31 II **Nr. 1** (gegen Entgelt beschäftigt, Interessenwiderstreit) würde passen. **Aber:** „Betreffender“ in Abs. 2 kann nach herrschender Meinung nur das **Ratsmitglied selbst** sein. Die Schwester ist kein Ratsmitglied.
+  - **Ergebnis: E durfte mitstimmen.**
+- **F (60 % Mehrheitsgesellschafter, Mitglied der Gesellschafterversammlung):**
+  - § 31 I 1 Nr. 1 i. V. m. **§ 31 II Nr. 2**: Mitglied des Vorstands, Aufsichtsrats **oder eines gleichartigen Organs**.
+  - Die **Gesellschafterversammlung ist ein gleichartiges Organ**, denn sie beschließt für die Firma. Das musst du auslegen.
+  - **Ergebnis: F war befangen und durfte nicht mitstimmen.**
+
+**Hinweis zur Form:** Das Ergebnis am Ende darfst du im Urteilsstil schreiben („F durfte nicht mitstimmen“). Davor müssen aber alle Prüfungsschritte stehen.
+
+### Formulierungshilfe im Gutachtenstil
+
+„Zu prüfen ist, ob der persönliche Anwendungsbereich eröffnet ist. Dieser gilt nach § 43 Abs. 2 GO insbesondere für Ratsmitglieder. C ist Ratsmitglied. Der persönliche Anwendungsbereich ist somit eröffnet.“ Danach folgen Absatz, nächster Prüfungspunkt und wieder ein Zwischenergebnis.
+
+**Klausurregel:** Ist das Ergebnis schon klar (z. B. kein unmittelbarer Vorteil), prüfst du § 31 III und die Rechtsfolge **nicht** mehr. Liegt aber eine Befangenheit vor, prüfst du das Schema **bis zum Ende**, bevor du zur Ausnahme nach Abs. 3 kommst. Die Punkte gibt es für den Weg.
+
+## Einwohner und Bürger: Bürgerbegehren und Einwohnerantrag
+
+**Einfach gesagt:** Normalerweise entscheidet der Rat. Mit einem **Bürgerbegehren** können die Bürger verlangen, dass sie selbst entscheiden. Dann folgt ein **Bürgerentscheid**, der einen Ratsbeschluss sogar wieder kippen kann. Mit einem **Einwohnerantrag** erreicht man weniger: Der Rat muss sich mit dem Thema nur **befassen** und darüber entscheiden.
+
+### Einwohner oder Bürger? (§ 21 GO)
+
+|  | Einwohner | Bürger |
+| --- | --- | --- |
+| Wer? | Alle, die in der Gemeinde wohnen | Wer bei Kommunalwahlen **wahlberechtigt** ist |
+| Voraussetzungen | wohnt in der Gemeinde | Deutsche oder EU-Bürger, mindestens **16 Jahre**, wohnen in der Gemeinde (Einzelheiten im Kommunalwahlgesetz) |
+| Instrument | Einwohnerantrag (§ 25), Anregungen und Beschwerden (§ 24) | Bürgerbegehren und Bürgerentscheid (§ 26) |
+
+### Prüfungsschema: Zulässigkeit eines Bürgerbegehrens (§ 26 GO)
+
+**A. Allgemeine Zulässigkeitsvoraussetzungen**
+
+1. **Verbandskompetenz der Gemeinde:** § 26 I 1 GO i. V. m. Art. 28 II GG, Art. 78 LVerf, § 2 GO. Es muss eine örtliche Angelegenheit sein.
+2. **Organkompetenz des Rates:** § 41 GO, denn die Bürger entscheiden „an Stelle des Rates“.
+
+**B. Besondere Zulässigkeitsvoraussetzungen**
+
+1. **Unterstützerquorum (§ 26 IV):** genug Unterschriften (Tabelle unten)
+2. **Textform und Begründung (§ 26 II 1):** darfst du in einem Punkt zusammen prüfen
+3. **Entscheidungsfrage (§ 26 II 1, § 26 VII 1):** muss mit **Ja oder Nein** beantwortbar sein
+4. **Vertreterbenennung (§ 26 II 2):** „bis zu drei Bürger“, also **mindestens einer, höchstens drei**. Sie sind Ansprechpartner der Verwaltung.
+5. **Kostenschätzung der Verwaltung:** Was kostet die Maßnahme selbst (z. B. Weiterbetrieb des Schwimmbads)? Gemeint sind nicht die Kosten des Begehrens.
+6. (Transparenzerklärung und eidesstattliche Versicherung: laut Dozent nur in Klammern erwähnen)
+7. **Frist (§ 26 III):** siehe unten
+8. **Negativkatalog (§ 26 V 1):** Das Thema darf nicht verboten sein.
+9. **Sperrfrist (§ 26 V 2):** kein Bürgerentscheid zur selben Sache in den **letzten vier Jahren**
+
+### Das Unterstützerquorum (§ 26 Abs. 4 GO)
+
+| Gemeindegröße (Einwohner) | nötige Unterschriften (Anteil der Bürger) |
+| --- | --- |
+| bis 10.000 | 10 % |
+| bis 20.000 | 9 % |
+| bis 30.000 | 8 % |
+| bis 50.000 | 7 % |
+| bis 100.000 | 6 % |
+| bis 200.000 | 5 % |
+| bis 500.000 | 4 % |
+| über 500.000 | 3 % |
+
+**Die Falle:** Die **Gemeindegröße** richtet sich nach den **Einwohnern**. Der **Prozentsatz** wird aber von den **Bürgern** berechnet. Nenne in der Klausur beide Zahlen.
+
+**Warum sinkt der Prozentsatz bei großen Städten?** In einer Großstadt interessiert sich ein Stadtteil oft nicht für die Schließung eines Schwimmbads im anderen Viertel. Außerdem sind 3 % von 500.000 trotzdem sehr viele Menschen.
+
+### Die Frist (§ 26 Abs. 3 GO), der Klausur-Knackpunkt
+
+- Richtet sich das Begehren gegen einen **bekanntgemachten** Ratsbeschluss, gelten **6 Wochen** (Satz 1).
+- Bei einem **nicht bekanntgemachten** Ratsbeschluss gelten **3 Monate** nach dem Sitzungstag (Satz 2). Steht im Sachverhalt nichts von einer Bekanntmachung, nimmst du 3 Monate.
+- **Hemmung (Satz 3):** Ab der Mitteilung, dass ein Begehren geplant ist, bis zur **Mitteilung der Kostenschätzung** läuft die Frist nicht weiter. Diese Tage hängst du hinten an.
+
+**Rechenbeispiel aus dem Fall „Verkauf der Stadtwerke“:**
+
+| Schritt | Datum |
+| --- | --- |
+| Ratsbeschluss (nicht bekanntgemacht) | 02.01. |
+| Fristbeginn (Tag nach der Sitzung) | 03.01. |
+| normales Fristende (3 Monate) | 02.04. |
+| Mitteilung der Initiative an die Verwaltung | 10.01. |
+| Mitteilung der Kostenschätzung | 20.01. |
+| Hemmung | 10 Tage |
+| neues Fristende | 12.04. |
+| Einreichung | 04.04. → **fristgerecht** |
+
+Weitere Prüfpunkte aus dem Fall: Gemeinde mit 10.000 Einwohnern und 8.000 Bürgern. 10 % von 8.000 sind 800, eingereicht wurden 804 Unterschriften, also reicht es. Von drei Vertretern ist einer weggezogen. Zwei reichen, denn das Gesetz sagt „bis zu drei“. Organkompetenz: § 41 I 2 **Buchstabe l** GO (Veräußerung). **Ergebnis:** Das Bürgerbegehren ist zulässig.
+
+### Der Negativkatalog (§ 26 Abs. 5 GO): Darüber gibt es kein Bürgerbegehren
+
+- **Organisation der Gemeindeverwaltung** (z. B. ein Dezernat einsparen)
+- **Haushaltssatzung**, Jahresabschluss
+- **kommunale Abgaben** und privatrechtliche Entgelte (z. B. Grundsteuer-Hebesatz senken)
+- **Planfeststellungsverfahren** und vergleichbare Verfahren
+- **Bauleitpläne** (Aufstellung, Änderung, Aufhebung)
+
+Der Katalog ist **abschließend**. Fällt das Thema unter keinen Punkt, ist es insoweit zulässig. Laut Dozent musst du den Katalog in der Klausur nicht abschreiben. Es reicht festzustellen, dass keiner der Punkte betroffen ist.
+
+### Einwohnerantrag (§ 25 GO)
+
+- **Wer?** Einwohner, die mindestens **14 Jahre** alt sind und seit mindestens **drei Monaten** in der Gemeinde wohnen. Die Staatsangehörigkeit spielt keine Rolle.
+- **Was?** Der Rat soll über eine bestimmte Angelegenheit **beraten und entscheiden**, für die er **gesetzlich zuständig** ist.
+- **Unterschriften:** ein Mindestanteil der Einwohner, je nach Gemeinde, mit einer Höchstzahl. Schlag die genauen Zahlen in § 25 Abs. 3 deiner Gesetzessammlung nach.
+- **Zulässigkeit:** Der Rat stellt **unverzüglich** fest, ob der Antrag zulässig ist (§ 25 Abs. 7). Die Voraussetzungen müssen beim **Eingang** des Antrags vorliegen (§ 25 Abs. 6).
+- **Hinweis:** Das Prüfungsschema des Dozenten zum Einwohnerantrag (Anlage 23) und die Besprechung vom 27.11. werden noch ergänzt, sobald die Aufnahme fertig transkribiert ist.
+
+## Klausurtechnik: Gutachtenstil, Punktabzüge, typische Fallen
+
+**Einfach gesagt:** Im Gutachten tust du so, als wüsstest du das Ergebnis noch nicht. Du stellst eine Frage, nennst die Regel, schaust in den Sachverhalt und kommst erst dann zur Antwort. Und das machst du für **jeden** Prüfungspunkt einzeln.
+
+### Die vier Schritte für jeden Prüfungspunkt
+
+1. **Obersatz (Hypothese):** „Zu prüfen ist, ob …“, „Es stellt sich die Frage, ob …“ oder „In Betracht kommt ein Verstoß gegen § 43 Abs. 1 GO.“
+2. **Voraussetzungen und Definition:** Was verlangt das Gesetz? Hier bleibst du abstrakt und erwähnst den Fall noch nicht.
+3. **Subsumtion:** „Laut Sachverhalt …“. Passt der Fall auf die Voraussetzungen?
+4. **Zwischenergebnis:** „Insofern ist der persönliche Anwendungsbereich eröffnet.“ oder „Die Organkompetenz des Rates ist mithin gegeben.“
+
+**Danach:** neuer Absatz, nächster Prüfungspunkt. Der Dozent empfiehlt kleine Zwischenüberschriften, damit du die Prüfungspunkte nicht vermischst.
+
+**Nie** mit einer echten Frage einleiten („Ist C befangen?“). Immer im Gutachtenstil.
+
+### Kurz oder lang?
+
+- **Unproblematisch = kurz.** Steht im Sachverhalt, dass es um Ratsmitglieder geht, reicht ein Satz. Steht nichts zum Verfahren, reicht der Satz „Mangels anderer Angaben im Sachverhalt ist von …“.
+- **Problem = ausführlich.** Ausführlich wirst du dort, wo der Sachverhalt Hinweise gibt: die 3-Monatsfrist mit Hemmung, die Hauptsatzung, Befangenheit, Unmittelbarkeit.
+
+### Wofür der Dozent Punkte abzieht (bis zu 5 % für die Form)
+
+- dauerhaft in den **Korrekturrand** schreiben (einmal ist okay)
+- **unstrukturiert** prüfen, sodass man nicht erkennt, was gerade geprüft wird
+- viel durchstreichen und mit „x1, x2, siehe Seite …“ hin und her verweisen
+- **nicht in ganzen Sätzen** schreiben
+- nur das Ergebnis nennen und Prüfungspunkte weglassen: Dann reicht es laut Dozent nicht zum Bestehen.
+
+### Die Fallen, in die laut Dozent viele tappen
+
+1. **Hauptsatzung übersehen:** Hier gilt die Fiktion des § 49 I 2 nicht, sondern § 7 III 3 GO mit der Mehrheit der gesetzlichen Mitgliederzahl.
+2. **Sachverhalt nur einmal lesen.** Lies ihn mehrfach. Jedes Wort wie „Hauptsatzung“ oder „angestellter“ Geschäftsführer ist ein Hinweis.
+3. **Die Fragestellung nicht genau beantworten.** Wird gefragt „Wie wird der Rechtsamtsleiter antworten?“, baust du dein Gutachten genau darauf auf.
+4. **Beim freien Mandat nicht alle vier Rechte nennen.**
+5. **Beim Bürgerbegehren Einwohner und Bürger verwechseln.**
+6. **„Betreffender“ in § 31 II falsch verstehen:** Gemeint ist nur das Ratsmitglied selbst.
+7. **Organkompetenz Buchstabe l statt m** bei öffentlichen Einrichtungen (§ 41 I 2 GO).
+
+### Hilfsmittel
+
+- Erlaubt ist die Gesetzessammlung (in der Probeklausur: „Pappermann“). **Markieren ist erlaubt.** Markiere dir vorher: § 31 II „Betreffender“, § 31 III Nr. 1, § 7 III 3, § 49 I 2, § 26 III und IV, § 41 I 2 Buchstaben f, l, m.
+- Du brauchst auch das **Kommunalwahlgesetz**: § 3 (Zahl der Ratsmitglieder) und § 46c (Bürgermeisterwahl, Stichwahl).
+
+### Gleiche Technik wie in AVR
+
+Der Dozent betont: Das Gutachten im Kommunalrecht funktioniert genauso wie in AVR beim Verwaltungsakt (§ 35 VwVfG). Es sind nur andere Vorschriften und andere Tatbestandsmerkmale. Wer es in einem Fach kann, kann es im anderen auch.
+
+## Spickzettel: die wichtigsten Paragraphen und Merksätze
+
+| Norm | Inhalt in einem Satz |
+| --- | --- |
+| Art. 28 II 1 GG, Art. 78 LVerf, §§ 1, 2 GO | Gemeinde darf alle örtlichen Angelegenheiten selbst regeln (Verbandskompetenz). |
+| § 3 II GO | Pflichtaufgaben zur Erfüllung nach Weisung |
+| § 7 GO | Generalklausel für Satzungen; Abs. 3 Satz 3: Hauptsatzung nur mit Mehrheit der gesetzlichen Mitgliederzahl |
+| § 8 GO | Öffentliche Einrichtungen (wirtschaftlich, sozial, kulturell); Abs. 2: alle Einwohner dürfen sie nutzen |
+| § 21 GO | Einwohner und Bürger |
+| § 25 GO | Einwohnerantrag (ab 14 Jahren, Rat muss beraten und entscheiden) |
+| § 26 GO | Bürgerbegehren und Bürgerentscheid (Quorum Abs. 4, Frist Abs. 3, Negativkatalog und Sperrfrist Abs. 5) |
+| § 31 GO | Befangenheit (Abs. 1 Personen, Abs. 2 Funktionen, Abs. 3 Ausnahmen, Abs. 4 Raum verlassen, Abs. 5 Angehörige, Abs. 6 Folgen) |
+| § 40 II 2 GO | Bürgermeister ist kraft Gesetzes Ratsmitglied |
+| § 41 GO | Abschließender Zuständigkeitskatalog des Rates (f Satzungen, l Veräußerung, m öffentliche Einrichtungen) |
+| § 43 I GO | Freies Mandat (Mitwirkung, Information, Störungsbeseitigung, Gleichbehandlung) |
+| § 49 GO | Beschlussfähigkeit: mehr als die Hälfte; Satz 2 Fiktion |
+| § 50 GO | Abstimmung mit Stimmenmehrheit, Enthaltungen zählen nicht |
+| § 51 GO | Sitzungsleitung, Ordnung, Hausrecht; Ordnungsgeld und Ausschluss bis zu 5 Sitzungen |
+| § 54 GO | Widerspruch (kann, Abs. 1) und Beanstandung (muss, Abs. 2), aufschiebende Wirkung |
+| § 62 GO | Bürgermeister leitet und verteilt die Geschäfte, Dienstvorgesetzter |
+| § 67 GO | Ehrenamtliche Stellvertreter: Sitzungsleitung und Repräsentation |
+| § 68 GO | Allgemeiner Vertreter (Beigeordneter): Verwaltung |
+| § 122 GO | Aufsichtsbehörde: Beanstandungs- und Aufhebungsrecht |
+| § 3 KWahlG | Zahl der Ratsmitglieder nach Einwohnern |
+| § 46c KWahlG | Bürgermeister braucht mehr als 50 %, sonst Stichwahl; Gleichstand: Los |
+| § 27 I OBG NRW | Ermächtigung für ordnungsbehördliche Verordnungen |
+
+### Merksätze zum Auswendiglernen
+
+- **Zwei Organe:** Rat und Bürgermeister.
+- **Satzung braucht keine Extra-Erlaubnis, Verordnung schon.**
+- **„Hauptsatzung“ im Sachverhalt = § 7 III 3, nicht § 49 I 2.**
+- **Freies Mandat = vier Rechte, immer alle vier nennen.**
+- **Befangen = Person + Vor- oder Nachteil + unmittelbar, dann Ausnahme prüfen.**
+- **Unmittelbar = kein wesentlicher Zwischenschritt mehr** (z. B. Vergabeverfahren fehlt → nicht unmittelbar).
+- **„Betreffender“ in § 31 II = nur das Ratsmitglied selbst.**
+- **Gruppeninteresse (Steuer für alle) = keine Befangenheit (§ 31 III Nr. 1).**
+- **Beanstanden muss der Bürgermeister, widersprechen kann er.**
+- **Gemeindegröße nach Einwohnern, Prozent nach Bürgern.**
+- **Bürgerbegehren gegen nicht bekanntgemachten Beschluss: 3 Monate + Hemmung bis zur Kostenschätzung.**
+- **Punkte gibt es für den Weg, nicht nur für das Ergebnis.**
+
+### Noch nicht im Skript
+
+**Stand 16.12., alle 64 Aufnahmen sind transkribiert.** Eingearbeitet sind jetzt auch die Befangenheitsfälle 3 und 4 mit Lösung, die Beigeordnetenwahl mit der Ausnahme nach § 31 Abs. 3, § 9 GO und der Zugang zu öffentlichen Einrichtungen. Die Aufnahme „Aufgaben der Gemeinde und Organigramm“ bestätigt, was oben schon steht. Nicht als Aufnahme vorhanden sind die schriftliche Musterlösung der Probeklausur und die Anlage 23 (Einwohnerantrag). Dafür bitte die Unterlagen im Kursraum nutzen.

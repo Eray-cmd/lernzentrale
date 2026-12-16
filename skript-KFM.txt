@@ -1,0 +1,412 @@
+# KFM – Lernskript (einfach erklärt)
+
+
+## So benutzt du dieses Skript
+
+KFM steht für **Kommunales Finanzmanagement**. Gebucht wird in der **Doppik** (doppelte Buchführung) nach dem NKF in NRW. Auch diese Klausur dauert **240 Minuten**.
+
+**Wichtigste Ansage des Dozenten:** Buchungssätze und Wertbewegungen machen etwa **40 % der Klausur** aus. Wer damit Schwierigkeiten hat, sollte früh Hilfe holen. Sonst wird es schwer, die 50 % zu erreichen.
+
+Jedes Kapitel hat dieselbe Form: **Einfach gesagt**, **Das Wichtige**, **Beispiel mit Buchungssatz**, **Klausurfalle**.
+
+**Grundlage:** deine Unterlagen (Buchungssätze vom 09.10. und 16.10., Inventur und Bilanz vom 11.09., Lernzettel Doppik, Haushaltsplanung) und die Vorlesungen vom 02.10., 20.11., 27.11. und 11.12. Noch in der Transkription sind unter anderem 18.09., 07.10., 09.10. (Hausaufgabe), 06.11. und der lange Teil vom 11.12. Die ergänze ich, sobald sie fertig sind.
+
+**Update 16.12.:** Alle 64 Aufnahmen sind jetzt ausgewertet. Neu sind die Konten für Investition und Finanzierung (68/78, 69/79), die drei Schritte einer Rückstellung (bilden, nutzen, auflösen), der Haushaltsausgleich nach § 75 GO und die Anzeigepflicht. Beides hat der Dozent am 11.12. als mögliche Klausuraufgabe genannt.
+
+**Kontennummern:** In der Klausur nimmst du die **zweistelligen Konten** und suchst das genaue Konto in den **Anlagen** (Kontenrahmen, Anlage 20; Ergebnis- und Finanzrechnung, Anlage 21). Lern die wichtigsten Nummern trotzdem auswendig, das spart viel Zeit.
+
+## Grundlagen: Inventur, Inventar, Bilanz
+
+**Einfach gesagt:** Die Stadt zählt einmal im Jahr alles, was sie hat und was sie schuldet (**Inventur**). Das schreibt sie in eine lange Liste (**Inventar**). Daraus macht sie eine kurze Übersicht mit zwei Seiten (**Bilanz**): Links steht, was da ist, rechts, wie es bezahlt wurde.
+
+### Inventur und Inventar
+
+- **Inventur:** die körperliche Bestandsaufnahme, **jedes Jahr**. Laut Folie gelten erleichterte Abstände: bewegliche Vermögensgegenstände bis 5 Jahre, unbewegliche bis 10 Jahre.
+- **Inventar (§ 91 GO NRW):** das ausführliche Bestandsverzeichnis aller **Vermögensteile und Schulden** zu einem Stichtag, nach **Art, Menge und Wert**.
+
+### Die Bilanz
+
+| Aktiva (Mittelverwendung: Was ist da?) | Passiva (Mittelherkunft: Wie ist es finanziert?) |
+| --- | --- |
+| **Anlagevermögen** (langfristig): Grundstücke, Gebäude, Infrastruktur, Fahrzeuge, Betriebs- und Geschäftsausstattung, Finanzanlagen | **Eigenkapital**: allgemeine Rücklage, Sonderrücklagen, Ausgleichsrücklage, Jahresüberschuss oder -fehlbetrag |
+| **Umlaufvermögen** (kurzfristig): Vorräte, Forderungen, liquide Mittel | **Sonderposten**: für Zuwendungen, Beiträge, Gebührenausgleich |
+| **Aktive Rechnungsabgrenzung** | **Rückstellungen**: Pensionen, Deponien und Altlasten, Instandhaltung, sonstige |
+|  | **Verbindlichkeiten**: Kredite für Investitionen, Kredite zur Liquiditätssicherung, aus Lieferungen und Leistungen |
+|  | **Passive Rechnungsabgrenzung** |
+
+**Die Grundformel:** Vermögen − Schulden (Fremdkapital) = **Reinvermögen (Eigenkapital)**. Beispiel vom Dozenten: 580.000 € Vermögen − 380.000 € Kredite = **200.000 € Eigenkapital**. Beide Seiten der Bilanz sind immer gleich groß.
+
+### Was ist an der kommunalen Bilanz besonders?
+
+- **Sonderposten:** Mittel Dritter für einen festgelegten Zweck, z. B. ein Landeszuschuss. Sie müssen auf der Passivseite stehen (Passivierungspflicht).
+- **Eigenkapital** ist bei der Kommune eine **Rechengröße**. Es heißt allgemeine Rücklage und Ausgleichsrücklage statt Stammkapital und Gewinnrücklage wie in der Privatwirtschaft.
+
+### Kommune vs. Privatwirtschaft
+
+|  | Privatwirtschaft | Kommune |
+| --- | --- | --- |
+| Ziel | **Gewinn** (Maximalprinzip) | **Aufgabenerfüllung** (Minimalprinzip, Wirtschaftlichkeit nach § 75 GO) |
+| Rechnungswesen | vieles intern, nach außen nur GuV und Bilanz | **fast alles öffentlich**, weil es um Steuergeld geht (Transparenz) |
+
+### Das Drei-Komponenten-System (kann abgefragt werden!)
+
+1. **Ergebnisrechnung (Ergebnisplan):** Erträge und Aufwendungen, also Ressourcenaufkommen und Ressourcenverbrauch. Am Jahresende ergibt sich ein Plus oder Minus, das mit dem Eigenkapital verrechnet wird.
+2. **Finanzrechnung (Finanzplan):** Einzahlungen und Auszahlungen. Sie ist immer betroffen, wenn **Konto 18 (liquide Mittel)** im Buchungssatz steht.
+3. **Bilanz:** Vermögen und Kapital zum Stichtag.
+
+Die Erträge und Aufwendungen teilen sich in **drei Schubladen**: **ordentlich**, **Finanzergebnis** und **außerordentlich**. Das solltest du für die Prüfung wissen.
+
+### Vier Begriffe, die du trennen musst
+
+| Begriff | Was passiert? |
+| --- | --- |
+| **Einzahlung** | liquide Mittel nehmen zu |
+| **Auszahlung** | liquide Mittel nehmen ab |
+| **Ertrag** | Jahresergebnis bzw. Eigenkapital steigt |
+| **Aufwand** | Jahresergebnis bzw. Eigenkapital sinkt |
+
+**Beispiele aus der Übung „Haushaltsgrößen“:** Gewerbesteuer 150 Mio. € sind Einzahlung **und** Ertrag. Abschreibungen 300.000 € sind **nur Aufwand**. Kredit zur Liquiditätssicherung 20 Mio. € ist **nur Einzahlung**, kein Ertrag.
+
+## Konten und Buchungssätze
+
+**Einfach gesagt:** Jede Buchung verändert **zwei** Konten gleichzeitig, deshalb „doppelte“ Buchführung. Der Buchungssatz lautet immer **„Soll an Haben“**. Links steht das Konto, das im Soll gebucht wird, rechts das Konto, das im Haben gebucht wird.
+
+### Die Kontenklassen (Anlage 20)
+
+| Erste Ziffer | Bedeutung | Wichtige Konten |
+| --- | --- | --- |
+| **0 und 1** | **Aktiva** (Vermögen) | 03 Gebäude, 07 Maschinen und Fahrzeuge, 08 Betriebs- und Geschäftsausstattung, 09 Anlagen im Bau, 15 Vorräte, **18 liquide Mittel** |
+| **2 und 3** | **Passiva** (Kapital und Schulden) | 23 Sonderposten, 25 bis 28 Rückstellungen, 32 Kredite für Investitionen, 33 Kredite zur Liquiditätssicherung |
+| **4** | **Erträge** | 41 Zuwendungen und allgemeine Umlagen, 45 Erträge aus Zuschreibungen (laut Unterricht) |
+| **5** | **Aufwendungen** | 50 Personal, 51 Versorgung, 52 Sach- und Dienstleistungen, 53 Transferaufwendungen, 54 sonstige ordentliche Aufwendungen, 55 Zinsen, **57 Abschreibungen** |
+| **6** | **Einzahlungen** (Finanzrechnung) | 61 Zuwendungen, 65 privatrechtliche Leistungsentgelte |
+| **7** | **Auszahlungen** (Finanzrechnung) | 70 Personal, 72 Sach- und Dienstleistungen, 73 Transfer, 74 sonstige, 75 Zinsen |
+
+### Das T-Konto („Buchhalternase“)
+
+- **Aktivkonto:** Anfangsbestand und Zugänge stehen im **Soll** (links), Abgänge und Schlussbestand im **Haben** (rechts).
+- **Passivkonto:** genau umgekehrt. Anfangsbestand und Zugänge stehen im **Haben**, Abgänge und Schlussbestand im **Soll**.
+- **Aufwand** steht im **Soll**, **Ertrag** im **Haben**.
+- Laut Dozent: **auswendig lernen**, wo Anfangs- und Schlussbestand hinkommen.
+
+### Die vier Wertbewegungen in der Bilanz
+
+| Wertbewegung | Was passiert | Beispiel |
+| --- | --- | --- |
+| **Aktivtausch** | Ein Aktivkonto steigt, ein anderes sinkt. Die Bilanzsumme bleibt gleich. | Fahrzeug bar gekauft: **07 an 18** |
+| **Passivtausch** | Ein Passivkonto steigt, ein anderes sinkt. | Verbindlichkeit wird in einen Kredit umgewandelt |
+| **Aktiv-Passiv-Mehrung** (Bilanzverlängerung) | Beide Seiten steigen. | Kredit aufgenommen: **18 an 32** (oder 33) |
+| **Aktiv-Passiv-Minderung** (Bilanzverkürzung) | Beide Seiten sinken. | Rechnung (Verbindlichkeit) wird per Bank bezahlt |
+
+### Der „Plus-20-Trick“ für die Finanzrechnung
+
+Ist ein Aufwand oder Ertrag **zahlungswirksam** (Konto 18 steht im Buchungssatz), rechnest du **vorne plus 2**, und du hast das Ein- oder Auszahlungskonto.
+
+| Buchungssatz | Ergebnisrechnung | Finanzrechnung |
+| --- | --- | --- |
+| Gehälter bezahlt: **50 an 18** | 50 Personalaufwand | **70** Personalauszahlung |
+| Strom bezahlt: **52 an 18** | 52 Sach- und Dienstleistungen | **72** |
+| Kreisumlage bezahlt: **53 an 18** | 53 Transferaufwand | **73** |
+| Zinsen bezahlt: **55 an 18** | 55 Zinsaufwand | **75** |
+| Zuwendung für eine Ausstellung erhalten: **18 an 41** | 41 Zuwendungen | **61** |
+
+**Merkhilfe:** Stehen die **liquiden Mittel im Haben**, ist es eine **Auszahlung** (Konto 7x). Stehen sie im **Soll**, ist es eine **Einzahlung** (Konto 6x).
+
+**Achtung:** Der Trick klappt **nur bei Aufwand oder Ertrag**. Bei 07 an 18 (Fahrzeugkauf) ist kein 4er- oder 5er-Konto dabei. Das ist eine **Investitionstätigkeit** in der Finanzrechnung. Konto und Zeile sind gesetzlich fest verknüpft, z. B. 41 und 61 jeweils in Zeile 2. Die Zeilen liest du in **Anlage 21** ab.
+
+**Wenn der Plus-20-Trick nicht geht (27.11.):** Steht im Buchungssatz **kein Ertrag und kein Aufwand**, aber Geld fließt, geht es fast immer um **Investitions- oder Finanzierungstätigkeit**. Das taucht **nur in der Finanzrechnung** auf. Laut Dozent lohnt es sich, diese vier Konten auswendig zu kennen:
+
+|  | Einzahlung | Auszahlung |
+| --- | --- | --- |
+| **Investitionstätigkeit** (Wertgegenstand kaufen oder verkaufen, Zuschuss dafür) | **68** | **78** |
+| **Finanzierungstätigkeit** (Kredit aufnehmen oder tilgen) | **69** | **79** |
+
+- **Zeilen der Finanzrechnung bei Krediten:** **33 und 34** sind Einzahlungen (Kredit aufnehmen), **35 und 36** sind Auszahlungen (tilgen). Eselsbrücke des Dozenten: **Investitionskredit = niedrigere Nummer, Liquiditätskredit = höhere Nummer.**
+- **Software und Lizenzen** gehören in Zeile 29 (sonstige Investitionsauszahlungen).
+- **Zweite Ausnahme:** Wurde vorher eine **Forderung oder Verbindlichkeit** gebucht (z. B. erst Rechnung erhalten, später bezahlen), klappt der Trick bei der Zahlung auch nicht. Dann schaust du, auf welches Aufwands- oder Ertragskonto die ursprüngliche Buchung lief.
+
+### Das Belegjournal: Strich-Regel
+
+- Bei jedem Buchungssatz gibst du an, welche Zeile der Ergebnisrechnung und welche der Finanzrechnung betroffen ist.
+- **Ist Konto 18 nicht im Buchungssatz, kommt in die Spalte Finanzrechnung ein Strich.** Laut Dozent zeigst du damit, dass du mitgedacht hast.
+- **Nur Ergebnisrechnung** (kein Geld fließt): Abschreibungen, Rückstellungen, Auflösung von Sonderposten, aktivierte Eigenleistungen.
+- **Nur Finanzrechnung** (kein Aufwand oder Ertrag): Kauf von Anlagevermögen, Kreditaufnahme und -tilgung, Eingang eines Investitionszuschusses (18 an 23).
+
+### Weitere Buchungen aus dem Unterricht
+
+- **Vorräte gekauft:** 15 an 18. Werden daraus in Eigenleistung Anlagen gebaut: **09 Anlagen im Bau an 15**. Beides ist ein **Aktivtausch**.
+- **Bürotische bar gekauft:** 08 an 18 (Betriebs- und Geschäftsausstattung).
+- **Rechnungen:** In der Klausur werden Rechnungen laut Dozent meist **direkt bezahlt**, ohne vorher eine Verbindlichkeit zu buchen.
+
+### Rechnungsabgrenzung (Jahreswechsel)
+
+- **Zahlung vorher, Aufwand oder Ertrag gehört ins nächste Jahr:** **aktive oder passive Rechnungsabgrenzung** (ARAP oder PRAP).
+- **Zahlung erst im nächsten Jahr, Aufwand oder Ertrag gehört ins alte Jahr:** **antizipative Abgrenzung**. Gebucht wird über eine **sonstige Forderung** oder **sonstige Verbindlichkeit**. Der Dozent nennt das „Luft buchen“, mit Merkwort **AS** (antizipativ = sonstige).
+
+## Sonderfälle: Abschreibung, Zuschreibung, Sonderposten, Rückstellungen
+
+### Abschreibung (AfA)
+
+**Einfach gesagt:** Ein Auto verliert jedes Jahr an Wert. Diesen Wertverlust bucht die Stadt jedes Jahr als **Aufwand**. Das Geld ist dabei schon beim Kauf geflossen, deshalb fließt jetzt kein Geld mehr.
+
+- **Jahresabschreibung = Anschaffungs- oder Herstellungskosten ÷ Nutzungsdauer** (linear, § 36 KomHVO)
+- **Im ersten Jahr:** Jahresabschreibung ÷ 12 × Nutzungsmonate. **Der Monat der Anschaffung zählt voll mit.**
+- **Buchungssatz:** **57 Abschreibungen an** das Vermögenskonto (03 Gebäude, 07 Fahrzeuge usw.)
+- Die Abschreibung ist **ergebniswirksam**, aber **nicht zahlungswirksam**. Die Finanzrechnung bekommt einen Strich.
+
+**Die Aufgabe aus dem Unterricht (Stadt L, alles 2025):**
+
+| Gegenstand | Kauf (Buchungssatz) | Preis | Nutzungsdauer | AfA pro Jahr | Kaufdatum | Monate 2025 | AfA 2025 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PKW | 07 an 18 | 25.000 € | 10 Jahre | 2.500 € | November | 2 | **416,67 €** |
+| LKW | 07 an 18 | 80.000 € | 15 Jahre | 5.333,33 € | 03.03. | 10 | **4.444,44 €** |
+| Photovoltaikanlage | 07 an 18 | 30.000 € | 25 Jahre | 1.200 € | Mai | 8 | **800 €** |
+| Feuerwehrgebäude | 03 an 18 | 3.000.000 € | 80 Jahre | 37.500 € | 12.06. | 7 | **21.875 €** |
+
+Abschreibungsbuchung jeweils: **57 an 07** bzw. **57 an 03**.
+
+**Rechenweg am LKW:** 80.000 € ÷ 15 = 5.333,33 € pro Jahr. Dann 5.333,33 € ÷ 12 × 10 Monate (März bis Dezember) = 4.444,44 €.
+
+### Geringwertige Wirtschaftsgüter (unter 800 €)
+
+Beispiel: Dienstfahrrad für 700 €, bar bezahlt. Die Kommune hat zwei Wege:
+
+- **Variante A, sofort als Aufwand:** **54 an 18** 700 €. Danach gibt es keine Abschreibung.
+- **Variante B, aktivieren und sofort voll abschreiben:** **07 an 18** 700 € und dann **57 an 07** 700 €. Beide Buchungssätze angeben!
+- Manche Kommunen haben die Grenze bei 410 € gelassen. Dann wird über die Nutzungsdauer normal abgeschrieben.
+
+### Außerplanmäßige Abschreibung und Zuschreibung
+
+- **Außerplanmäßige Abschreibung:** zusätzlicher, **dauerhafter** Wertverlust, z. B. ein beschädigtes Fahrzeug.
+- **Zuschreibung:** Der Wert steigt wieder. Buchung: **Vermögenskonto an 45 Erträge aus Zuschreibung**.
+  - Beispiel: Der Stadtrat ändert seine Meinung, die Garagen werden doch nicht abgerissen. Buchung: **03 an 45**.
+  - Beispiel: Beteiligungen sind **dauerhaft** (nicht nur kurzfristig) mehr wert. Buchung: **11 an 45**.
+- **Wirkung:** ergebniswirksame Bilanzverlängerung. Das Anlagevermögen steigt, der Ertrag erhöht indirekt das Eigenkapital.
+
+### Sonderposten (Zuschüsse von Dritten)
+
+**Einfach gesagt:** Das Land schenkt der Stadt Geld für ein Elektroauto. Dieses Geld zählt nicht sofort als Ertrag. Es wird über die Jahre **zusammen mit dem Auto** „verbraucht“.
+
+1. **Zuschuss geht ein:** **18 an 23** (Sonderposten). Das ist **nicht ergebniswirksam**, denn es ist kein Ertrag im Buchungssatz.
+2. **Jährlich auflösen:** **23 an 41**. Dabei entsteht ein Ertrag, die Passiva nehmen ab.
+3. **Große Regel (vom Dozenten in Großbuchstaben):** **Der Sonderposten wird PARALLEL zur AfA aufgelöst, mit gleichem Schicksal wie der Gegenstand: gleiche Nutzungsdauer und gleiche Monate.**
+4. Ausnahme: Erschließungsbeiträge.
+
+**Hausaufgabe 16.10., Auflösung im Jahr 2025:**
+
+| Gegenstand | Zuschuss (18 an 23) | Nutzungsdauer | Monate 2025 | Auflösung 2025 (23 an 41) |
+| --- | --- | --- | --- | --- |
+| PKW | 4.000 € | 10 Jahre | 2 | **66,67 €** |
+| LKW | 8.000 € | 15 Jahre | 10 | **444,44 €** |
+| Photovoltaikanlage | 2.500 € | 25 Jahre | 8 | **66,67 €** |
+| Feuerwehrgebäude | 120.000 € | 80 Jahre | 7 | **875 €** |
+
+**Fall Elektroauto:** Gekauft am 02.02.2025, der Zuschuss kommt erst im Mai. Die Monate, die schon vergangen sind, werden bei der Auflösung **nachgeholt**. Der Sonderposten läuft immer im Gleichschritt mit der AfA.
+
+### Rückstellungen
+
+**Einfach gesagt:** Die Stadt weiß, dass sie später etwas zahlen muss, aber noch nicht genau wann oder wie viel. Sie bucht den Aufwand schon jetzt.
+
+**Buchungssatz: Aufwandsart an Rückstellungsart**
+
+| Anlass | Buchungssatz |
+| --- | --- |
+| Pensionen, aktives Personal | **50 an 25** |
+| Pensionen, Versorgungsempfänger | **51 an 25** |
+| unterlassene Instandhaltung | **52 an 27** |
+| Prozesskostenrisiko | **54 an 28** (52 an 28 akzeptiert der Dozent auch) |
+| nicht genommener Urlaub, Arbeitszeitguthaben | **50 an 28** |
+
+- **26** sind Rückstellungen für **Deponien und Altlasten**, nicht für Prozesskosten. Die gehören in **28** (sonstige).
+- **Wirkung:** Passivmehrung mit Aufwand. Das Eigenkapital sinkt indirekt.
+- Rückstellungen sind **nur ergebniswirksam**, es fließt kein Geld.
+- Wird eine Rückstellung später nicht gebraucht, wird sie aufgelöst (Ertrag).
+
+#### Das Leben einer Rückstellung in drei Schritten (06.11.)
+
+**1. Bilden oder aufstocken (Zuführung): Aufwand an Rückstellung**
+
+- Instandhaltung (z. B. Schaden an einer Mauer entdeckt): **52 an 27**
+- Urlaub und Überstunden: **50 an 28**. Nur aktives Personal hat offenen Urlaub oder Überstunden.
+- Pensionen: **50 an 25** für aktives Personal, **51 an 25** für Personal im Ruhestand.
+- Neue Kostenschätzung höher? Letztes Jahr wurden 50.000 € gebildet, jetzt kostet es 80.000 €. Dann **führst du 30.000 € zu**, wieder mit Aufwand an Rückstellung.
+
+**2. Nutzen (Inanspruchnahme): spiegelverkehrt, Rückstellung an Aufwand**
+
+Erst wird die echte Rechnung ganz normal gebucht. Danach „neutralisierst“ du den Aufwand mit der Rückstellung, zum Beispiel **27 an 52**.
+
+- Die Rückstellung ist das **Limit**. Hast du 20.000 € zurückgestellt und die Rechnung kostet 21.000 €, nutzt du nur 20.000 €. Die restlichen 1.000 € bleiben Aufwand.
+- Kostet es nur 18.000 €, nutzt du 18.000 €. Auf dem Rückstellungskonto bleiben 2.000 € übrig.
+- Wegen des **Saldierungsverbots** wird nichts einfach gestrichen. Jede Bewegung bekommt ihren eigenen Buchungssatz.
+
+**3. Rest auflösen: Rückstellung an Ertrag (45)**
+
+Die übrigen 2.000 € löst du **ertragswirksam** auf, zum Beispiel **27 an 45**. **Aber nur**, wenn im Geschäftsvorfall steht, dass die Maßnahme **abgeschlossen** ist.
+
+**Klausurfalle Sonderposten:** Kommt der Zuschuss später als der Kauf (z. B. Kauf im Februar, Zuschuss im Mai), holst du die Auflösung für die vergangenen Monate **auf einen Schlag nach**. Danach läuft sie wieder Monat für Monat mit.
+
+## Haushaltsplanung und Haushaltssatzung
+
+**Einfach gesagt:** Bevor das Jahr beginnt, plant die Stadt, was sie einnehmen und ausgeben wird. Das ist der **Haushaltsplan**. Der Rat beschließt ihn mit der **Haushaltssatzung**. Erst dann darf die Verwaltung das Geld ausgeben.
+
+### Die drei Phasen des Haushaltswesens
+
+1. **Haushaltsplanung** (vorher)
+2. **Haushaltswirtschaft** (während des Jahres)
+3. **Jahresabschluss** (nachher)
+
+### Die zwei Paragraphen, die du kennen musst
+
+- **§ 78 GO NRW: Haushaltssatzung**
+- **§ 79 GO NRW: Haushaltsplan**
+
+Laut Dozent sind beide wichtig, auch wie man sie zitiert. Details folgen aus der Aufnahme vom 11.12., die noch transkribiert wird.
+
+### Wer braucht den Haushaltsplan?
+
+| Wer | Wofür |
+| --- | --- |
+| **Rat** (Politik) | Überblick, wofür Geld da ist und wo Handlungsspielraum besteht |
+| **Bund und Land** | Statistik |
+| **Örtliche und überörtliche Prüfung** | Rechtmäßigkeit prüfen (eigenes Rechnungsprüfungsamt, Gemeindeprüfungsanstalt) |
+| **Öffentlichkeit** | Transparenz: Ergebnis- und Finanzplan zeigen sogar das Ergebnis des Vorjahres |
+
+### Ergebnisplan oder Finanzplan?
+
+- **Ergebnisplan:** geplante **Erträge und Aufwendungen** (inklusive Abschreibungen)
+- **Finanzplan:** geplante **Ein- und Auszahlungen** (inklusive Investitionen)
+- Beide zeigen das aktuelle Haushaltsjahr und die **mittelfristige Planung** für die drei Folgejahre.
+
+### Beispiel: Schwimmbad mit neuer Rutsche
+
+**Annahmen:** Rutsche für 150.000 €, Inbetriebnahme 01.07.2026, Nutzungsdauer 15 Jahre. Besuchererlöse 2,5 Mio. €, Unterhaltung 3 Mio. €, Personal 1 Mio. €. Erlöse und Kosten steigen jährlich um 10 %.
+
+| Position | Plan | 2026 | 2027 | 2028 | 2029 |
+| --- | --- | --- | --- | --- | --- |
+| Auszahlung für Baumaßnahme Rutsche | Finanzplan | 150.000 | 0 | 0 | 0 |
+| Abschreibung Rutsche | Ergebnisplan | 5.000 | 10.000 | 10.000 | 10.000 |
+| Leistungsentgelte (Ertrag bzw. Einzahlung) | beide | 2.500.000 | 2.750.000 | 3.025.000 | 3.327.500 |
+| Sach- und Dienstleistungen | beide | 3.000.000 | 3.300.000 | 3.630.000 | 3.993.000 |
+| Personal | beide | 1.000.000 | 1.100.000 | 1.210.000 | 1.331.000 |
+
+**Rechenweg:** Die AfA pro Jahr beträgt 150.000 € ÷ 15 = 10.000 €. Für 2026 sind es 10.000 € ÷ 12 × 6 Monate (Juli bis Dezember) = 5.000 €. Die Erlöse rechnest du jedes Jahr mal 1,1.
+
+**Merke:** Der Kauf der Rutsche steht **nur im Finanzplan**. Die Abschreibung steht **nur im Ergebnisplan**.
+
+### Umlagen
+
+- **Kreisumlage** und **Landschaftsumlage** zahlt die Gemeinde über **Konto 53** (Transferaufwendungen), bei Zahlung über **73**.
+- Im Kontenrahmen stehen sie bei 53 nur als „allgemeine Umlagen“, ohne ihren Namen. Laut Dozent gehören sie trotzdem dorthin.
+- Steuern teilen sich Bund, Land und Gemeinde. Die Verteilung kommt laut Dozent **nicht** in der Klausur dran.
+
+### Haushaltsausgleich (§ 75 Abs. 2 GO), Vorlesung 11.12.
+
+**Einfach gesagt:** Du schaust nur auf das **Jahresergebnis**: Plus, null oder Minus? Bei einem Minus fragst du: Reicht die **Ausgleichsrücklage**, um es zu decken? Laut Dozent kann das in der Klausur abgefragt werden.
+
+| Fall | Was passiert | Ergebnis |
+| --- | --- | --- |
+| Erträge ≥ Aufwendungen (Überschuss oder 0) | nichts nötig | **originärer** Haushaltsausgleich (§ 75 Abs. 2 S. 2 GO) |
+| Fehlbetrag, **Ausgleichsrücklage reicht** | Ausgleichsrücklage deckt das Minus | **fiktiver** Haushaltsausgleich (§ 75 Abs. 2 S. 3 GO) |
+| Fehlbetrag, Ausgleichsrücklage **reicht nicht** oder ist leer | erst die Ausgleichsrücklage komplett aufbrauchen, den Rest aus der **allgemeinen Rücklage** | **kein** Haushaltsausgleich |
+
+**Beispiel:** Fehlbetrag 3,2 Mio. €, Ausgleichsrücklage 1,5 Mio. €. Du nimmst die 1,5 Mio. € aus der Ausgleichsrücklage und die restlichen 1,7 Mio. € aus der allgemeinen Rücklage. Ein Haushaltsausgleich liegt **nicht** vor.
+
+**Bild zum Merken:** Die Ausgleichsrücklage ist das **Portemonnaie in der Schublade**. Da darfst du drangehen. Die allgemeine Rücklage spielt für den Ausgleich keine Rolle.
+
+**Formulierungstipp:** Schreib immer die Wörter **Überschuss** und **Fehlbetrag** dazu. „1 Cent bis 1,5 Mio. €“ allein sagt nicht, ob Plus oder Minus gemeint ist. Liegt kein Ausgleich vor, zitierst du nur „§ 75 Abs. 2“, ohne Satz 2 oder 3.
+
+**Genehmigung (§ 75 Abs. 4 GO)** ist ein anderes Thema. Sie betrifft die **Planung**, nicht die Rechnung. Schreib sie also nicht in die Prüfung des Haushaltsausgleichs.
+
+### Anzeigepflicht: Plan-Ist-Vergleich (laut Dozent § 75 Abs. 5 GO)
+
+Hier vergleichst du nur das **geplante** mit dem **tatsächlichen** Ergebnis. Das Eigenkapital brauchst du dafür nicht.
+
+| Plan | Ist | Anzeigepflicht? |
+| --- | --- | --- |
+| Überschuss | Minus | **ja** |
+| Überschuss | kleinerer Überschuss | nein, denn es ist kein Minus |
+| Fehlbetrag | noch schlechter als geplant | **ja** |
+| Fehlbetrag | Minus, aber besser als geplant | nein |
+
+**Fall „Gesangsverein Flöte“:** Ein Verein steht im Haushaltsplan und meint, er habe deshalb Anspruch auf das Geld. Das stimmt nicht. Nach **§ 79 Abs. 4 GO** entstehen durch den Haushaltsplan **keine Ansprüche oder Verbindlichkeiten** gegenüber Dritten.
+
+## Klausurtipps und typische Fehler
+
+### So gehst du jeden Geschäftsvorfall durch (5 Fragen)
+
+1. **Welche Konten sind betroffen?** Erst die Kontenklasse bestimmen (0/1 Aktiva, 2/3 Passiva, 4 Ertrag, 5 Aufwand), dann das genaue Konto in der Anlage suchen.
+2. **Welche Seite?** Soll an Haben. Steigt ein Aktivkonto, steht es im Soll. Steigt ein Passivkonto, steht es im Haben. Aufwand steht im Soll, Ertrag im Haben.
+3. **Welche Wertbewegung?** Aktivtausch, Passivtausch, Aktiv-Passiv-Mehrung oder Aktiv-Passiv-Minderung
+4. **Ergebniswirksam?** Ist ein 4er- oder 5er-Konto dabei? Dann trag die Zeile der Ergebnisrechnung ein.
+5. **Zahlungswirksam?** Ist Konto 18 dabei? Dann trag Konto und Zeile der Finanzrechnung ein (Plus-20-Trick). Sonst kommt ein **Strich**.
+
+**Danach immer fragen:** Folgt noch eine **Abschreibung**? Gibt es einen **Sonderposten**, der parallel aufgelöst werden muss?
+
+### Typische Fehler
+
+- **Aufwand mit Auszahlung verwechseln.** Die Abschreibung ist Aufwand, aber keine Auszahlung.
+- **Den Anschaffungsmonat vergessen.** Er zählt bei der AfA im ersten Jahr voll mit.
+- **Den Sonderposten nicht parallel zur AfA auflösen**, oder mit anderer Nutzungsdauer oder anderen Monaten.
+- **Den Zuschuss sofort als Ertrag buchen.** Richtig ist 18 an 23. Ertrag entsteht erst bei der Auflösung (23 an 41).
+- **Prozessrisiko auf Konto 26 buchen.** 26 ist für Deponien und Altlasten, Prozesskosten gehören auf 28.
+- **Bei Gegenständen unter 800 € nur einen Buchungssatz angeben**, wenn du die Aktivierungsvariante wählst. Dort brauchst du beide.
+- **Den Strich in der Finanzspalte vergessen**, wenn Konto 18 nicht dabei ist.
+- **Kreisumlage nicht unter 53 finden**, weil sie im Kontenrahmen nicht namentlich genannt ist.
+
+### Was der Dozent abfragen kann
+
+- Buchungssätze mit Wertbewegung (rund 40 %)
+- Manchmal stehen die Buchungssätze vorgegeben da, und du sollst die **Wertbewegung** bestimmen. Dann erkennst du an den Ziffern, welches Konto was ist.
+- T-Konten mit Anfangs- und Schlussbestand
+- Das **Drei-Komponenten-System** und die drei Bereiche: ordentlich, Finanzergebnis, außerordentlich
+- Ergebnis- und Finanzplan in der Haushaltsplanung, mit mittelfristiger Planung
+- Haushaltssatzung und Haushaltsplan (§§ 78, 79 GO)
+
+### Arbeitshilfe vom Dozenten
+
+Im Kursraum gibt es eine **Excel-Datei „Buchungsbeispiele wichtig“** (ganz oben bei den Unterrichtsinhalten). Darin stehen die wichtigsten Buchungssätze, z. B. wie Rückstellungen und Rechnungsabgrenzungen gebucht werden. Laut Dozent lohnt sich das sehr.
+
+## Spickzettel: Konten, Buchungsregeln, Merksätze
+
+### Die Buchungssätze, die du im Schlaf können musst
+
+| Vorfall | Buchungssatz | Ergebnisrechnung | Finanzrechnung |
+| --- | --- | --- | --- |
+| Fahrzeug bar gekauft | 07 an 18 | – | Investitionsauszahlung |
+| Gebäude gekauft | 03 an 18 | – | Investitionsauszahlung |
+| Abschreibung | 57 an 07 / 03 | Aufwand | – (Strich) |
+| Kredit aufgenommen | 18 an 32 (Investition) / 33 (Liquidität) | – | Finanzierungseinzahlung |
+| Investitionszuschuss erhalten | 18 an 23 | – | Einzahlung |
+| Sonderposten auflösen | 23 an 41 | Ertrag | – |
+| Zuwendung (laufend) erhalten | 18 an 41 | Ertrag | 61 |
+| Gehälter bezahlt | 50 an 18 | Aufwand | 70 |
+| Sachaufwand bezahlt (z. B. Strom) | 52 an 18 | Aufwand | 72 |
+| Kreis- oder Landschaftsumlage bezahlt | 53 an 18 | Aufwand | 73 |
+| Zinsen bezahlt | 55 an 18 | Aufwand | 75 |
+| GWG unter 800 €, sofort Aufwand | 54 an 18 | Aufwand | 74 |
+| Zuschreibung | 03 / 11 an 45 | Ertrag | – |
+| Pensionsrückstellung | 50 / 51 an 25 | Aufwand | – |
+| Instandhaltungsrückstellung | 52 an 27 | Aufwand | – |
+| Prozesskosten, Urlaub, Arbeitszeitguthaben | 54 / 50 an 28 | Aufwand | – |
+| Vorräte gekauft | 15 an 18 | – | Auszahlung |
+| Eigenleistung: Anlage im Bau | 09 an 15 | – | – |
+
+### Formeln
+
+- **AfA pro Jahr** = Anschaffungskosten ÷ Nutzungsdauer
+- **AfA im ersten Jahr** = AfA pro Jahr ÷ 12 × Monate (der Anschaffungsmonat zählt voll)
+- **Auflösung Sonderposten** = Zuschuss ÷ Nutzungsdauer ÷ 12 × dieselben Monate
+- **Eigenkapital** = Vermögen − Schulden
+
+### Merksätze
+
+- **0/1 Aktiva, 2/3 Passiva, 4 Ertrag, 5 Aufwand, 6 Einzahlung, 7 Auszahlung.**
+- **Soll an Haben.**
+- **Konto 18 im Satz = Finanzrechnung betroffen. Kein 18 = Strich.**
+- **Aufwand oder Ertrag und 18 dabei: vorne plus 2 (50 → 70, 41 → 61).**
+- **Liquide Mittel im Haben = Auszahlung, im Soll = Einzahlung.**
+- **Abschreibung = Aufwand, aber keine Auszahlung.**
+- **Sonderposten hat das gleiche Schicksal wie der Gegenstand.**
+- **Rückstellung = Aufwand jetzt, Zahlung später.**
+- **Kauf von Anlagevermögen = Finanzplan, Abschreibung = Ergebnisplan.**
+- **Kommune: Minimalprinzip und Aufgabenerfüllung, Privatwirtschaft: Gewinn.**

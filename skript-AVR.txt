@@ -1,0 +1,290 @@
+# AVR – Lernskript (einfach erklärt)
+
+
+## So benutzt du dieses Skript
+
+Die AVR-Klausur dauert **240 Minuten**. Laut deinem Dozenten sicher dabei: **einen Verwaltungsakt im Gutachtenstil prüfen** (Teil 1) und **Ermessen und Ermessensfehler** (Teil 2, kurze Fälle). Dazu kommen gezielte Einzelfragen, etwa zur Anhörung, zu ausgeschlossenen Personen, Nebenbestimmungen und Fristen. Was nicht im Unterricht besprochen wurde, kommt laut Dozent nicht dran.
+
+Jedes Kapitel ist so aufgebaut wie im Kommunalrecht-Skript: **Einfach gesagt**, **Das Wichtige**, **Schema**, **Klausurfalle**.
+
+**Stand 15.12.:** Drin sind die Aufnahmen zu Verwaltungsakt (16.10.), Tatbestand, Rechtsfolge und unbestimmten Rechtsbegriffen, Ermessen und Ermessensfehlern (Juli) sowie die Vorstellung der Musterklausur. Noch in der Transkription sind unter anderem: Normenpyramide (10.07.), 03.07., 09.10., 16.10. (lange Aufnahme), 06.11. und die Vorstellrunde. Diese Inhalte (z. B. Gutachten-Fälle zum VA, Nebenbestimmungen, Rücknahme und Widerruf) ergänze ich, sobald sie fertig sind.
+
+**Update 16.12.:** Neu sind die Abschnitte zu Anhörung, Bekanntgabe, Fristen, Widerruf und Normenpyramide. Der Dozent hat in den Aufnahmen bestätigt: Die **erste Aufgabe der Klausur** ist die gutachtliche Prüfung, ob ein Verwaltungsakt vorliegt, zum Beispiel beim Widerruf einer Gaststättenerlaubnis, einer Gewerbeuntersagung oder beim Widerruf einer Waffenerlaubnis. Plane dafür **höchstens 50 Minuten** ein. Aufbau und Darstellung des Gutachtens fließen in die Punkte ein. Paragrafen, die im Unterricht nicht behandelt wurden, kommen nicht dran. Unbestimmte Rechtsbegriffe stehen im **Bearbeitungshinweis**: Dort nachlesen und anwenden, die vier Auslegungsmethoden brauchst du nicht.
+
+**Zitiertipp des Dozenten:** Schreib einfach **„VwVfG“**, ohne „NRW“. Wenn du mit dem Bundesgesetz arbeitest, stehen manche Normen an anderer Stelle (Behördenbegriff: § 1 Abs. 2 VwVfG NRW, aber § 1 Abs. 4 im VwVfG des Bundes). Falsch zitiert kostet einen Punkt.
+
+**Zuständigkeit** musst du in AVR **nicht** prüfen. Im Bearbeitungshinweis steht immer, dass die zuständige Behörde gehandelt hat.
+
+## Der Verwaltungsakt (§ 35 VwVfG)
+
+**Einfach gesagt:** Ein Verwaltungsakt (VA) ist ein „Bescheid“, mit dem die Behörde für **einen konkreten Fall** verbindlich festlegt, was für einen Menschen gilt. Beispiele sind der Widerruf einer Gaststättenerlaubnis, eine Gewerbeuntersagung oder ein Platzverweis.
+
+### Die Merkmale (§ 35 Satz 1 VwVfG)
+
+Diese Merkmale prüfst du im Gutachten der Reihe nach. Die Definition musst du laut Dozent auswendig können.
+
+| Merkmal | Frage dahinter | Merke |
+| --- | --- | --- |
+| **Maßnahme** | Hat die Behörde etwas getan? | jedes Verhalten mit Erklärungsinhalt |
+| **einer Behörde** | Handelt eine Behörde? | Legaldefinition in § 1 Abs. 2 VwVfG NRW (Bund: § 1 Abs. 4) |
+| **auf dem Gebiet des öffentlichen Rechts** | Öffentliches Recht oder Privatrecht? | **modifizierte Subjektstheorie (Sonderrechtstheorie):** Öffentliches Recht liegt vor, wenn die Norm **ausschließlich einen Träger hoheitlicher Gewalt** berechtigt oder verpflichtet. Beispiel: „Die Polizei kann einen Platzverweis aussprechen“ (§ 34 I PolG NRW) ist kein Jedermannsrecht. |
+| **zur Regelung** | Wird eine Rechtsfolge gesetzt? | Ge- oder Verbot, Erlaubnis, Feststellung |
+| **eines Einzelfalls** | Konkret-individuell? | Abgrenzung: **materielles Gesetz** ist abstrakt-generell (z. B. eine Verordnung „Mittagsruhe 13 bis 15 Uhr“). Die **Allgemeinverfügung** (§ 35 Satz 2) ist ein Sonderfall, z. B. Auflösung einer Versammlung per Lautsprecher oder ein Verkehrszeichen. |
+| **mit unmittelbarer Rechtswirkung nach außen** | Trifft es jemanden außerhalb der Verwaltung? | **Keine** Außenwirkung haben Dienstanweisungen, Verwaltungsvorschriften und die Kommunikation zwischen Behörden. |
+
+### Sonderfall Personal
+
+- **Beamte** stehen in einem **Sonderstatusverhältnis**. Ihre Entlassung ist ein VA. Auch die **Ablehnung von Erholungsurlaub** ist ein VA, weil der Beamte einen Anspruch auf Urlaub hat. In einer Klausur des Dozenten haben das rund 80 % falsch gemacht.
+- **Angestellte** bekommen einen Arbeitsvertrag. Das ist **kein** VA, sondern Privatrecht.
+
+### Ermächtigungsgrundlage, Anspruchsgrundlage, Aufgabennorm
+
+| Art | Was sie tut | Beispiel |
+| --- | --- | --- |
+| **Ermächtigungsgrundlage** | erlaubt der Behörde, in Rechte des Bürgers einzugreifen | § 15 Gaststättengesetz (Widerruf), § 35 GewO (Untersagung) |
+| **Anspruchsgrundlage** | gibt dem Bürger einen Anspruch gegen die Verwaltung | § 8 Abs. 2 GO NRW (Nutzung öffentlicher Einrichtungen) |
+| **Aufgaben- oder Zuständigkeitsnorm** | sagt nur, **wer** zuständig ist | § 1 OBG NRW |
+
+**Größte Klausurfalle:** § 1 OBG ist **keine** Ermächtigungsgrundlage. Er sagt nur, dass die Ordnungsbehörden Gefahren abwehren sollen, aber nicht, welche Maßnahmen sie ergreifen dürfen. Das liest der Dozent immer wieder falsch.
+
+### Formelle Rechtmäßigkeit: die Einzelfragen, die kommen können
+
+Die formelle Rechtmäßigkeit prüfst du laut Dozent **nicht im Gutachten**. Er stellt gezielte Fragen dazu.
+
+- **Anhörung (§ 28 Abs. 1 VwVfG):** Vor einem **belastenden** VA muss der Beteiligte angehört werden. So antwortest du:
+  1. Der Adressat ist **Beteiligter** nach **§ 13 Abs. 1 Nr. 2** (an ihn will die Behörde den VA richten).
+  2. Der VA **greift in seine Rechte ein**, z. B. in die Berufsfreiheit aus **Art. 12 GG** bei einer Gewerbeuntersagung.
+  3. Also hätte er angehört werden müssen.
+- **Ausnahmen von der Anhörung (§ 28 Abs. 2):** z. B. **Gefahr im Verzug** und **Allgemeinverfügungen** (Verkehrszeichen).
+- **Ausgeschlossene Personen (§ 20):** etwa Angehörige eines Beteiligten. **Befangenheit (§ 21)** ist davon zu unterscheiden. Hilfstätigkeiten wie das Abtippen eines Bescheids sind unproblematisch.
+- **Unbeachtlichkeit (§ 46):** Der VA ist formell rechtswidrig, aber der Fehler ist unbeachtlich, wenn **jeder andere Sachbearbeiter genauso entschieden hätte**.
+- **Bestimmtheit (§ 37 Abs. 1):** Der Adressat muss klar erkennen, was die Behörde von ihm will.
+- **Begründung (§ 39):** Die wesentlichen tatsächlichen und rechtlichen Gründe müssen drinstehen. „Verweis auf § 15 Abs. 2“ reicht **nicht**.
+
+### Weitere Themen, die laut Dozent drankommen können
+
+- **Nebenbestimmungen (§ 36 VwVfG):** Sie sind im Gesetz erklärt. Du musst wissen, wo sie stehen, und keinen Roman schreiben.
+- **Bekanntgabe und Fristberechnung (§ 41 VwVfG):** Bei einfachem Brief wird die Bekanntgabe **fingiert**. Den genauen Tag liest du in § 41 Abs. 2 deiner Gesetzesfassung nach.
+- **Äußere und innere Wirksamkeit** eines VA.
+- Fehler im VA und Nichtigkeit, Rücknahme und Widerruf (§§ 48, 49) folgen in den späteren Aufnahmen.
+
+### Anhörung, Bekanntgabe und Fristen (aus den Aufnahmen 09.10. und 06.11.)
+
+**Anhörung (§ 28 VwVfG)**
+
+- Bevor die Behörde einen belastenden VA erlässt, muss sie den Betroffenen **anhören**.
+- Die Anhörung ist **kein Verwaltungsakt**. Sie ist nur eine **vorbereitende Maßnahme**, denn mit ihr wird noch nichts endgültig entschieden.
+- Die Behörde setzt eine **angemessene Frist** zur Stellungnahme. Wie lang die sein muss, wird unterschiedlich gesehen: Bei Eile kann eine Woche reichen, oft gelten zwei Wochen als angemessen.
+- Der Betroffene muss nicht antworten. Es reicht, dass er die **Gelegenheit** hatte, sich zu äußern.
+
+**Bekanntgabe und Klagefrist**
+
+- Bei einem Bescheid mit der Post wird die Bekanntgabe **fingiert**, also per Gesetz angenommen. Laut Dozent gilt er am **vierten Tag** nach Aufgabe zur Post als bekannt gegeben (§ 41 Abs. 2 VwVfG). Beispiel: Aufgabe zur Post am 09.10., Bekanntgabe am 13.10.
+- Ob dieser vierte Tag ein Samstag, Sonntag oder Feiertag ist, spielt für die **Bekanntgabe keine Rolle**.
+- Erst beim **Fristende** zählt das: Endet die Frist an einem Samstag, Sonntag oder Feiertag, verschiebt sie sich auf den **nächsten Werktag**.
+- Die Klagefrist berechnest du später bei der Anfechtungsklage. Der Dozent nennt das „super einfach“.
+
+**Widerruf als VA (Fall „Gaststättenerlaubnis“)**
+
+- Ein Widerruf ist immer eine **Regelung durch Rechtsgestaltung**: Er nimmt ein Recht weg.
+- Bei einem **Erstverstoß** nach vielen Jahren ohne Auffälligkeit widerruft man nicht sofort. Erst kommen mildere Mittel wie ein Hinweis, die Anhörung oder ein Bußgeld. Das folgt aus der **Verhältnismäßigkeit**.
+- **Ausnahme: Ermessensreduzierung auf null.** Steht im Gesetz „kann“, droht aber Gefahr für wichtige Rechtsgüter wie Leben oder Gesundheit, **muss** die Behörde handeln.
+
+### Die Normenpyramide (10.07.)
+
+Von oben nach unten gilt: **Grundgesetz → formelles Gesetz → Rechtsverordnung → Satzung**. Was unten steht, darf nicht gegen etwas weiter oben verstoßen.
+
+- **Bundesrecht bricht Landesrecht.** Beispiel: Die hessische Landesverfassung nannte die Todesstrafe noch bis 2018, obwohl das Grundgesetz sie abgeschafft hat. Es galt das Grundgesetz.
+- **EU-Recht** hat **Anwendungsvorrang** vor deutschem Recht.
+- **Beispiel Satzung:** Eine Stadt will per Satzung nur Händlern Geschäfte erlauben, die im Stadtgebiet wohnen. Das verstößt gegen das Grundgesetz, die Satzung ist unzulässig.
+- **Verwaltungsvorschriften** (Dienstanweisungen, Erlasse) stellt der Dozent **nicht** in die Pyramide. Sie gelten nur intern in der Verwaltung und binden den Bürger nicht.
+- Für den **Vorbehalt des Gesetzes** gilt **Art. 20 Abs. 3 GG**: kein Handeln ohne Gesetz.
+- **Nebenbestimmungen (§ 36 VwVfG)** kommen laut Dozent gern als **Zusatzaufgabe** dran. Sie ergänzen die Hauptregelung eines VA, zum Beispiel eine Genehmigung.
+
+### Vier Punkte aus den letzten Aufnahmen (16.10. und „AVR noch hören“)
+
+- **Allgemeinverfügung:** Ein **Verkehrszeichen** (z. B. absolutes Halteverbot) ist ein VA in Form einer Allgemeinverfügung. Es regelt den Fall für alle, die in diese Straße kommen. Wird eine Allgemeinverfügung **öffentlich bekannt gegeben**, muss vorher **nicht angehört** werden. Das gilt auch bei **Gefahr im Verzug**. Stell dir vor, die Stadt müsste vor jedem neuen Schild alle Autofahrer anhören.
+- **Behördenbegriff:** Er steht in **§ 1 Abs. 2 VwVfG NRW**. Auswendig lernen musst du ihn nicht. Achtung: Im VwVfG des **Bundes** steht er in § 1 Abs. 4. Dass ein (Ober-)Bürgermeister, der ein Gewerbe untersagt, eine Behörde ist, ist unstreitig. Dazu reicht ein kurzer Satz.
+- **Klage:** Zulässigkeit und Begründetheit einer Klage (drei Prüfschemata) lässt der Dozent nach eigener Aussage **eher nicht** prüfen. **Fristberechnung** kann aber drankommen, sie richtet sich nach dem **BGB**.
+- **Spezialgesetze** wie Gaststättengesetz, Gewerbeordnung oder Waffengesetz bekommst du in der Klausur als **Auszug**. Typischer Fall: **gewerberechtliche Unzuverlässigkeit**, zum Beispiel wegen hoher Steuerrückstände oder nicht abgeführter Sozialversicherungsbeiträge, ohne dass Raten vereinbart wurden. Daraus folgt eine Gewerbeuntersagung.
+
+## Tatbestand, Rechtsfolge, unbestimmte Rechtsbegriffe
+
+**Einfach gesagt:** Jede vollständige Rechtsnorm ist ein **Wenn-dann-Satz**. **Wenn** bestimmte Voraussetzungen vorliegen (Tatbestand), **dann** tritt etwas ein (Rechtsfolge).
+
+### Beispiel: § 15 Abs. 2 Gaststättengesetz
+
+| Teil | Text | Was du tust |
+| --- | --- | --- |
+| **Tatbestand** (Wenn) | „wenn nachträglich Tatsachen eintreten, die die Versagung nach § 4 Abs. 1 Nr. 1 rechtfertigen würden“ | Sprung in **§ 4**: Ist der Wirt **unzuverlässig**? |
+| **Rechtsfolge** (Dann) | „Die Erlaubnis ist zu widerrufen.“ | „ist zu“ ist eine **gebundene Entscheidung**. Die Behörde muss widerrufen. |
+
+### Unbestimmte Rechtsbegriffe
+
+- Sie stehen **nur auf der Tatbestandsseite**: „unzuverlässig“, „dem Trunke ergeben“, „öffentliches Interesse“, „Eignung“.
+- Eigentlich müsste man sie mit den vier Auslegungsmethoden auslegen. **In deiner Klausur nicht nötig:** Die unbestimmten Rechtsbegriffe sind im **Bearbeitungshinweis erklärt**. Du nimmst die Erklärung und prüfst den Sachverhalt daran.
+- Oft hat der Gesetzgeber **Regelbeispiele** mitgeliefert, z. B. in § 4 Gaststättengesetz, wann jemand unzuverlässig ist (dem Trunke ergeben, Verstöße gegen das Jugendschutzgesetz).
+- Nach der Rechtsprechung ist „dem Trunke ergeben“, wer **mehrmals wöchentlich wiederkehrend** trinkt.
+- Unbestimmte Rechtsbegriffe sind **gerichtlich voll überprüfbar**.
+
+**Klausurbeispiel „Bernd Brauer“:** Ein Wirt betreibt seit acht Jahren ohne Probleme eine Gaststätte. Er wird einmal **privat** mit 0,8 Promille angehalten, und die Behörde widerruft die Erlaubnis. Ergebnis: **Die Voraussetzungen liegen nicht vor.** Eine einmalige private Trunkenheit hat nichts mit dem Gaststättenbetrieb zu tun und erfüllt nicht „dem Trunke ergeben“.
+
+### Muss, Soll, Kann: Wie erkenne ich, was die Behörde darf?
+
+| Wort im Gesetz | Art der Entscheidung | Was bedeutet das? |
+| --- | --- | --- |
+| **muss, ist zu, hat zu** | **gebundene Entscheidung** | Liegt der Tatbestand vor, gibt es genau **eine** Rechtsfolge. „Mir sind die Hände gebunden.“ |
+| **soll** | **Soll-Vorschrift** (zählt zum Ermessen) | Im Regelfall muss die Behörde, nur im **atypischen Ausnahmefall** darf sie anders entscheiden. Beispiel: ein sehr alter, gebrechlicher „gefährlicher Hund“ ohne Erlaubnis nach Umzug nach NRW. **Laut Dozent nicht klausurrelevant.** |
+| **kann, darf, ist berechtigt** | **Ermessen** | Die Behörde darf entscheiden, ob und wie sie handelt (nächstes Kapitel). |
+
+**Auch bei gebundener Entscheidung gilt die Verhältnismäßigkeit:** Man widerruft eine Gaststättenerlaubnis nicht beim ersten Verstoß. Erst kommen Ermahnungen und Bußgeldverfahren. Hilft das nicht, folgt der Widerruf.
+
+**Klausurtipp:** Bei einer **gebundenen** Entscheidung musst du **kein Ermessen und keine Verhältnismäßigkeit prüfen**. Bei einer **Kann-Vorschrift** prüfst du zusätzlich, ob das Ermessen fehlerfrei ausgeübt wurde und ob die Maßnahme verhältnismäßig ist. Der Dozent hat angedeutet, dass Teil 1 eher eine gebundene Entscheidung enthält.
+
+## Ermessen: was es ist und welche Arten es gibt
+
+**Einfach gesagt:** Ermessen heißt, die Behörde hat einen **Spielraum**. Sie darf wählen. Aber sie muss **vernünftig** wählen, nicht nach Laune. Merksatz aus dem Kurs: „Alles kann, nichts muss.“
+
+**§ 40 VwVfG:** Die Behörde muss ihr Ermessen **entsprechend dem Zweck der Ermächtigung** ausüben und die **gesetzlichen Grenzen** einhalten. Das heißt **pflichtgemäßes** Ermessen, kein willkürliches. Ermessen steht auf der **Rechtsfolgenseite**. Unbestimmte Rechtsbegriffe stehen dagegen auf der Tatbestandsseite.
+
+### Die zwei Arten (beliebte Zusatzfrage!)
+
+| Art | Frage | Beispiel |
+| --- | --- | --- |
+| **Entschließungsermessen** | **Ob** werde ich tätig? | Gehe ich überhaupt an den Kühlschrank? |
+| **Auswahlermessen** | **Wie** werde ich tätig? Welche Maßnahme? **An wen** richte ich sie? | Was nehme ich aus dem Kühlschrank? Im Recht der Gefahrenabwehr: die **Störerauswahl** |
+
+Manchmal gibt das Gesetz das Auswahlermessen schon vor. Nach dem Versammlungsgesetz NRW kann die Behörde z. B. **entweder verbieten oder Auflagen** machen.
+
+**So schreibst du die Antwort, wenn gefragt wird „Welche Arten von Ermessen gibt es?“:** „Es gibt das Entschließungsermessen und das Auswahlermessen. Beim Entschließungsermessen entscheidet die Verwaltung, ob sie tätig wird. Entscheidet sie sich dafür, wählt sie im Rahmen des Auswahlermessens, welche Maßnahme sie ergreift und an wen sie sie richtet.“
+
+### Ermessensreduzierung auf Null
+
+- Grundsätzlich hat die Behörde Ermessen. In bestimmten Lagen bleibt aber **nur eine richtige Entscheidung** übrig.
+- Beispiel: Bei einer **erheblichen Gefahr für Kinder** kann die Ordnungsbehörde nicht sagen „Ich habe ja Ermessen, ob ich eingreife“. Ihr Ermessen ist auf null reduziert, sie **muss** handeln.
+- Laut Dozent ist das vor allem im **Recht der Gefahrenabwehr** wichtig (§ 14 OBG, § 8 PolG). Dort bringt es Extrapunkte, die Reduzierung auf Null zu erwähnen.
+
+### Verhältnismäßigkeit
+
+Bei Ermessensentscheidungen prüfst du zusätzlich, ob die Maßnahme **verhältnismäßig** ist:
+
+1. **geeignet:** Bringt die Maßnahme das Ziel näher?
+2. **erforderlich:** Gibt es ein **milderes Mittel mit gleicher Eignung**?
+3. **angemessen:** Steht der Eingriff im Verhältnis zum Nutzen?
+
+**Beispiel aus der Vorlesung (Polizei muss in ein Auto):** Die Polizei schlägt die Scheibe ein. Das Gericht hielt das Einschlagen der **vorderen** Scheibe für unverhältnismäßig, weil die hintere günstiger zu reparieren gewesen wäre.
+
+**Kniff aus § 35 Abs. 1 GewO:** „erforderlich zum Schutz der Allgemeinheit“ steht dort im **Tatbestand**. Du prüfst die Erforderlichkeit dann schon dort als Teilprüfung der Verhältnismäßigkeit: Gibt es ein milderes Mittel mit gleicher Eignung?
+
+## Ermessensfehler
+
+**Einfach gesagt:** Es gibt genau **drei** Arten, beim Ermessen etwas falsch zu machen. Die Behörde verlässt den erlaubten Rahmen, sie merkt gar nicht, dass sie wählen darf, oder sie wählt aus falschen Gründen.
+
+**Der Dozent sagt: „Ich werde auf jeden Fall im zweiten Teil Ihrer Klausur nach den Ermessensfehlern fragen.“** Es kann auch ein längerer Fall mit zwei oder drei versteckten Fehlern kommen.
+
+| Fehler | Andere Namen | Was passiert? | Daran erkennst du ihn im Sachverhalt |
+| --- | --- | --- | --- |
+| **Ermessensüberschreitung** | – | Die Behörde entscheidet **außerhalb des gesetzlichen Rahmens**. | **Geld!** Gesetz: Gebühr 30 bis 100 €, Bescheid: 120 € **oder 10 €**. Gesetz: Bußgeld „bis zu 5.000 €“, Bescheid: 6.000 €. |
+| **Ermessensnichtgebrauch** | Ermessens**unterschreitung**, Ermessensausfall | Die Behörde **erkennt nicht, dass sie Ermessen hat**. Sie hält sich irrig für gebunden. | „Das Gesetz sieht das **zwingend** vor“, „Ich **muss** gesetzlich untersagen“, „Das ist **grundsätzlich untersagt**“, „Das haben wir **schon immer so gemacht**“, obwohl im Gesetz **kann** steht. |
+| **Ermessensfehlgebrauch** | Ermessens**missbrauch** | Die Behörde entscheidet aus **zweckfremden Motiven**, nicht nach dem Zweck des Gesetzes. | Sympathie, Freundschaft, Feindschaft („den mag ich nicht“), VIP-Kunde zahlt weniger, Versammlung passt nicht ins politische Konzept. |
+
+### Die Falle mit der Unterschreitung
+
+Gebührenrahmen 30 bis 100 €, die Behörde nimmt **10 €**. Viele schreiben dann „Ermessensunterschreitung“. Das ist **falsch**! „Ermessensunterschreitung“ ist nur ein anderes Wort für **Nichtgebrauch**. Alles außerhalb des Rahmens, egal ob zu viel oder zu wenig, ist eine **Ermessensüberschreitung**.
+
+**Bild zum Merken:** Der gesetzliche Rahmen ist eine **Blase**. Alles außerhalb der Blase ist Überschreitung.
+
+### Wie du es in der Klausur schreibst
+
+Kein Gutachtenstil nötig. **Drei bis vier Sätze** reichen:
+
+1. Benenne den Fehler.
+2. Erkläre kurz, was dieser Fehler ist.
+3. Zeige, warum er im Sachverhalt vorliegt.
+
+**Beispiel:** „Es liegt ein Ermessensnichtgebrauch vor. Ein solcher ist gegeben, wenn die Behörde nicht erkennt, dass ihr ein Ermessen zusteht, und sich irrig für gebunden hält. § 17 Abs. 3 sieht eine Geldbuße ‚bis zu 5.000 Euro‘ vor und räumt damit Ermessen ein. Der Sachbearbeiter ging jedoch davon aus, das Gesetz sehe die Geldbuße zwingend vor.“
+
+### Übungsfälle aus der Vorlesung
+
+1. Das Gesetz sagt „kann mit einer Geldbuße **bis zu** 5.000 € geahndet werden“. Der Sachbearbeiter sagt, das Gesetz sehe 5.000 € **zwingend** vor. → **Nichtgebrauch**
+2. Derselbe Fall, aber der Sachbearbeiter verhängt **6.000 €**. → **Überschreitung** (außerhalb des Rahmens)
+3. § 7 Abs. 2 LImschG: Die Behörde „kann auf Antrag eine Ausnahmegenehmigung erteilen“. Die Behörde sagt: „Das ist grundsätzlich untersagt.“ → **Nichtgebrauch**
+4. Ein Beamter lädt einen Bürger zum Verkehrsunterricht (§ 48 StVO) vor, „weil ich den nicht leiden kann“. → **Fehlgebrauch**
+5. Die Versammlungsbehörde schreibt: „Ich muss gesetzlich die Versammlung untersagen.“ Das Gesetz sagt aber „kann“. → **Nichtgebrauch**, und allein diese Formulierung macht den Bescheid rechtswidrig.
+
+## Die AVR-Klausur: Aufbau und Vorbereitung
+
+**Einfach gesagt:** Die Klausur ist laut Dozent „kein Hexenwerk“. Es kommt nur dran, was im Unterricht besprochen wurde. Wer die Schwerpunkte kann, ist gut vorbereitet.
+
+### So sah eine echte Klausur aus (VfW-Mod 53, Fall „Bernd Brauer“)
+
+1. **Gutachterlich prüfen:** Ist der Widerruf der Gaststättenerlaubnis ein **Verwaltungsakt**? Du prüfst alle Merkmale des § 35 Satz 1 VwVfG.
+2. **Liegen die Voraussetzungen der Ermächtigungsgrundlage vor?** (§ 15 Abs. 2 i. V. m. § 4 GastG, unbestimmte Rechtsbegriffe erklärt der Bearbeitungshinweis)
+3. **Einzelfrage zur formellen Rechtmäßigkeit:** Hätte der Wirt angehört werden müssen? (§ 28 I, § 13 I Nr. 2, Art. 12 GG)
+4. **Teil 2:** kurze Fälle zu **Ermessen und Ermessensfehlern**
+5. Mögliche Zusatzfragen: Nebenbestimmungen (§ 36), Bekanntgabe und Fristberechnung (§ 41), äußere und innere Wirksamkeit, ausgeschlossene Person (§ 20) und Befangenheit (§ 21), Unbeachtlichkeit (§ 46)
+
+### Schwerpunkte laut Dozent
+
+- [ ] Verwaltungsakt: **alle Merkmale** und der Gutachtenstil
+- [ ] Ermessen: die zwei Arten
+- [ ] Ermessensfehler: alle drei sicher erkennen
+- [ ] Nebenbestimmungen: wissen, wo sie stehen
+- [ ] Bekanntgabe und Fristberechnung
+- [ ] Formelle Rechtmäßigkeit: Anhörung, §§ 20, 21, 46
+
+Du kannst die Punkte abhaken, wenn du sie sicher kannst.
+
+### „Exotische“ Gesetze
+
+- In der Klausur kommt ein **Fachgesetz** vor, z. B. Gaststättengesetz, Gewerbeordnung, Waffengesetz oder Landeshundegesetz.
+- Du bekommst einen **Auszug des Gesetzes** in der Klausur. Der Dozent bespricht diese Gesetze vorher im Unterricht.
+- Vorgehen: Erst schauen, auf welcher Grundlage die Behörde entschieden hat (Ermächtigungsgrundlage). Dann prüfst du, ob **muss** oder **kann** dasteht.
+
+### Diese Gesetze brauchst du
+
+VwVfG, Grundgesetz (z. B. Art. 12 Berufsfreiheit, **Art. 20 Abs. 3**: kein Handeln gegen das Gesetz und kein Handeln ohne Gesetz), dazu BGB und ZPO laut Liste des Dozenten. Fachgesetze gibt es als Auszug in der Klausur.
+
+### Vorbereitung
+
+- Zwei Übungsklausuren (Waffengesetz und Gewerbeuntersagung) bearbeitest du selbstständig. Danach werden sie besprochen.
+- Dazu kommt ein **Schwerpunktpaket** mit den Paragraphen, die vorkommen könnten. Es gibt keinen Anspruch darauf, dass alles daraus drankommt.
+- Drei Fälle zum Gutachtenstil werden im Unterricht gemeinsam gelöst, inklusive Lösung zum Danebenlegen.
+- **Ziel des Dozenten:** „mindestens über fünf Punkte“ für alle.
+
+## Spickzettel: Paragraphen und Merksätze
+
+| Norm | Inhalt in einem Satz |
+| --- | --- |
+| § 1 Abs. 2 VwVfG NRW (Bund: Abs. 4) | Legaldefinition der Behörde |
+| § 13 Abs. 1 Nr. 2 VwVfG | Beteiligter ist, an wen die Behörde den VA richten will |
+| § 20 VwVfG | ausgeschlossene Personen (z. B. Angehörige eines Beteiligten) |
+| § 21 VwVfG | Besorgnis der Befangenheit |
+| § 28 VwVfG | Anhörung vor belastendem VA (Abs. 2: Ausnahmen, z. B. Gefahr im Verzug, Allgemeinverfügung) |
+| § 35 Satz 1 VwVfG | Definition Verwaltungsakt |
+| § 35 Satz 2 VwVfG | Allgemeinverfügung |
+| § 36 VwVfG | Nebenbestimmungen |
+| § 37 Abs. 1 VwVfG | inhaltliche Bestimmtheit |
+| § 39 VwVfG | Begründung (tatsächliche und rechtliche Gründe) |
+| § 40 VwVfG | pflichtgemäßes Ermessen |
+| § 41 VwVfG | Bekanntgabe (Fiktion bei einfachem Brief) |
+| § 46 VwVfG | Unbeachtlichkeit von Form- und Verfahrensfehlern |
+| §§ 48, 49 VwVfG | Rücknahme und Widerruf (folgt) |
+| Art. 12 GG | Berufsfreiheit, oft der Eingriff bei Gewerbe und Gaststätte |
+| Art. 20 Abs. 3 GG | Bindung der Verwaltung an Gesetz und Recht |
+| § 1 OBG NRW | nur Aufgabennorm, **keine** Ermächtigungsgrundlage! |
+
+### Merksätze
+
+- **VA = Maßnahme, Behörde, öffentliches Recht, Regelung, Einzelfall, Außenwirkung.**
+- **Öffentliches Recht: Die Norm berechtigt oder verpflichtet ausschließlich einen Hoheitsträger** (modifizierte Subjektstheorie).
+- **Beamte bekommen VAs, Angestellte Verträge.**
+- **Unbestimmte Rechtsbegriffe stehen im Tatbestand, Ermessen in der Rechtsfolge.**
+- **muss oder ist zu = gebunden, soll = Regel mit Ausnahme, kann = Ermessen.**
+- **Gebunden = kein Ermessen und keine Verhältnismäßigkeit prüfen.**
+- **Entschließungsermessen = ob, Auswahlermessen = wie und gegen wen.**
+- **Überschreitung = außerhalb des Rahmens (auch zu wenig!).**
+- **Nichtgebrauch = „zwingend“, „muss“, „schon immer so“, obwohl das Gesetz „kann“ sagt.**
+- **Fehlgebrauch = zweckfremde Motive (Sympathie, Feindschaft, VIP).**
+- **Anhörung: Beteiligter (§ 13) + Eingriff in Rechte (Grundrecht nennen) → § 28 I.**
+- **„Jeder andere hätte genauso entschieden“ → § 46, der Fehler ist unbeachtlich.**

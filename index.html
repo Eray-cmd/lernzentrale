@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lernzentrale Verwaltung</title>
+<meta name="description" content="Lern-App für AVR, KFM und Kommunalrecht NRW">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Lernen">
+<meta name="theme-color" content="#0b4f8a">
+<style>
+@font-face{font-family:Literata;src:url(literata-400.woff2) format("woff2");font-weight:400;font-display:swap}@font-face{font-family:Literata;src:url(literata-600.woff2) format("woff2");font-weight:600;font-display:swap}@font-face{font-family:Literata;src:url(literata-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e9edf3);--mut:light-dark(#545b68,#a3acba);--line:light-dark(#dde2e9,#2a313c);--card:light-dark(#f3f6fa,#171c24);--blue:light-dark(#0b4f8a,#6fb0ee);--blueBg:light-dark(#0b4f8a,#123a63);--red:light-dark(#c1121f,#ff6b74);--ok:light-dark(#1d7a46,#5fd08f);--fs:19px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.55 Literata,Georgia,serif;overflow-x:clip;padding-bottom:calc(96px + env(safe-area-inset-bottom));-webkit-text-size-adjust:100%}
+h1,h2,h3{line-height:1.12;margin:.2em 0 .4em;font-weight:700}h1{font-size:clamp(30px,7vw,44px)}h2{font-size:1.35em}h3{font-size:1.1em}
+button,input,textarea,select{font:inherit;color:inherit}
+button{min-height:52px;border-radius:14px;border:2px solid var(--blue);background:transparent;color:var(--blue);padding:10px 18px;font-weight:600;cursor:pointer}
+button.main{background:var(--blueBg);color:#fff;border-color:var(--blueBg)}
+button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+textarea,input,select{width:100%;font-size:max(16px,1em);border:2px solid var(--line);border-radius:12px;padding:12px;background:var(--bg)}
+a{color:var(--blue)}.wrap{max-width:760px;margin:0 auto;padding:0 18px}html{overflow-x:hidden}main{overflow-wrap:break-word}button{max-width:100%}.mut{color:var(--mut)}.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1 1 140px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--blueBg);color:#fff;font-size:17px;padding-top:env(safe-area-inset-top)}header .wrap{display:flex;align-items:center;gap:12px;padding-block:12px}
+header b{font-size:1.05em;flex:1}header button{color:#fff;border-color:#ffffff80;min-height:44px;padding:6px 14px}
+</style>
+<header><div class="wrap"><b>Lernzentrale</b><span id="streakTop" aria-live="polite"></span><button id="btnSet" aria-label="Einstellungen">Einstellungen</button></div></header>
+
+<main id="app" class="wrap" aria-live="polite"><p class="mut" style="padding:40px 0">Lern-App wird geladen …</p></main>
+
+<style>
+nav.tabs{position:fixed;left:0;right:0;bottom:0;padding-bottom:env(safe-area-inset-bottom);background:var(--bg);border-top:2px solid var(--line);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));z-index:5}
+nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 1px 12px;font-size:13px;color:var(--mut);text-decoration:none;font-family:system-ui,sans-serif}
+nav.tabs a[aria-current=page]{color:var(--blue);font-weight:700}nav.tabs svg{width:28px;height:28px}
+.hero{background:var(--blueBg);color:#fff;margin:0 -18px;padding:22px 18px 26px;border-radius:0 0 26px 26px}
+.hero p{margin:.3em 0}.hero .big{font-size:clamp(46px,13vw,72px);font-weight:700;line-height:1}
+.steps{display:grid;gap:12px;margin:18px 0}.step{display:flex;gap:14px;align-items:center;border:2px solid var(--line);border-radius:16px;padding:14px;background:var(--card)}
+.step .n{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--bg);border:2px solid var(--blue);color:var(--blue)}
+.step.done .n{background:var(--ok);border-color:var(--ok);color:#fff}.step div{flex:1}
+.bar{height:14px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);border-radius:9px}
+.card{border:2px solid var(--line);border-radius:20px;padding:20px;background:var(--card);margin:14px 0}
+.tag{display:inline-block;font-size:14px;font-family:system-ui,sans-serif;padding:3px 10px;border-radius:20px;background:var(--bg);border:1.5px solid var(--line);color:var(--mut)}
+.q{font-size:1.25em;font-weight:600;line-height:1.3;margin:12px 0}
+.ans{border-top:2px dashed var(--line);margin-top:14px;padding-top:12px}.bild{border-left:5px solid var(--red);padding:6px 12px;margin-top:10px;font-style:italic}
+.rate{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px;position:sticky;bottom:calc(70px + env(safe-area-inset-bottom));background:var(--card);padding:8px 0;z-index:2}.rate button{padding:8px 4px;font-size:16px;font-family:system-ui,sans-serif;line-height:1.2}
+.rate .no{border-color:var(--red);color:var(--red)}.rate .yes{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt{display:block;width:100%;text-align:start;margin:8px 0;font-weight:500;color:var(--ink);border-color:var(--line)}
+.opt.r{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,transparent)}.opt.w{border-color:var(--red);background:color-mix(in srgb,var(--red) 12%,transparent)}
+.msg{padding:12px 14px;border-radius:16px;margin:10px 0;max-width:92%;white-space:pre-wrap}.msg.u{background:var(--blueBg);color:#fff;margin-left:auto}.msg.a{background:var(--card);border:2px solid var(--line)}
+.subj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.subj button{padding:8px 4px;font-size:.85em}.subj button[aria-pressed=true]{background:var(--blueBg);color:#fff}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.cal span{aspect-ratio:1;border-radius:6px;background:var(--line)}.cal span.on{background:var(--ok)}.cal span.t{outline:2px solid var(--blue)}
+.small{font-size:.85em}.speak{min-height:44px;padding:6px 12px}
+.reader{font-size:1em}.reader table{border-collapse:collapse;width:100%;max-width:100%;font-size:.8em;display:block;overflow-x:auto}.reader td,.reader th{min-width:7em}.reader td,.reader th{border:1px solid var(--line);padding:6px;vertical-align:top}
+.toast{position:fixed;left:50%;bottom:calc(104px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;font-family:system-ui,sans-serif;font-size:16px;z-index:9;max-width:90vw}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}.chk input{width:28px;height:28px;flex:none;margin-top:2px;accent-color:var(--blue)}
+.fx{animation:pop .45s ease both;margin:10px 0}@keyframes pop{from{opacity:0;transform:translateY(14px)}}.fx.still{animation:none}
+.stage{min-height:38vh;max-height:52vh;overflow-y:auto;overscroll-behavior:contain;border-radius:22px;background:var(--card);border:2px solid var(--line);padding:18px;margin-top:12px;overflow:hidden}
+.stage h2{color:var(--blue)}.fx.big{font-size:1.45em;font-weight:700;line-height:1.2}.fx.li{font-size:1.1em}
+.fx.f{font-weight:700;font-size:1.2em;background:var(--bg);border:2px solid var(--blue);border-radius:12px;padding:10px 14px;color:var(--blue)}
+.fx.bild{font-size:1.15em;white-space:pre-line}.fx.warn{border:2px solid var(--red);color:var(--red);border-radius:12px;padding:10px 14px;font-weight:600}
+.fx.ok{border:2px solid var(--ok);color:var(--ok);border-radius:12px;padding:10px 14px;font-weight:600}.fx.q{background:var(--blueBg);color:#fff;border-radius:16px;padding:14px}
+.sub{min-height:3.2em;margin:10px 0;color:var(--mut);font-size:.9em}.ctl{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:8px;position:sticky;bottom:calc(70px + env(safe-area-inset-bottom));background:var(--bg);padding:6px 0;z-index:2}.ctl button{font-size:16px;padding:8px 4px;font-family:system-ui,sans-serif}
+.vthumb{display:flex;gap:12px;align-items:center}.vthumb span{overflow-wrap:anywhere;min-width:0}.vthumb img{width:clamp(84px,30vw,120px);aspect-ratio:16/9;object-fit:cover;border-radius:10px;flex:none;background:var(--line)}
+.vid{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;margin:12px 0}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.list a{display:block;padding:14px;border:2px solid var(--line);border-radius:14px;margin:8px 0;color:var(--ink);text-decoration:none;background:var(--card)}
+</style>
+<nav class="tabs" aria-label="Bereiche">
+ <a href="#heute"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Heute</a>
+ <a href="#ueben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="14" height="10" rx="2"/><path d="M7 19h14V9"/></svg>Üben</a>
+ <a href="#videos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>Videos</a>
+ <a href="#tutor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/></svg>Fragen</a>
+ <a href="#lesen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h7a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h7z"/></svg>Lesen</a>
+ <a href="#stand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Stand</a>
+</nav>
+
+<script>
+{
+const NAMES={AVR:'AVR',KFM:'KFM',KR:'Kommunalrecht'};
+const LONG={AVR:'Allgemeines Verwaltungsrecht',KFM:'Kommunales Finanzmanagement',KR:'Kommunalrecht NRW'};
+const IV=[0,1,2,4,8,16,32];
+const app=document.getElementById('app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/^#+\s*(.+)$/gm,'<b>$1</b>').replace(/^[-*] /gm,'• ');
+const pad=n=>String(n).padStart(2,'0');
+const dstr=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const today=()=>dstr(new Date());
+const addDays=(s,n)=>{const[y,m,d]=s.split('-').map(Number);return dstr(new Date(y,m-1,d+n))};
+const dayDiff=(a,b)=>{const p=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};return Math.round((p(b)-p(a))/864e5)};
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function toast(t){const e=document.createElement('div');e.className='toast';e.textContent=t;document.body.append(e);setTimeout(()=>e.remove(),2600)}
+
+let C={cards:[],quiz:[],cases:[]};
+const blank=()=>({v:1,cards:{},quiz:{},cases:{},films:{},days:{},exams:{AVR:'',KFM:'',KR:''},name:'',font:19,newPerDay:6,drafts:{},updated:0});
+let S=blank();
+try{const l=JSON.parse(localStorage.getItem('lz-state')||'null');if(l&&l.v)S=Object.assign(blank(),l)}catch(e){}
+
+/* ---------- Speichern: auf diesem Handy ---------- */
+let cloud='lokal';
+function save(){S.updated=Date.now();try{localStorage.setItem('lz-state',JSON.stringify(S))}catch(e){toast('Speichern hat nicht geklappt.')}}
+try{navigator.storage?.persist?.()}catch(e){}
+function backupCode(){return btoa(unescape(encodeURIComponent(JSON.stringify(S))))}
+function restore(code){const o=JSON.parse(decodeURIComponent(escape(atob(code.trim()))));if(!o||!o.v)throw 0;S=Object.assign(blank(),o);save()}
+
+/* ---------- Vorlesen (iPhone-Stimme) ---------- */
+function speak(text){
+ text=String(text).replace(/\*\*/g,'').replace(/§§/g,'Paragrafen').replace(/§/g,'Paragraf').replace(/Abs\./g,'Absatz').replace(/i\. V\. m\./g,'in Verbindung mit').replace(/z\. B\./g,'zum Beispiel').replace(/GO\b/g,'G O').replace(/VwVfG/g,'Verwaltungsverfahrensgesetz');
+ try{const s=window.speechSynthesis;if(s.speaking||s.pending)s.cancel();const parts=text.match(/[^.!?]+[.!?]*/g)||[text];const v=s.getVoices().filter(v=>v.lang.startsWith('de')).sort((a,b)=>(b.localService?1:0)-(a.localService?1:0))[0];
+  for(const p of parts){if(!p.trim())continue;const u=new SpeechSynthesisUtterance(p.trim());u.lang='de-DE';u.rate=S.rate||.95;if(v)u.voice=v;s.speak(u)}}catch(e){toast('Vorlesen geht auf diesem Gerät nicht.')}
+}
+function stopSpeak(){try{speechSynthesis.cancel()}catch(e){}}
+
+/* ---------- Claude fragen ---------- */
+const skript={};
+async function loadSkript(f){if(!skript[f]){const r=await fetch('skript-'+f+'.txt');skript[f]=await r.text()}return skript[f]}
+const STYLE=()=>`Du bist ein geduldiger, warmherziger Nachhilfe-Lehrer${S.name?' für '+S.name:''}. Sie ist 55, macht den Angestelltenlehrgang in der Kommunalverwaltung NRW und will die Klausur unbedingt bestehen. Duze sie. Erkläre "wie einem Stein": null Vorwissen, kurze Sätze, erst ein Alltagsbild, dann das Fachwort, kleine Beispiele. Höchstens etwa 150 Wörter. Halte dich an NRW-Recht (GO NRW, VwVfG NRW, KomHVO NRW). Erfinde keine Paragrafen, Zahlen oder Fristen. Bist du unsicher, sag das. Beende mit genau einer kurzen Kontrollfrage.`;
+function openClaude(prompt){
+ prompt=prompt.slice(0,12000);
+ try{navigator.clipboard?.writeText(prompt).catch(()=>{})}catch(e){}
+ const a=document.createElement('a');a.href='https://claude.ai/new?q='+encodeURIComponent(prompt);a.target='_blank';a.rel='noopener';document.body.append(a);a.click();a.remove();
+ toast('Claude öffnet sich. Steht die Frage nicht drin: ins Feld tippen und „Einsetzen“.');
+}
+
+/* ---------- Lernlogik ---------- */
+const cs=id=>S.cards[id]||{b:0,due:'',n:0,ok:0};
+const isDue=id=>{const c=S.cards[id];return c&&c.b>0&&c.due<=today()};
+const nextExam=()=>{const t=today();return Object.entries(S.exams).filter(([,d])=>d&&d>=t).sort((a,b)=>a[1]<b[1]?-1:1)[0]||null};
+function rateCard(id,r){
+ const c={...cs(id)};c.n++;
+ if(r===2){c.b=Math.min(6,Math.max(1,c.b)+1);c.ok++;c.due=addDays(today(),IV[c.b])}
+ else if(r===1){c.b=Math.max(1,c.b);c.due=addDays(today(),1)}
+ else{c.b=1;c.due=today()}
+ S.cards[id]=c;logDay('cards');save();
+}
+function logDay(k,n=1){const t=today();S.days[t]=S.days[t]||{cards:0,quiz:0,cases:0,sec:0};S.days[t][k]=(S.days[t][k]||0)+n}
+function streak(){let n=0,d=today();if(!active(d))d=addDays(d,-1);let joker=1;while(true){if(active(d)){n++}else if(joker>0&&n>0&&active(addDays(d,-1))){joker--}else break;d=addDays(d,-1);if(n>999)break}return n}
+function active(d){const x=S.days[d];return !!x&&((x.cards||0)+(x.quiz||0)+(x.cases||0)+(x.films||0))>0}
+function mastery(f){const ids=C.cards.filter(c=>!f||c.f===f).map(c=>c.id);if(!ids.length)return 0;return Math.round(100*ids.filter(id=>cs(id).b>=3).length/ids.length)}
+function quizAcc(f){let ok=0,all=0;for(const q of C.quiz){if(f&&q.f!==f)continue;const s=S.quiz[q.id];if(s){ok+=s.ok;all+=s.ok+s.bad}}return all?Math.round(100*ok/all):0}
+function caseAvg(f){const l=C.cases.filter(c=>!f||c.f===f).map(c=>S.cases[c.id]?.best||0);return l.length?Math.round(l.reduce((a,b)=>a+b,0)/l.length):0}
+const ready=f=>Math.round(.6*mastery(f)+.2*quizAcc(f)+.2*caseAvg(f));
+let sessionStart=0;let tick=0;setInterval(()=>{if(document.visibilityState==='visible'&&sessionStart&&(Date.now()-lastAct<120000||P.play)){logDay('sec',15);if(++tick%4===0)save()}},15000);
+let lastAct=Date.now();for(const ev of['pointerdown','keydown'])addEventListener(ev,()=>{lastAct=Date.now();sessionStart=sessionStart||Date.now()},true);
+
+function buildToday(){
+ const ex=nextExam();
+ const due=shuffle(C.cards.filter(c=>isDue(c.id)).map(c=>c.id)).slice(0,25);
+ const order=ex?[ex[0],...['AVR','KFM','KR'].filter(f=>f!==ex[0])]:shuffle(['AVR','KFM','KR']);
+ const fresh=[];const per={};order.forEach((f,i)=>per[f]=C.cards.filter(c=>c.f===f&&!S.cards[c.id]).map(c=>c.id));
+ const pat=ex?[0,0,1,0,2]:[0,1,2];let k=0;while(fresh.length<S.newPerDay&&Object.values(per).some(a=>a.length)&&k<300){const f=order[pat[k%pat.length]];if(per[f].length)fresh.push(per[f].shift());k++}
+ const q=shuffle(C.quiz).sort((a,b)=>((S.quiz[b.id]?.bad||0)-(S.quiz[b.id]?.ok||0))-((S.quiz[a.id]?.bad||0)-(S.quiz[a.id]?.ok||0))).slice(0,5).map(x=>x.id);
+ const fall=C.cases.filter(c=>!S.cases[c.id]||S.cases[c.id].best<70).sort((a,b)=>(ex&&a.f===ex[0]?-1:0)-(ex&&b.f===ex[0]?-1:0))[0];
+ return{date:today(),cards:shuffle([...due,...fresh]),qz:q,fall:fall?.id||'',ci:0,qi:0,done:{cards:false,quiz:false,fall:false}};
+}
+let T=null;
+function getToday(){if(!S.plan||S.plan.date!==today()){S.plan=buildToday();save()}return S.plan}
+
+/* ---------- Ansichten ---------- */
+const V={};
+V.heute=()=>{
+ const p=getToday(),st=streak(),ex=nextExam(),d=S.days[today()]||{};
+ const min=Math.round((d.sec||0)/60);
+ const steps=[
+  {k:'cards',t:'Karteikarten',s:p.cards.length?`${p.cards.length} Karten, ca. ${Math.max(5,Math.round(p.cards.length*.6))} Minuten`:'Heute keine fälligen Karten',go:'#lernen'},
+  {k:'quiz',t:'Quiz',s:'5 gemischte Fragen aus allen Fächern',go:'#quiz-heute'},
+  {k:'fall',t:'Klausurfall',s:p.fall?(C.cases.find(c=>c.id===p.fall)?.t||''):'Alle Fälle sitzen',go:p.fall?'#fall-'+p.fall:'#ueben'}];
+ const doneN=steps.filter(s=>p.done[s.k]).length;
+ return `${installHint()}<section class="hero">
+ <p>${greet()}${S.name?', '+esc(S.name):''}!</p>
+ <h1>${doneN===3?'Geschafft für heute.':doneN?'Weiter so, du bist dran.':'Deine Lernrunde für heute'}</h1>
+ <p>${st?`<b>${st} ${st===1?'Tag':'Tage'}</b> in Folge gelernt.`:'Heute startest du deine Lernserie.'} ${min?`Heute schon ${min} Min.`:''}</p>
+ ${ex?`<p>Nächste Klausur: <b>${NAMES[ex[0]]}</b> in <b>${dayDiff(today(),ex[1])} Tagen</b></p>`:''}
+ <div class="bar" style="margin-top:12px;background:#ffffff40"><i style="width:${Math.round(doneN/3*100)}%;background:#fff"></i></div>
+ </section>
+ <div class="steps">${steps.map((s,i)=>`<a class="step ${p.done[s.k]?'done':''}" href="${s.go}" style="color:inherit;text-decoration:none"><span class="n">${p.done[s.k]?'✓':i+1}</span><div><b>${s.t}</b><br><span class="mut small">${esc(s.s)}</span></div></a>`).join('')}</div>
+${filmTip()}
+ <div class="card"><h3>Warum diese Reihenfolge?</h3><p class="small">Du holst Wissen <b>aus dem Kopf</b> (Abrufen), statt es nur zu lesen. Das ist die wirksamste Lernmethode, die die Forschung kennt. Karten, die du gut kannst, kommen erst nach Tagen wieder, schwierige morgen. So bleibt es im Langzeitgedächtnis. Die Fächer sind gemischt, damit du in der Klausur sicher erkennst, was gefragt ist.</p>
+ <p class="small mut">Tipp: Lieber jeden Tag 20 Minuten als einmal pro Woche drei Stunden. Und schlafen nach dem Lernen hilft dem Gedächtnis wirklich.</p></div>
+ ${!S.exams.AVR&&!S.exams.KFM&&!S.exams.KR?`<div class="card"><b>Klausurtermine eintragen</b><p class="small mut">Dann zählt die App die Tage runter und legt den Schwerpunkt auf die nächste Klausur.</p><a href="#einstellungen"><button>Termine eintragen</button></a></div>`:''}`;
+};
+function installHint(){const ios=/iPhone|iPad|iPod/.test(navigator.userAgent);const sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone;if(sa||S.hideHint)return '';return `<div class="card" style="margin-top:14px"><b>So wird das eine App auf deinem Handy:</b><p class="small">${ios?'Unten in Safari auf das Teilen-Symbol (Quadrat mit Pfeil) tippen, dann „Zum Home-Bildschirm“ und „Hinzufügen“.':'Im Browser-Menü „Zum Startbildschirm hinzufügen“ wählen.'} Danach öffnest du die Lernzentrale wie jede andere App.</p><button class="speak small" id="hideHint">Erledigt</button></div>`}
+function greet(){const h=new Date().getHours();return h<11?'Guten Morgen':h<18?'Hallo':'Guten Abend'}
+
+let cardState={show:false};
+V.lernen=()=>{
+ const p=getToday();
+ if(p.ci>=p.cards.length){if(!p.done.cards){p.done.cards=true;save()}return doneBox('Karteikarten geschafft!','Du hast heute alle Karten abgerufen. Jede Wiederholung macht die Spur im Gedächtnis dicker.','#quiz-heute','Weiter zum Quiz')}
+ const c=C.cards.find(x=>x.id===p.cards[p.ci]);if(!c){p.ci++;return V.lernen()}
+ const isNew=!S.cards[c.id];
+ return `<p style="margin:16px 0 4px"><a href="#heute">← Heute</a></p><p class="mut small" style="margin:0 0 6px">Karte ${p.ci+1} von ${p.cards.length}</p><div class="bar"><i style="width:${Math.round(p.ci/p.cards.length*100)}%"></i></div>
+ ${cardHTML(c,isNew)}`;
+};
+function cardHTML(c,isNew){return `<div class="card"><span class="tag">${NAMES[c.f]}</span> ${isNew?'<span class="tag">neu</span>':''}
+ <p class="q">${esc(c.q)}</p>
+ <button class="speak" data-say="${esc(c.q)}">Vorlesen</button>
+ ${cardState.show?`<div class="ans"><p>${esc(c.a)}</p>${c.bild?`<p class="bild">${esc(c.bild)}</p>`:''}
+  <div class="row"><button class="speak" data-say="${esc(c.a+' '+c.bild)}">Antwort vorlesen</button><button class="speak" data-explain="${c.id}">Erklär's mir einfacher</button></div>
+  <p class="small mut" style="margin:14px 0 0">Wie gut wusstest du es?</p>
+  <div class="rate"><button class="no" data-rate="0">Nicht gewusst</button><button data-rate="1">Fast</button><button class="yes" data-rate="2">Gewusst</button></div></div>`
+ :`<p class="small mut">Erst selbst überlegen oder laut sagen. Auch ein falscher Versuch hilft beim Merken.</p><button class="main" id="reveal" style="width:100%">Antwort zeigen</button>`}</div>`}
+function doneBox(h,t,href,lbl){return `<div class="card" style="text-align:center;margin-top:24px"><h2>${h}</h2><p>${t}</p><a href="${href}"><button class="main">${lbl}</button></a><p><a href="#heute">Zurück zu Heute</a></p></div>`}
+
+let qState={pick:null,list:null,i:0,ok:0,src:''};
+function quizView(list,src){
+ if(qState.src!==src){qState={pick:null,list:[...list],i:src==='heute'?Math.min(getToday().qi||0,list.length):0,ok:0,src}}
+ const L=qState.list;if(qState.i>=L.length){
+  if(src==='heute'){const p=getToday();if(!p.done.quiz){p.done.quiz=true;save()}}
+  const r=`${qState.ok} von ${L.length} richtig.`;const nx=src==='heute'?['#fall-'+getToday().fall,'Weiter zum Klausurfall']:['#ueben','Zurück'];
+  if(src==='heute'&&!getToday().fall)nx[0]='#heute';
+  return doneBox('Quiz fertig',r+(qState.ok===L.length?' Stark!':' Die Fehler kommen bald wieder, so lernst du sie sicher.'),nx[0],nx[1])}
+ const q=C.quiz.find(x=>x.id===L[qState.i]);const pk=qState.pick;
+ return `<p style="margin:16px 0 4px"><a href="${src==='heute'?'#heute':'#ueben'}">← ${src==='heute'?'Heute':'Üben'}</a></p><p class="mut small" style="margin:0 0 6px">Frage ${qState.i+1} von ${L.length}</p><div class="bar"><i style="width:${Math.round(qState.i/L.length*100)}%"></i></div>
+ <div class="card"><span class="tag">${NAMES[q.f]}</span><p class="q">${esc(q.q)}</p><button class="speak" data-say="${esc(q.q+'. '+q.o.join('. '))}">Vorlesen</button>
+ ${q.o.map((o,i)=>`<button class="opt ${pk===null?'':i===q.ok?'r':i===pk?'w':''}" data-opt="${i}" ${pk!==null?'disabled':''}>${esc(o)}</button>`).join('')}
+ ${pk!==null?`<div class="ans"><p><b>${pk===q.ok?'Richtig!':'Noch nicht. Richtig ist: '+esc(q.o[q.ok])}</b></p><p>${esc(q.why)}</p><button class="main" id="qnext" style="width:100%">Weiter</button></div>`:''}</div>`;
+}
+V['quiz-heute']=()=>quizView(getToday().qz,'heute');
+
+V.ueben=()=>{
+ const due=C.cards.filter(c=>isDue(c.id)).length;
+ return `<h1 style="margin-top:20px">Üben</h1><p class="mut">Such dir aus, was du extra üben willst. Die tägliche Runde unter „Heute“ ist das Wichtigste.</p>
+ ${['AVR','KFM','KR'].map(f=>`<div class="card"><h2>${NAMES[f]}</h2><p class="small mut">${LONG[f]} · ${mastery(f)} % der Karten sitzen</p>
+ <div class="row"><a href="#karten-${f}"><button style="width:100%">Karten</button></a><a href="#quiz-${f}"><button style="width:100%">Quiz</button></a></div>
+ <div class="list">${C.cases.filter(c=>c.f===f).map(c=>`<a href="#fall-${c.id}"><b>Fall: ${esc(c.t)}</b><br><span class="small mut">${S.cases[c.id]?'Beste Bewertung: '+S.cases[c.id].best+' von 100':'Noch nicht bearbeitet'}</span></a>`).join('')}</div></div>`).join('')}
+ <p class="small mut">${due} Karten sind gerade zur Wiederholung fällig.</p>`;
+};
+let extra={f:'',list:[],i:0};
+function extraCards(f){
+ if(extra.f!==f){extra={f,list:shuffle(C.cards.filter(c=>c.f===f)).sort((a,b)=>cs(a.id).b-cs(b.id).b).slice(0,15).map(c=>c.id),i:0};cardState.show=false}
+ if(extra.i>=extra.list.length){extra.f='';return doneBox('15 Karten geübt','Gut gemacht. Willst du noch eine Runde?','#karten-'+f,'Noch eine Runde')}
+ const c=C.cards.find(x=>x.id===extra.list[extra.i]);
+ return `<p style="margin:16px 0 4px"><a href="#ueben">← Üben</a></p><p class="mut small" style="margin:0 0 6px">${NAMES[f]} · Karte ${extra.i+1} von ${extra.list.length}</p><div class="bar"><i style="width:${Math.round(extra.i/extra.list.length*100)}%"></i></div>${cardHTML(c,!S.cards[c.id])}`;
+}
+
+/* ---------- Klausurfälle ---------- */
+
+function fallView(id){
+ const c=C.cases.find(x=>x.id===id);if(!c)return '<p>Fall nicht gefunden.</p>';
+ const best=S.cases[id]?.best;const ch=S.chk?.[id];const fromPlan=getToday().fall===id;
+ return `<p style="margin-top:16px"><a href="${fromPlan?'#heute':'#ueben'}">← ${fromPlan?'Heute':'Üben'}</a></p><span class="tag">${NAMES[c.f]}</span><h1>${esc(c.t)}</h1>
+ <div class="card"><h3>Sachverhalt</h3><p>${esc(c.sv)}</p><h3>Aufgabe</h3><p><b>${esc(c.auf)}</b></p><button class="speak" data-say="${esc(c.sv+' Aufgabe: '+c.auf)}">Vorlesen</button></div>
+ <label for="ans-${id}"><b>1. Deine Lösung</b></label>
+ <p class="small mut">Schreib so, wie du es in der Klausur machen würdest. Zum Diktieren auf der Tastatur das Mikrofon antippen.</p>
+ <textarea id="ans-${id}" rows="10" data-draft="${id}">${esc(S.drafts[id]||'')}</textarea>
+ <p style="margin-top:14px"><b>2. Selbst prüfen</b></p>
+ ${ch?`<div class="card"><p class="small">Hake ab, was in deiner Lösung vorkommt. Sei ehrlich zu dir, so lernst du am meisten.</p>
+  ${c.rub.map((x,i)=>`<label class="chk"><input type="checkbox" data-chk="${id}:${i}" ${ch[i]?'checked':''}><span>${esc(x)}</span></label>`).join('')}
+  <button class="main" data-score="${id}" style="width:100%;margin-top:14px">Punkte ausrechnen</button>
+  <div id="sc-${id}"></div>
+  <h3 style="margin-top:18px">Musterlösung in Kurzform</h3><p>${esc(c.mus)}</p></div>`
+ :`<button class="main" data-self="${id}" style="width:100%">Mit dem Erwartungshorizont vergleichen</button>`}
+ <p style="margin-top:14px"><b>3. Von Claude korrigieren lassen</b></p>
+ <p class="small mut">Öffnet Claude mit dem Fall und deiner Lösung. Claude gibt dir Punkte und sagt, was fehlt.</p>
+ <button data-claudefall="${id}" style="width:100%">Lösung an Claude schicken</button>
+ ${best!=null?`<p class="small mut">Deine beste Bewertung bisher: ${best} von 100</p>`:''}`;
+}
+function scoreFall(id){
+ const c=C.cases.find(x=>x.id===id);const ch=S.chk?.[id]||{};const n=c.rub.filter((x,i)=>ch[i]).length;const p=Math.round(100*n/c.rub.length);
+ S.cases[id]={best:Math.max(p,S.cases[id]?.best||0),last:today()};logDay('cases');const pl=getToday();if(pl.fall===id)pl.done.fall=true;save();
+ const box=document.getElementById('sc-'+id);if(box)box.innerHTML=`<h2 style="margin-top:14px">${p} von 100 Punkten</h2><div class="bar"><i style="width:${p}%"></i></div><p>${p>=80?'Sehr stark! Das ist Klausurniveau.':p>=50?'Bestanden-Niveau. Die fehlenden Punkte: nochmal lesen und morgen den Fall wiederholen.':'Noch nicht. Das ist normal beim ersten Mal. Lies die Musterlösung und schreib den Fall in zwei Tagen nochmal.'}</p><p>${pl.fall===id?'<a href="#heute"><button class="main" style="width:100%">Zurück zu Heute</button></a>':'<a href="#ueben"><button style="width:100%">Zurück zu Üben</button></a>'}</p>`;
+}
+function fallPrompt(id){const c=C.cases.find(x=>x.id===id);const txt=(S.drafts[id]||'').trim();
+ return `Du bist ein fairer, ermutigender Klausurkorrektor im Angestelltenlehrgang (Kommunalverwaltung NRW), Fach ${LONG[c.f]}. Korrigiere meine Lösung. Ich bin 55, will bestehen und brauche ehrliche, einfache Rückmeldung (duzen).\n\nSACHVERHALT: ${c.sv}\nAUFGABE: ${c.auf}\nERWARTUNGSHORIZONT: ${c.rub.map((x,i)=>(i+1)+'. '+x).join(' ')}\nMUSTERLÖSUNG KURZ: ${c.mus}\n\nMEINE LÖSUNG:\n${txt||'(noch leer – erkläre mir bitte Schritt für Schritt, wie ich anfange)'}\n\nGib mir: Punkte von 0 bis 100, was gut war, was fehlt (mit Norm), und einen Tipp für das nächste Mal. Kurz und einfach.`}
+
+/* ---------- Tutor ---------- */
+let tut={f:'AVR'};let tqDraft='';
+V.tutor=()=>`<h1 style="margin-top:20px">Frag Claude</h1><p class="mut small">Schreib deine Frage. Claude öffnet sich mit deiner Frage und erklärt es dir einfach.</p>
+ <div class="subj" role="group" aria-label="Fach">${['AVR','KFM','KR'].map(f=>`<button data-tf="${f}" aria-pressed="${tut.f===f}">${f==='KR'?'Kommunal&shy;recht':NAMES[f]}</button>`).join('')}</div>
+ <label for="tq" class="small mut" style="display:block;margin-top:12px">Deine Frage</label>
+ <textarea id="tq" rows="4" placeholder="z. B. Was ist der Unterschied zwischen Aufwand und Auszahlung?"></textarea>
+ <button class="main" id="tsend" style="width:100%;margin-top:8px">Claude fragen</button>
+ <p class="small mut" style="margin-top:18px">Oder direkt:</p>
+ <div class="list">${[['Erklär mir das wichtigste Thema dieses Fachs wie einem Stein.','Wichtigstes Thema erklären'],['Frag mich 5 Fragen ab, immer eine nach der anderen, und warte auf meine Antwort.','Mich abfragen lassen'],['Gib mir einen kurzen Klausurfall, ich löse ihn, dann korrigierst du.','Neuen Übungsfall bekommen']].map(([p,l])=>`<a href="#tutor" data-quick="${esc(p)}"><b>${l}</b></a>`).join('')}</div>
+ <div class="card small"><b>Tipp für die beste Hilfe:</b> Lege in Claude ein Projekt „Nachhilfe“ mit deinen Lernskripten an. Dann kennt Claude deinen ganzen Unterrichtsstoff.</div>`;
+function ask(q,ctx){
+ q=(q||'').trim();if(!q){toast('Schreib erst deine Frage.');return}
+ const f=ctx?ctx.f:tut.f;
+ openClaude(`${STYLE()}\n\nFach: ${LONG[f]}.\n${ctx?'Ich lerne gerade diese Karteikarte: Frage: '+ctx.q+' Antwort: '+ctx.a+'\n':''}\nMeine Frage: ${q}`);
+}
+
+/* ---------- Videos: eigene Erklärfilme + YouTube ---------- */
+let VID={films:[],yt:[]};
+const filmMin=f=>Math.max(2,Math.round((f.scenes.flatMap(s=>s.steps).reduce((a,x)=>a+(x.say+' '+(x.sayA||'')).split(/\s+/).length,0)/2.0+f.scenes.flatMap(s=>s.steps).length*1.5)/60));
+function filmTip(){const ex=nextExam();const l=VID.films.filter(f=>!S.films?.[f.id]);const f=(ex&&l.find(x=>x.f===ex[0]))||l[0];if(!f)return '';
+ return `<a class="step" href="#film-${f.id}" style="color:inherit;text-decoration:none"><span class="n">▶</span><div><b>Erklärfilm: ${esc(f.t)}</b><br><span class="mut small">${NAMES[f.f]} · ca. ${filmMin(f)} Minuten</span></div></a>`}
+V.videos=()=>`<h1 style="margin-top:20px">Videos</h1><p class="mut">Erst den Erklärfilm schauen, dann die Karten dazu üben. So bleibt es am besten hängen.</p>
+ ${['AVR','KFM','KR'].map(f=>`<div class="card"><h2>${LONG[f]}</h2>
+  <p class="small mut">Eigene Erklärfilme, mit Vorlesestimme und Fragen zwischendurch</p>
+  <div class="list">${VID.films.filter(x=>x.f===f).map(x=>`<a href="#film-${x.id}"><b>${S.films?.[x.id]?'✓ ':'▶ '}${esc(x.t)}</b><br><span class="small mut">ca. ${filmMin(x)} Minuten${S.films?.[x.id]?' · angeschaut':''}</span></a>`).join('')}</div>
+  <p class="small mut" style="margin-top:14px">Weitere Videos von YouTube (brauchen Internet)</p>
+  <div class="list">${VID.yt.filter(x=>x.f===f).map(x=>`<a href="#yt-${x.id}" class="vthumb"><img src="https://i.ytimg.com/vi/${esc(x.id)}/mqdefault.jpg" alt="" loading="lazy"><span><b>${esc(x.t)}</b><br><span class="small mut">${esc(x.thema)}${x.kanal?' · '+esc(x.kanal):''}</span></span></a>`).join('')}</div></div>`).join('')}
+ <p class="small mut">Die YouTube-Videos sind von anderen Anbietern. Ich habe sie nach Titel und Beschreibung ausgesucht. Wenn etwas vom Skript abweicht, gilt das Skript.</p>`;
+function ytView(id){const x=VID.yt.find(v=>v.id===id);if(!x)return '<p>Video nicht gefunden.</p>';
+ return `<p style="margin-top:16px"><a href="#videos">← Videos</a></p><span class="tag">${NAMES[x.f]} · ${esc(x.thema)}</span><h2>${esc(x.t)}</h2>
+ <div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${esc(x.id)}?rel=0&playsinline=1" title="${esc(x.t)}" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+ ${x.hinweis?`<p class="bild">${esc(x.hinweis)}</p>`:''}
+ <p class="small mut">${x.kanal?'Von '+esc(x.kanal)+'. ':''}Lädt nicht? <a href="https://www.youtube.com/watch?v=${esc(x.id)}" target="_blank" rel="noopener">Direkt bei YouTube öffnen</a>.</p>
+ <a href="#karten-${x.f}"><button class="main" style="width:100%">Danach: Karten zu ${NAMES[x.f]} üben</button></a>`}
+
+/* Filmplayer: Szene für Szene, iPhone-Stimme liest, Elemente erscheinen dazu */
+let P={id:'',si:0,ki:0,play:false,tok:0,wait:false,shown:false};
+const allSteps=f=>f.scenes.flatMap((s,si)=>s.steps.map((st,ki)=>({si,ki,st})));
+function filmView(id){
+ const f=VID.films.find(x=>x.id===id);if(!f)return '<p>Film nicht gefunden.</p>';
+ if(P.id!==id){P={id,si:0,ki:-1,play:false,tok:0,wait:false,shown:false}}
+ const steps=allSteps(f);const idx=steps.findIndex(x=>x.si===P.si&&x.ki===P.ki);const done=P.ki>=0&&idx===steps.length-1&&!P.wait&&!P.play;
+ return `<p style="margin-top:16px"><a href="#videos">← Videos</a></p><span class="tag">${NAMES[f.f]} · Erklärfilm</span><h2 style="margin-bottom:6px">${esc(f.t)}</h2>
+ <div class="bar"><i id="fbar" style="width:${Math.round(Math.max(0,idx+1)/steps.length*100)}%"></i></div>
+ <div class="stage" id="stage">${stageHTML(f)}</div>
+ <p class="sub" id="fsub" aria-live="polite"></p>
+ <div class="ctl"><button id="fprev" aria-label="Einen Schritt zurück">◀ Zurück</button><button class="main" id="fplay">${P.play?'Pause':P.ki<0?'Film starten':done?'Nochmal':'Weiter abspielen'}</button><button id="fnext" aria-label="Einen Schritt weiter">Weiter ▶</button></div>
+ ${done?`<div class="card" style="text-align:center"><h3>Film geschafft!</h3><p>Jetzt sofort üben, dann bleibt es hängen.</p><a href="#karten-${f.karten}"><button class="main">Karten zu ${NAMES[f.f]}</button></a></div>`:''}
+ <p class="small mut">Tipp: Lautstärke hoch und Stummschalter am iPhone aus. Das Tempo stellst du unter Einstellungen ein.</p>`;
+}
+function stageHTML(f){
+ if(P.ki<0)return `<p class="fx big">${esc(f.t)}</p><p class="fx">${f.scenes.length} Kapitel · ca. ${filmMin(f)} Minuten</p><p class="fx mut small">Tippe auf „Film starten“. Zwischendurch stellt dir der Film Fragen. Überleg dann laut, bevor du auflöst.</p>`;
+ const sc=f.scenes[P.si];let h=`<h2>${esc(sc.h)}</h2>`;
+ for(let k=0;k<=P.ki;k++){const sh=sc.steps[k].show;if(!sh)continue;const last=k===P.ki;
+  if(sh.q){h+=`<div class="fx q${last?'':' still'}"><b>Frage:</b> ${esc(sh.q)}${last&&P.wait?`<br><button class="speak" id="freveal" style="margin-top:10px;color:#fff;border-color:#fff">Auflösen</button>`:`<p style="margin:.5em 0 0"><b>Lösung:</b> ${esc(sh.a)}</p>`}</div>`;continue}
+  const [t,v]=Object.entries(sh)[0];h+=`<p class="fx ${t==='li'?'li':t==='txt'?'big':t}${last?'':' still'}">${t==='li'?'• ':''}${esc(v)}</p>`}
+ return h;
+}
+function sayP(text,tok){return new Promise(res=>{
+ const words=String(text).split(/\s+/).length;let fallback=setTimeout(res,(words/1.5+4)*1000/(S.rate||.95));
+ try{const s=speechSynthesis;if(s.speaking||s.pending)s.cancel();const clean=String(text).replace(/§§/g,'Paragrafen').replace(/§/g,'Paragraf').replace(/Abs\./g,'Absatz').replace(/\bGO\b/g,'G O');
+  const u=new SpeechSynthesisUtterance(clean);u.lang='de-DE';u.rate=S.rate||.95;const v=s.getVoices().filter(v=>v.lang.startsWith('de')).sort((a,b)=>(b.localService?1:0)-(a.localService?1:0))[0];if(v)u.voice=v;
+  u.onend=()=>{clearTimeout(fallback);setTimeout(res,450)};u.onerror=()=>{clearTimeout(fallback);setTimeout(res,300)};setTimeout(()=>{if(tok===P.tok)s.speak(u)},60)}catch(e){}
+})}
+function drawFilm(){const f=VID.films.find(x=>x.id===P.id);if(!f||!location.hash.startsWith('#film-'))return;app.innerHTML=filmView(P.id);const sg=document.getElementById('stage');if(sg)sg.scrollTop=sg.scrollHeight}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&P.play){P.play=false;P.tok++;stopSpeak();drawFilm()}});
+function filmDone(f){S.films=S.films||{};if(!S.films[f.id]){S.films[f.id]=today();logDay('films');save();toast('Film geschafft!')}}
+async function runFilm(){
+ const f=VID.films.find(x=>x.id===P.id);if(!f)return;const tok=++P.tok;const steps=allSteps(f);
+ while(P.play&&tok===P.tok){
+  let idx=steps.findIndex(x=>x.si===P.si&&x.ki===P.ki);
+  if(P.wait)return;
+  if(idx>=steps.length-1){P.play=false;filmDone(f);drawFilm();return}
+  const n=steps[idx+1];P.si=n.si;P.ki=n.ki;drawFilm();const sub=document.getElementById('fsub');if(sub)sub.textContent=n.st.say;
+  await sayP(n.st.say,tok);if(tok!==P.tok||!P.play)return;
+  if(n.st.show?.q){P.wait=true;drawFilm();const sub2=document.getElementById('fsub');if(sub2)sub2.textContent='Überleg kurz, dann tippe auf „Auflösen“.';return}
+ }
+}
+async function revealFilm(){const f=VID.films.find(x=>x.id===P.id);const st=f.scenes[P.si].steps[P.ki];P.wait=false;drawFilm();const tok=++P.tok;
+ const sub=document.getElementById('fsub');if(sub)sub.textContent=st.sayA;await sayP(st.sayA,tok);if(tok===P.tok&&P.play)runFilm()}
+function jumpFilm(d){const f=VID.films.find(x=>x.id===P.id);const steps=allSteps(f);let idx=steps.findIndex(x=>x.si===P.si&&x.ki===P.ki);
+ P.tok++;P.wait=false;stopSpeak();idx=Math.max(-1,Math.min(steps.length-1,idx+d));
+ if(idx<0){P.si=0;P.ki=-1}else{P.si=steps[idx].si;P.ki=steps[idx].ki;if(steps[idx].st.show?.q)P.wait=true}
+ P.play=false;if(idx===steps.length-1&&!P.wait)filmDone(f);drawFilm();const sub=document.getElementById('fsub');if(sub&&idx>=0)sub.textContent=steps[idx].st.say}
+
+/* ---------- Lesen ---------- */
+let libs=null;
+function loadLibs(){libs=libs||Promise.all(['marked.min.js','purify.min.js'].map(src=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.append(s)})));return libs}
+V.lesen=()=>`<h1 style="margin-top:20px">Lernskripte</h1><p class="mut">Zum Nachlesen und Anhören. Am besten erst nach dem Abrufen lesen: Dann weißt du, wonach du suchst.</p>
+ <div class="list">${['AVR','KFM','KR'].map(f=>`<a href="#skript-${f}"><b>${LONG[f]}</b><br><span class="small mut">Lernskript, einfach erklärt</span></a>`).join('')}</div>`;
+function skriptView(f){
+ setTimeout(async()=>{const box=document.getElementById('sk');if(!box)return;try{const [md]=await Promise.all([loadSkript(f),loadLibs()]);const html=DOMPurify.sanitize(marked.parse(md),{FORBID_TAGS:['style','form','input','button'],FORBID_ATTR:['style']});box.innerHTML=html;
+  box.querySelectorAll('h2').forEach(h=>{const b=document.createElement('button');b.className='speak small';b.textContent='Abschnitt vorlesen';b.addEventListener('click',()=>{let t=h.textContent+'. ',n=h.nextElementSibling;while(n&&n.tagName!=='H2'){t+=n.textContent+' ';n=n.nextElementSibling}speak(t)});h.after(b)});
+  const toc=document.getElementById('toc');toc.innerHTML='<option value="">Kapitel wählen …</option>'+[...box.querySelectorAll('h2')].map((h,i)=>{h.id='k'+i;return `<option value="k${i}">${esc(h.textContent)}</option>`}).join('')
+ }catch(e){box.textContent='Das Skript konnte nicht geladen werden. Bitte später nochmal.'}},0);
+ return `<p style="margin-top:16px"><a href="#lesen">← Lernskripte</a></p><label for="toc" class="small mut">Springe zu Kapitel</label><select id="toc"></select><div class="row" style="margin:10px 0"><button class="speak" id="stopTalk">Vorlesen stoppen</button></div><article id="sk" class="reader"><p class="mut">Wird geladen …</p></article>`;
+}
+
+/* ---------- Fortschritt ---------- */
+V.stand=()=>{
+ const st=streak(),days=[];for(let i=27;i>=0;i--){const d=addDays(today(),-i);days.push(`<span class="${active(d)?'on':''} ${i===0?'t':''}" title="${d}"></span>`)}
+ const tot=Object.values(S.days).reduce((a,d)=>a+(d.sec||0),0);
+ return `<h1 style="margin-top:20px">Dein Fortschritt</h1>
+ <div class="card"><div class="row"><div><div style="font-size:44px;font-weight:700;color:var(--blue)">${st}</div>Tage in Folge</div><div><div style="font-size:44px;font-weight:700;color:var(--blue)">${Math.round(tot/60)}</div>Minuten gelernt</div><div><div style="font-size:44px;font-weight:700;color:var(--blue)">${Object.keys(S.cards).length}</div>Karten gelernt</div></div>
+ <p class="small mut">Ein verpasster Tag pro Woche unterbricht die Serie nicht. Wichtig ist, dass du dranbleibst.</p><div class="cal" aria-label="Lerntage der letzten 4 Wochen">${days.join('')}</div></div>
+ ${['AVR','KFM','KR'].map(f=>{const r=ready(f),ex=S.exams[f];return `<div class="card"><h2>${NAMES[f]}</h2>${ex?`<p class="small">Klausur am ${ex.split('-').reverse().join('.')}${ex>=today()?' · noch '+dayDiff(today(),ex)+' Tage':''}</p>`:''}
+ <p><b>Klausurbereitschaft: ${r} %</b></p><div class="bar"><i style="width:${r}%"></i></div>
+ <p class="small mut">Karten sicher: ${mastery(f)} % · Quiz richtig: ${quizAcc(f)} % · Fälle im Schnitt: ${caseAvg(f)} von 100</p>
+ <p class="small">${r<30?'Guter Anfang. Jeder Tag zählt, die Kurve steigt am Anfang langsam und dann schnell.':r<60?'Du bist auf dem Weg. Jetzt besonders die Klausurfälle üben.':r<80?'Stark! Das Fundament steht. Fälle wiederholen, bis sie über 80 Punkte haben.':'Klausurreif. Weiter täglich wiederholen, damit es frisch bleibt.'}</p></div>`}).join('')}
+ <p class="small mut">Dein Lernstand ist auf diesem iPhone gespeichert. Mach ab und zu unter <a href="#einstellungen">Einstellungen</a> eine Sicherung.</p>`;
+};
+
+/* ---------- Einstellungen ---------- */
+let resetAsk=false;
+V.einstellungen=()=>`<h1 style="margin-top:20px">Einstellungen</h1>
+ <div class="card"><label for="nm"><b>Dein Name</b> (der Tutor spricht dich damit an)</label><input id="nm" value="${esc(S.name)}" autocomplete="given-name"></div>
+ <div class="card"><b>Klausurtermine</b>${['AVR','KFM','KR'].map(f=>`<p><label for="ex-${f}">${LONG[f]}</label><input type="date" id="ex-${f}" data-ex="${f}" value="${esc(S.exams[f])}"></p>`).join('')}</div>
+ <div class="card"><b>Schriftgröße</b><div class="row" style="margin-top:8px">${[[17,'Normal'],[19,'Groß'],[22,'Sehr groß']].map(([v,l])=>`<button data-font="${v}" aria-pressed="${S.font===v}" ${S.font===v?'class="main"':''}>${l}</button>`).join('')}</div></div>
+ <div class="card"><b>Neue Karten pro Tag</b><p class="small mut">Weniger ist mehr: Wiederholungen kommen ohnehin dazu.</p><div class="row">${[3,6,10].map(v=>`<button data-npd="${v}" ${S.newPerDay===v?'class="main"':''}>${v}</button>`).join('')}</div></div>
+ <div class="card"><b>Vorlesetempo</b><div class="row" style="margin-top:8px">${[[.8,'Langsam'],[.95,'Normal'],[1.1,'Schneller']].map(([v,l])=>`<button data-rate-sp="${v}" ${(S.rate||.95)===v?'class="main"':''}>${l}</button>`).join('')}</div></div>
+ <div class="card"><b>Lernstand sichern</b><p class="small mut">Falls das Handy gewechselt wird: Sicherungscode kopieren und dir zum Beispiel per Nachricht schicken.</p><button id="bkCopy" style="width:100%">Sicherungscode kopieren</button>
+ <label for="bkIn" class="small mut" style="display:block;margin-top:12px">Sicherungscode einfügen, um einen Lernstand zu laden</label><textarea id="bkIn" rows="3"></textarea><button id="bkLoad" style="width:100%;margin-top:8px">Lernstand laden</button></div>
+ <div class="card"><b>Neu anfangen</b><p class="small mut">Löscht deinen ganzen Lernstand.</p>${resetAsk?'<p><b>Wirklich alles löschen?</b></p><div class="row"><button id="resYes" style="color:var(--red);border-color:var(--red)">Ja, löschen</button><button id="resNo">Abbrechen</button></div>':'<button id="resAsk">Lernstand löschen</button>'}</div>
+ <p><a href="#heute"><button class="main" style="width:100%">Fertig</button></a></p>`;
+
+/* ---------- Router ---------- */
+function route(){
+ const h=(location.hash||'#heute').slice(1);let html;
+ cardState.show=cardState.show&&(h==='lernen'||h.startsWith('karten-'));
+ if(V[h])html=V[h]();else if(h.startsWith('karten-'))html=extraCards(h.slice(7));else if(h.startsWith('quiz-'))html=quizView(shuffle(C.quiz.filter(q=>q.f===h.slice(5))).map(q=>q.id),h);else if(h.startsWith('fall-'))html=fallView(h.slice(5));else if(h.startsWith('film-'))html=filmView(h.slice(5));else if(h.startsWith('yt-'))html=ytView(h.slice(3));else if(h.startsWith('skript-'))html=skriptView(h.slice(7));else html=V.heute();
+ app.innerHTML=html;
+ app.querySelectorAll('.vthumb img').forEach(i=>{const hide=()=>{i.style.display='none'};if(i.complete&&!i.naturalWidth)hide();else i.addEventListener('error',hide)});
+ const known=V[h]||/^(karten|quiz|fall|film|yt|skript)-/.test(h);
+ const tab=!known?'heute':h.startsWith('karten')||h.startsWith('quiz-')&&h!=='quiz-heute'||h.startsWith('fall')?'ueben':h.startsWith('skript')?'lesen':h.startsWith('film-')||h.startsWith('yt-')?'videos':['lernen','quiz-heute','einstellungen'].includes(h)?'heute':h;
+ document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+tab)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ const tq=document.getElementById('tq');if(tq)tq.value=tqDraft;
+ const st=streak();document.getElementById('streakTop').textContent=st?st+(st===1?' Tag':' Tage'):'';
+}
+let lastHash='';
+addEventListener('hashchange',()=>{if(location.hash!==lastHash){cardState.show=false;P.play=false;P.tok++;if(!location.hash.startsWith('#quiz'))qState.src='';lastHash=location.hash;stopSpeak();route();window.scrollTo(0,0)}});
+
+/* ---------- Klicks ---------- */
+let lockUntil=0;
+app.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const ds=b.dataset;
+ if(Date.now()<lockUntil&&(b.id==='reveal'||ds.rate!=null||ds.opt!=null||b.id==='qnext')){e.preventDefault();return}
+ if(ds.rate!=null||ds.opt!=null||b.id==='qnext'||b.id==='reveal')lockUntil=Date.now()+450;
+ if(b.id==='reveal'){cardState.show=true;route();document.querySelector('.ans')?.scrollIntoView({block:'start',behavior:'smooth'});return}
+ if(b.id==='fplay'){const f=VID.films.find(x=>x.id===P.id);const steps=allSteps(f);const idx=steps.findIndex(x=>x.si===P.si&&x.ki===P.ki);
+  if(P.play){P.play=false;P.tok++;stopSpeak();drawFilm();return}
+  if(P.ki>=0&&idx===steps.length-1&&!P.wait){P.si=0;P.ki=-1}
+  P.play=true;if(P.wait){drawFilm();return}if(P.ki>=0){P.ki--;if(P.ki<0&&idx>0){const p=steps[idx-1];P.si=p.si;P.ki=p.ki}}runFilm();return}
+ if(b.id==='freveal'){P.play=true;revealFilm();return}
+ if(b.id==='fnext'){jumpFilm(1);return}
+ if(b.id==='fprev'){jumpFilm(-1);return}
+ if(ds.rate!=null){const h=location.hash.slice(1);const r=+ds.rate;
+  if(h.startsWith('karten-')){rateCard(extra.list[extra.i],r);if(r===0)extra.list.push(extra.list[extra.i]);extra.i++}
+  else{const p=getToday();const id=p.cards[p.ci];rateCard(id,r);if(r===0&&p.cards.filter(x=>x===id).length<3)p.cards.push(id);p.ci++;save()}
+  if(r===2&&Math.random()<.25)toast(['Sitzt!','Stark gemacht!','Super, weiter so!'][Math.floor(Math.random()*3)]);
+  cardState.show=false;route();window.scrollTo(0,0);return}
+ if(ds.say){speak(ds.say);return}
+ if(ds.explain){const c=C.cards.find(x=>x.id===ds.explain);ask('Erklär mir diese Karte bitte noch einfacher, wie einem Stein, mit einem Alltagsbeispiel.',c);return}
+ if(ds.opt!=null){const L=qState.list;const q=C.quiz.find(x=>x.id===L[qState.i]);qState.pick=+ds.opt;const ok=qState.pick===q.ok;if(ok)qState.ok++;else if(qState.list.filter(x=>x===q.id).length<3)qState.list.push(q.id);S.quiz[q.id]=S.quiz[q.id]||{ok:0,bad:0};S.quiz[q.id][ok?'ok':'bad']++;logDay('quiz');save();route();return}
+ if(b.id==='qnext'){qState.i++;qState.pick=null;if(qState.src==='heute'){getToday().qi=Math.min(qState.i,getToday().qz.length);save()}route();window.scrollTo(0,0);return}
+ if(ds.self){S.chk=S.chk||{};S.chk[ds.self]=S.chk[ds.self]||{};save();route();return}
+ if(ds.score){scoreFall(ds.score);return}
+ if(ds.claudefall){openClaude(fallPrompt(ds.claudefall));return}
+ if(ds.tf){tut.f=ds.tf;route();return}
+ if(b.id==='tsend'){ask(document.getElementById('tq').value);return}
+ if(ds.rateSp){S.rate=+ds.rateSp;save();route();speak('So schnell lese ich vor.');return}
+ if(b.id==='hideHint'){S.hideHint=true;save();route();return}
+ if(b.id==='bkCopy'){const c=backupCode();navigator.clipboard?.writeText(c).then(()=>toast('Sicherungscode kopiert.'),()=>{const t=document.getElementById('bkIn');t.value=c;t.select();toast('Code steht im Feld, bitte kopieren.')});return}
+ if(b.id==='bkLoad'){try{restore(document.getElementById('bkIn').value);applyFont();toast('Lernstand geladen.');location.hash='heute'}catch(e){toast('Der Code passt nicht. Bitte ganz kopieren.')}return}
+ if(b.id==='stopTalk'){stopSpeak();return}
+ if(ds.font){S.font=+ds.font;applyFont();save();route();return}
+ if(ds.npd){S.newPerDay=+ds.npd;if(S.plan&&!S.plan.ci&&!S.plan.qi)S.plan=null;save();route();return}
+ if(b.id==='resAsk'){resetAsk=true;route();return}
+ if(b.id==='resNo'){resetAsk=false;route();return}
+ if(b.id==='resYes'){const keep={name:S.name,exams:S.exams,font:S.font};S=Object.assign(blank(),keep);resetAsk=false;save();toast('Lernstand gelöscht.');location.hash='heute';return}
+});
+app.addEventListener('click',e=>{const a=e.target.closest('a[data-quick]');if(a){e.preventDefault();ask(a.dataset.quick)}const c=e.target.closest('input[data-chk]');if(c){const[id,i]=c.dataset.chk.split(':');S.chk=S.chk||{};S.chk[id]=S.chk[id]||{};S.chk[id][+i]=c.checked;save()}});
+app.addEventListener('input',e=>{const t=e.target;
+ if(t.dataset.draft){S.drafts[t.dataset.draft]=t.value;save()}
+ if(t.id==='nm'){S.name=t.value.slice(0,40);save()}
+ if(t.dataset.ex){S.exams[t.dataset.ex]=t.value;save()}
+ if(t.id==='tq')tqDraft=t.value;
+});
+app.addEventListener('change',e=>{if(e.target.id==='toc')document.getElementById(e.target.value)?.scrollIntoView({behavior:'smooth'})});
+
+document.getElementById('btnSet').addEventListener('click',()=>location.hash='einstellungen');
+function applyFont(){document.documentElement.style.setProperty('--fs',(S.font||19)+'px')}
+
+/* ---------- Start ---------- */
+applyFont();
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+Promise.all([fetch('content.json').then(r=>r.json()),fetch('videos.json').then(r=>r.json()).catch(()=>({films:[],yt:[]}))]).then(([j,v])=>{C=j;VID=v;lastHash=location.hash;route()}).catch(()=>{app.innerHTML='<p style="padding:30px 0">Die Lerninhalte konnten nicht geladen werden. Bitte die Seite neu öffnen.</p>'});
+}
+</script>
+</body>
+</html>
