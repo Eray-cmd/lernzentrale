@@ -410,3 +410,427 @@ Im Kursraum gibt es eine **Excel-Datei „Buchungsbeispiele wichtig“** (ganz o
 - **Rückstellung = Aufwand jetzt, Zahlung später.**
 - **Kauf von Anlagevermögen = Finanzplan, Abschreibung = Ergebnisplan.**
 - **Kommune: Minimalprinzip und Aufgabenerfüllung, Privatwirtschaft: Gewinn.**
+
+## Was kommt in der Klausur dran? (laut Dozent, Stand 17.12.)
+
+- Rund 40 % der Klausur: Geschäftsvorfälle buchen (Soll an Haben, mit Kontonummern, zweistellig).
+- Buchungssätze immer mit Ziffern und Beträgen. Konto aus Anlage 20 suchen, Nutzungsdauer aus Anlage 18.
+- Abschreibung mit anteiligen Monaten (Anschaffungsmonat zählt voll) und Sonderposten-Auflösung parallel dazu.
+- Rückstellungen: Bildung, Inanspruchnahme, Auflösung über zwei Jahre (Riss im Mauerwerk).
+- Gegenstände unter 800 €: eine Variante vollständig buchen.
+- Haushaltskreislauf (drei Phasen): laut Dozent wichtig.
+- Haushaltsausgleich § 75 Abs. 2 GO: originär und fiktiv, mit Ausgleichsrücklage.
+- Genehmigungspflicht (Planung, Verringerung der allgemeinen Rücklage) und Anzeigepflicht (Plan-Ist-Vergleich).
+- Haushaltssatzung § 1: Gesamtbeträge aus dem Ergebnisplan zusammensuchen (Zeilen 10, 19, 23). Der Plan hat in der Klausur keine Überschrift.
+- Globaler Minderaufwand: „bis zu 2 %“, § 79 Abs. 3 Satz 1 GO, mögliche Rechenaufgabe.
+- Was gehört in den Ergebnisplan, was in den Finanzplan? (Übungsklausuren 2 und 3)
+- Nicht dran laut Dozent: Gewerbesteuer im Detail, Umsatzsteuer, die Zusatzzeilen 39/40 der Finanzrechnung.
+
+
+## Buchungssätze-Sammlung zum Nachschlagen
+
+Alle Aufgaben aus dem Buchungssatz-Trainer der App, nach Thema. Erst selbst buchen, dann hier nachsehen.
+
+
+### Bilanz (Bestandskonten)
+
+| Geschäftsvorfall | Buchung | Betrag |
+| --- | --- | --- |
+| Die Stadt kauft einen Dienstwagen für 30.000 € und überweist sofort. | 07 an 18 | 30.000,00 € |
+| Die Stadt kauft Schreibtische und Bürostühle für 12.000 € (jedes Teil über 800 €) und zahlt per Überweisung. | 08 an 18 | 12.000,00 € |
+| Die Stadt kauft eine Software-Lizenz für 5.000 € (dauerhafte Nutzung) und bezahlt sofort. | 01 an 18 | 5.000,00 € |
+| Die Stadt kauft ein unbebautes Grundstück für 200.000 € und überweist den Kaufpreis. | 02 an 18 | 200.000,00 € |
+| Die Stadt kauft ein Bürogebäude mit Grundstück für 900.000 € und zahlt sofort. | 03 an 18 | 900.000,00 € |
+| Die Stadt erhält die Rechnung über ein Feuerwehrfahrzeug über 350.000 €. Sie zahlt erst in zwei Wochen. | 07 an 35 | 350.000,00 € |
+| Zwei Wochen später überweist die Stadt die 350.000 € für das Feuerwehrfahrzeug. | 35 an 18 | 350.000,00 € |
+| Die Stadt nimmt einen Kredit für Investitionen über 500.000 € auf. Das Geld geht auf dem Bankkonto ein. | 18 an 32 | 500.000,00 € |
+| Die Stadt tilgt 50.000 € ihres Investitionskredits per Überweisung. | 32 an 18 | 50.000,00 € |
+| Die Stadt nimmt einen Kredit zur Liquiditätssicherung über 2.000.000 € auf, um ihre Rechnungen bezahlen zu können. | 18 an 33 | 2.000.000,00 € |
+| Die Stadt zahlt 1.000.000 € Liquiditätskredit zurück. | 33 an 18 | 1.000.000,00 € |
+| Ein Lieferant ist einverstanden: Die offene Rechnung über 20.000 € wird in ein Investitionsdarlehen bei ihm umgewandelt. | 35 an 32 | 20.000,00 € |
+| Ein Unternehmen bezahlt seine offene Gewerbesteuer von 40.000 €. Die Forderung war schon gebucht. | 18 an 16 | 40.000,00 € |
+| Die Stadt verkauft ein unbebautes Grundstück zum Buchwert von 80.000 €. Der Käufer überweist. | 18 an 02 | 80.000,00 € |
+| Die Stadt kauft Wertpapiere als langfristige Anlage für 10.000 €. | 14 an 18 | 10.000,00 € |
+| Die Stadt erwirbt eine Beteiligung an einer GmbH für 100.000 €. | 11 an 18 | 100.000,00 € |
+
+### Aufwand und Ertrag
+
+| Geschäftsvorfall | Buchung | Betrag |
+| --- | --- | --- |
+| Die Gehälter der Tarifbeschäftigten von 120.000 € werden überwiesen. | 50 an 18 | 120.000,00 € |
+| Die Bezüge der aktiven Beamten von 80.000 € werden überwiesen. | 50 an 18 | 80.000,00 € |
+| Die Stadt zahlt Pensionen an ihre Ruhestandsbeamten: 30.000 €. | 51 an 18 | 30.000,00 € |
+| Die Stromrechnung für das Rathaus über 4.800 € wird bezahlt. | 52 an 18 | 4.800,00 € |
+| Das Dach einer Schule wird repariert. Die Rechnung über 15.000 € wird sofort bezahlt. | 52 an 18 | 15.000,00 € |
+| Die Stadt überweist die Miete für angemietete Büroräume: 3.000 €. | 54 an 18 | 3.000,00 € |
+| Büromaterial für 600 € wird bar bezahlt (Verbrauchsmaterial). | 54 an 18 | 600,00 € |
+| Eine Mitarbeiterin bekommt ihre Reisekosten für eine Dienstreise erstattet: 250 €. | 54 an 18 | 250,00 € |
+| Die Stadt zahlt Zinsen für ihren Investitionskredit: 9.000 €. | 55 an 18 | 9.000,00 € |
+| Die Stadt zahlt Grundsicherung im Alter an Bürger aus: 15.000 €. | 53 an 18 | 15.000,00 € |
+| Die Stadt zahlt einem Sportverein einen Zuschuss für den laufenden Betrieb: 5.000 €. | 53 an 18 | 5.000,00 € |
+| Gewerbesteuer von 150.000 € geht direkt auf dem Bankkonto ein. | 18 an 40 | 150.000,00 € |
+| Die Stadt erlässt einen Gewerbesteuerbescheid über 40.000 €. Das Unternehmen hat noch nicht gezahlt. | 16 an 40 | 40.000,00 € |
+| Das Land überweist der Stadt die Schlüsselzuweisung: 300.000 €. | 18 an 41 | 300.000,00 € |
+| Für Personalausweise und Baugenehmigungen gehen Verwaltungsgebühren von 2.000 € ein. | 18 an 43 | 2.000,00 € |
+| Benutzungsgebühren für die Müllabfuhr gehen ein: 60.000 €. | 18 an 43 | 60.000,00 € |
+| Das städtische Theater nimmt Eintrittsgelder ein: 50.000 €. | 18 an 44 | 50.000,00 € |
+| Ein Mieter zahlt die Miete für eine städtische Wohnung: 1.200 €. | 18 an 44 | 1.200,00 € |
+| Die Bank schreibt der Stadt Zinsen für ein Festgeld gut: 700 €. | 18 an 46 | 700,00 € |
+
+### Abschreibung (AfA)
+
+| Geschäftsvorfall | Buchung | Betrag |
+| --- | --- | --- |
+| Die Stadt kauft am 15.11. einen Pkw für 25.000 € und zahlt bei Übergabe. Nutzungsdauer laut Anlage 18: 10 Jahre. Buche Kauf und Abschreibung für dieses Jahr. | 07 an 18 | 25.000,00 € |
+| (Fortsetzung) | 57 an 07 | 416,67 € |
+| Die Stadt kauft am 03.03. einen Lkw für 80.000 € und zahlt sofort. Nutzungsdauer: 15 Jahre. Buche Kauf und AfA für dieses Jahr. | 07 an 18 | 80.000,00 € |
+| (Fortsetzung) | 57 an 07 | 4.444,44 € |
+| Die Stadt kauft am 29.05. eine Photovoltaikanlage für 30.000 €. Nutzungsdauer: 25 Jahre. Buche Kauf und AfA für dieses Jahr. | 07 an 18 | 30.000,00 € |
+| (Fortsetzung) | 57 an 07 | 800,00 € |
+| Ein Feuerwehrgebäude für 3.000.000 € wird am 12.06. gekauft. Nutzungsdauer: 80 Jahre. Buche Kauf und AfA für dieses Jahr. | 03 an 18 | 3.000.000,00 € |
+| (Fortsetzung) | 57 an 03 | 21.875,00 € |
+| Ein Familienbus für 70.000 € wird zum 01.04. angeschafft. Nutzungsdauer: 8 Jahre. Buche Kauf und AfA für dieses Jahr (Übungsklausur 2). | 07 an 18 | 70.000,00 € |
+| (Fortsetzung) | 57 an 07 | 6.562,50 € |
+| Am 10.09. wird ein Laptop für 1.200 € gekauft. Nutzungsdauer: 4 Jahre. Buche Kauf und AfA für dieses Jahr. | 08 an 18 | 1.200,00 € |
+| (Fortsetzung) | 57 an 08 | 100,00 € |
+| Der Pkw (25.000 €, Nutzungsdauer 10 Jahre) ist jetzt im zweiten Jahr. Buche die Abschreibung für das ganze Jahr. | 57 an 07 | 2.500,00 € |
+| Dienstfahrrad für 700 €. Die Stadt aktiviert es (Variante A). Buche beide Schritte. | 07 an 18 | 700,00 € |
+| (Fortsetzung) | 57 an 07 | 700,00 € |
+| Dienstfahrrad für 700 €. Die Stadt bucht es sofort als Aufwand (Variante B). | 54 an 18 | 700,00 € |
+| Nach einem Unfall ist ein Dienstfahrzeug dauerhaft 6.000 € weniger wert. | 57 an 07 | 6.000,00 € |
+| Garagen sollten abgerissen werden und waren deshalb abgeschrieben. Der Rat ändert die Meinung, sie bleiben stehen. Wert wird um 20.000 € erhöht. | 03 an 45 | 20.000,00 € |
+| Eine Beteiligung ist dauerhaft wieder mehr wert. Zuschreibung 15.000 €. | 11 an 45 | 15.000,00 € |
+
+### Sonderposten (Zuschüsse)
+
+| Geschäftsvorfall | Buchung | Betrag |
+| --- | --- | --- |
+| Die Stadt erhält für ein Elektroauto einen Investitionszuschuss von 6.000 € auf das Girokonto. | 18 an 23 | 6.000,00 € |
+| Zuschuss 6.000 € für ein Elektroauto, Nutzungsdauer 10 Jahre, gekauft im Februar. Löse den Sonderposten für dieses Jahr auf. | 23 an 41 | 550,00 € |
+| Pkw (gekauft 15.11., ND 10 Jahre) mit Zuschuss von 4.000 €. Buche Zuschuss und Auflösung für dieses Jahr. | 18 an 23 | 4.000,00 € |
+| (Fortsetzung) | 23 an 41 | 66,67 € |
+| Lkw (gekauft 03.03., ND 15 Jahre) mit Zuschuss von 8.000 €. Buche Zuschuss und Auflösung für dieses Jahr. | 18 an 23 | 8.000,00 € |
+| (Fortsetzung) | 23 an 41 | 444,44 € |
+| Feuerwehrgebäude (gekauft 12.06., ND 80 Jahre) mit Zuschuss von 120.000 €. Buche Zuschuss und Auflösung für dieses Jahr. | 18 an 23 | 120.000,00 € |
+| (Fortsetzung) | 23 an 41 | 875,00 € |
+| PV-Anlage (gekauft 29.05., ND 25 Jahre) mit Zuschuss von 2.500 €. Buche Zuschuss und Auflösung für dieses Jahr. | 18 an 23 | 2.500,00 € |
+| (Fortsetzung) | 23 an 41 | 66,67 € |
+
+### Rückstellungen
+
+| Geschäftsvorfall | Buchung | Betrag |
+| --- | --- | --- |
+| Jahr 1: Mitarbeiter entdecken einen Riss im Mauerwerk. Die Reparatur wird auf 20.000 € geschätzt und erst nächstes Jahr gemacht. | 52 an 27 | 20.000,00 € |
+| Jahr 2: Die Firma saniert den Riss. Rechnung 21.000 €, sofort bezahlt. Rückstellung war 20.000 €. Buche Zahlung und Inanspruchnahme. | 52 an 18 | 21.000,00 € |
+| (Fortsetzung) | 27 an 52 | 20.000,00 € |
+| Jahr 2: Die Rechnung für den Riss ist nur 18.000 €. Rückstellung war 20.000 €. Die Maßnahme ist abgeschlossen. Buche alle drei Schritte. | 52 an 18 | 18.000,00 € |
+| (Fortsetzung) | 27 an 52 | 18.000,00 € |
+| (Fortsetzung) | 27 an 45 | 2.000,00 € |
+| Für die aktiven Beamten wird die Pensionsrückstellung um 50.000 € erhöht. | 50 an 25 | 50.000,00 € |
+| Für die Ruhestandsbeamten (Versorgungsempfänger) wird die Pensionsrückstellung um 30.000 € erhöht. | 51 an 25 | 30.000,00 € |
+| Gegen die Stadt läuft eine Klage. Für die Prozesskosten wird eine Rückstellung von 10.000 € gebildet. | 54 an 28 | 10.000,00 € |
+| Am Jahresende haben Beschäftigte noch Resturlaub und Überstunden im Wert von 25.000 €. | 50 an 28 | 25.000,00 € |
+
+### Anlagen im Bau und Abgrenzung
+
+| Geschäftsvorfall | Buchung | Betrag |
+| --- | --- | --- |
+| Für den Bau einer neuen Kita zahlt die Stadt eine Abschlagsrechnung von 400.000 €. | 09 an 18 | 400.000,00 € |
+| Die Kita ist fertig. Auf dem Konto Anlagen im Bau stehen 1.200.000 €. | 03 an 09 | 1.200.000,00 € |
+| Im Dezember bezahlt die Stadt eine Versicherung für das ganze nächste Jahr: 2.400 €. | 19 an 18 | 2.400,00 € |
+| Im Dezember zahlt ein Mieter schon die Januarmiete: 1.200 €. | 18 an 39 | 1.200,00 € |
+
+
+## Ergänzung vom 17.12.: Fragen und Antworten aus allen Aufnahmen und Unterlagen
+
+Diese Punkte stammen aus dem vollständigen Durchgang durch alle Vorlesungen und Kursunterlagen. Sie sind auch als Karten in der App.
+
+**Die drei Phasen des Haushaltskreislaufs?**
+
+1. Haushaltsplanung: Alle erwarteten Erträge, Aufwendungen, Einzahlungen und Auszahlungen werden veranschlagt. 2. Haushaltswirtschaft (Ausführung): Die Mittel werden im Rahmen des Plans in Anspruch genommen. 3. Jahresabschluss: Bilanz, Ergebnis- und Finanzrechnung zeigen die Lage zum 31.12.
+
+*Merkbild: Planen, machen, abrechnen. Laut Dozent wichtig für die Klausur.*
+
+**Was ist der Haushaltsplan (§ 79 GO)?**
+
+Das in Zahlen gegossene politische Programm für das Haushaltsjahr. Er enthält alle voraussichtlichen Erträge und Aufwendungen (Ergebnisplan) und alle Einzahlungen und Auszahlungen (Finanzplan), dazu Teilpläne. Er ist Grundlage der Haushaltswirtschaft und verbindlich für die Haushaltsführung.
+
+**Für wen gilt der Haushaltsplan?**
+
+Nur im Innenverhältnis der Gemeinde. Ansprüche und Verbindlichkeiten Dritter werden weder begründet noch aufgehoben (§ 79 GO). Ein Bürger kann sich also nicht darauf berufen.
+
+**Wie wird der Haushaltsplan rechtlich verbindlich?**
+
+Durch den Erlass der Haushaltssatzung (§ 78, § 80 GO). Der Plan ist Teil der Satzung.
+
+**Was steht in der Haushaltssatzung (§ 78 GO)?**
+
+Der Haushaltsplan mit den Gesamtbeträgen der Erträge und Aufwendungen, der Einzahlungen und Auszahlungen, die Kredite für Investitionen, die Verpflichtungsermächtigungen, die Inanspruchnahme der Ausgleichsrücklage bzw. Verringerung der allgemeinen Rücklage, der Höchstbetrag der Liquiditätskredite und die Steuersätze (Hebesätze).
+
+**Woher kommt der Gesamtbetrag der Erträge in § 1 der Haushaltssatzung?**
+
+Laut Dozent: aus dem Ergebnisplan, Summe der Zeilen 10, 19 und 23. Tipp vom Dozenten: Die drei Zeilen im Gesetz bzw. Muster farbig markieren, sie hängen zusammen.
+
+*Merkbild: Eine Überschrift steht in der Klausur nicht drauf. Du musst den Plan selbst erkennen.*
+
+**Der Weg zur Haushaltssatzung (§ 80 GO) in fünf Schritten?**
+
+1. Kämmerer stellt den Entwurf auf, Bürgermeister bestätigt. 2. Entwurf geht an den Rat und wird öffentlich bekannt gemacht. 3. Rat berät öffentlich und beschließt. 4. Anzeige bei der Aufsichtsbehörde spätestens einen Monat vor Beginn des Haushaltsjahres. 5. Frühestens einen Monat nach der Anzeige öffentlich bekannt machen; in Kraft zum 01.01.
+
+**Wann braucht die Haushaltssatzung eine Genehmigung statt nur einer Anzeige?**
+
+Wenn eine Verringerung der allgemeinen Rücklage vorgesehen ist (§ 75 Abs. 4 GO i. V. m. § 80 Abs. 5 GO). Dafür schaust du auf die Planung: das Planjahr, beim Doppelhaushalt beide Planjahre.
+
+*Merkbild: Allgemeine Rücklage wird angeknabbert = Aufsicht muss Ja sagen.*
+
+**Anzeigepflicht und Genehmigungspflicht: Worauf schaust du jeweils?**
+
+Laut Dozent: Genehmigungspflicht = Blick auf die Planung. Anzeigepflicht = Plan-Ist-Vergleich, also Blick auf das tatsächliche Ergebnis.
+
+**Was ist die vorläufige Haushaltsführung (§ 82 GO)?**
+
+Die Zeit, solange die Haushaltssatzung noch nicht bekannt gemacht ist. Die Gemeinde darf nur Aufwendungen und Auszahlungen leisten, zu denen sie rechtlich verpflichtet ist oder die für die Weiterführung notwendiger Aufgaben unaufschiebbar sind.
+
+*Merkbild: Notbetrieb: nur das Nötigste.*
+
+**August, die Haushaltssatzung ist noch nicht beschlossen. Der Bürgermeister will neue Laternen und Bänke für 150.000 € bestellen. Zulässig?**
+
+Nein. Es gilt die vorläufige Haushaltsführung (§ 82 GO). Es gibt keine rechtliche Verpflichtung (noch kein Vertrag) und die Maßnahme ist nicht unaufschiebbar: Die Fußgängerzone ist auch ohne neue Laternen und Bänke nutzbar.
+
+**Originärer und fiktiver Haushaltsausgleich?**
+
+Originär (§ 75 Abs. 2 Satz 2 GO): Die Erträge erreichen oder übersteigen die Aufwendungen. Fiktiv (Satz 3): Es gibt einen Fehlbetrag, der aber vollständig durch die Ausgleichsrücklage gedeckt werden kann.
+
+*Merkbild: Fiktiv = das Portemonnaie in der Schublade (Ausgleichsrücklage) reicht.*
+
+**Fehlbedarf 15 Mio. €, keine Ausgleichsrücklage. Ist der Haushalt ausgeglichen?**
+
+Nein. Kein originärer Ausgleich (Aufwand größer als Ertrag) und kein fiktiver Ausgleich, weil keine Ausgleichsrücklage vorhanden ist. Verstoß gegen § 75 Abs. 2 GO. Dazu: Die allgemeine Rücklage wird verringert, also Genehmigungspflicht.
+
+**Was ist der globale Minderaufwand?**
+
+§ 79 Abs. 3 Satz 1 GO: ein Ausgleichsinstrument nur in der Planung. Die ordentlichen Aufwendungen im Ergebnisplan dürfen pauschal um bis zu 2 % gekürzt werden. „Bis zu“ unbedingt mit hinschreiben!
+
+*Merkbild: Laut Dozent mögliche Klausurfrage: Bis zu welcher Höhe hätte die Kommune einen globalen Minderaufwand ausweisen können? Mit Norm!*
+
+**Ordentliche Aufwendungen laut Plan: 500 Mio. €. Wie hoch darf der globale Minderaufwand höchstens sein?**
+
+Bis zu 2 % = bis zu 10 Mio. € (§ 79 Abs. 3 Satz 1 GO).
+
+**Was ist ein Haushaltssicherungskonzept (§ 76 GO)?**
+
+Ein Sparplan, den die Gemeinde aufstellen muss, wenn ihre allgemeine Rücklage stark schrumpft. Er braucht die Genehmigung der Aufsichtsbehörde. Ziel: Der Haushalt soll wieder ausgeglichen werden. Klappt das nicht, droht ein Sparkommissar.
+
+**Was ist die Ausgleichsrücklage?**
+
+Ein Teil des Eigenkapitals, gebildet aus Jahresüberschüssen. Mit ihr darf ein Fehlbetrag gedeckt werden (fiktiver Haushaltsausgleich).
+
+**Was ist das Eigenkapital laut Dozent?**
+
+Eine Rechengröße: Vermögen (alles auf der Aktivseite) minus Fremdkapital. Es ist das, was übrig bleibt.
+
+*Merkbild: Eigenkapital = Aktiva − Schulden.*
+
+**Was gehört zur mittelfristigen Ergebnis- und Finanzplanung?**
+
+Das Haushaltsjahr plus die drei folgenden Planungsjahre (+1, +2, +3). So sind auch die Tabellen in der Übungsklausur aufgebaut.
+
+**Was ist eine Verpflichtungsermächtigung?**
+
+Die Erlaubnis, schon jetzt Verpflichtungen einzugehen, die erst in späteren Jahren zu Auszahlungen für Investitionen führen (z. B. ein Bauvertrag über drei Jahre).
+
+**Was gehört alles zum Haushaltsplan?**
+
+Ergebnisplan, Finanzplan, Teilpläne, gegebenenfalls Haushaltssicherungskonzept und der Stellenplan (das Personal ist Bestandteil des Haushaltsplans).
+
+**Familienbus 70.000 €, ab 01.04., Nutzungsdauer 8 Jahre. Was steht im Ergebnisplan, was im Finanzplan?**
+
+Finanzplan: Auszahlung 70.000 € im Haushaltsjahr. Ergebnisplan: AfA 6.562,50 € im Jahr 1 (9 Monate), danach 8.750 € pro Jahr.
+
+*Merkbild: Kauf = Geld weg (Finanzplan). Abnutzung = Aufwand (Ergebnisplan).*
+
+**Kleine Spielgeräte, je 20 bis 100 €, insgesamt 500 €. Wo planst du sie?**
+
+Als Aufwand für Sachleistungen 500 € im Ergebnisplan und als Auszahlung 500 € im Finanzplan. Sie sind Verbrauchsgüter unter 800 €, also keine Abschreibung.
+
+**Grundstückskauf 2 Mio. €: Ergebnisplan, Finanzplan oder beides?**
+
+Nur Finanzplan (Auszahlung 2 Mio. €). Kein Aufwand: Das Grundstück ersetzt das Geld in der Bilanz (Aktivtausch), das Eigenkapital bleibt gleich.
+
+**Kreditzinsen 8,5 Mio. €: Ergebnisplan, Finanzplan oder beides?**
+
+Beides: Aufwand im Ergebnisplan und Auszahlung im Finanzplan. Das Eigenkapital sinkt um 8,5 Mio. €.
+
+**Liquiditätskredit 20 Mio. € aufnehmen: Ertrag, Einzahlung oder beides?**
+
+Nur Einzahlung (Finanzierungstätigkeit). Kein Ertrag, denn dem Geld steht eine gleich hohe Schuld gegenüber.
+
+**Abschreibung auf Büroausstattung 300.000 €: Aufwand, Auszahlung oder beides?**
+
+Nur Aufwand. Es fließt kein Geld, das Geld ist schon beim Kauf geflossen.
+
+**Die vier Arten der Bilanzveränderung?**
+
+Aktivtausch (07 an 18), Passivtausch (35 an 32), Aktiv-Passiv-Mehrung = Bilanzverlängerung (07 an 35, 18 an 32), Aktiv-Passiv-Minderung = Bilanzverkürzung (35 an 18, 32 an 18).
+
+**Wie bucht man auf einem Aktivkonto?**
+
+Anfangsbestand und Zugänge im Soll (links), Abgänge und Schlussbestand im Haben (rechts).
+
+*Merkbild: Aktiv: AB steht links.*
+
+**Wie bucht man auf einem Passivkonto?**
+
+Anfangsbestand und Zugänge im Haben (rechts), Abgänge und Schlussbestand im Soll (links).
+
+*Merkbild: Passiv ist spiegelverkehrt.*
+
+**Wo stehen Aufwand und Ertrag im Buchungssatz?**
+
+Aufwand steht im Soll. Ertrag steht im Haben.
+
+*Merkbild: Laut Dozent: Ertrag hat ein A, Haben hat ein A. Ertrag möchte man haben.*
+
+**Wie heißt die Grundregel des Buchungssatzes?**
+
+Soll an Haben. Zuerst das Konto im Soll, dann „an“, dann das Konto im Haben.
+
+**Belegjournal (Grundbuch) und Hauptbuch: Unterschied?**
+
+Grundbuch/Belegjournal: alle Buchungen zeitlich nacheinander (Datum, Belegnummer). Hauptbuch: dieselben Buchungen sachlich sortiert auf den Konten.
+
+**Kontenklasse 0: die wichtigsten Konten?**
+
+01 Software/immaterielle Werte, 02 unbebaute Grundstücke, 03 bebaute Grundstücke/Gebäude, 04 Infrastruktur, 07 Maschinen, technische Anlagen, Fahrzeuge, 08 Betriebs- und Geschäftsausstattung, 09 Anlagen im Bau.
+
+**Kontenklasse 1: die wichtigsten Konten?**
+
+11 Beteiligungen, 14 Wertpapiere, 15 Vorräte, 16 öffentlich-rechtliche Forderungen, 17 privatrechtliche Forderungen, 18 liquide Mittel, 19 aktive Rechnungsabgrenzung.
+
+*Merkbild: 18 kannst du auswendig, sagt der Dozent.*
+
+**Kontenklassen 2 und 3: die wichtigsten Konten?**
+
+20 Eigenkapital, 23 Sonderposten, 25 Pensionsrückstellungen, 27 Instandhaltungsrückstellungen, 28 sonstige Rückstellungen. 32 Investitionskredite, 33 Liquiditätskredite, 35 Verbindlichkeiten aus Lieferungen und Leistungen, 39 passive Rechnungsabgrenzung.
+
+**Kontenklasse 4 (Erträge): die wichtigsten Konten?**
+
+40 Steuern, 41 Zuwendungen und Auflösung von Sonderposten, 43 Gebühren (öffentlich-rechtlich), 44 privatrechtliche Entgelte (Miete, Eintritt), 45 sonstige ordentliche Erträge (Zuschreibung, Auflösung Rückstellung), 46 Finanzerträge (Zinsen).
+
+**Kontenklasse 5 (Aufwand): die wichtigsten Konten?**
+
+50 Personal, 51 Versorgung (Pensionäre), 52 Sach- und Dienstleistungen (Energie, Reparatur), 53 Transfer (Sozialleistungen, Zuschüsse), 54 sonstige (Miete, Büromaterial, Reisekosten), 55 Zinsen, 57 Abschreibungen.
+
+**Wo findest du die Nutzungsdauer?**
+
+In der Anlage 18 (Abschreibungstabelle). Nicht raten, nachschlagen! Die Tabelle hilft auch bei der Kontenwahl: Steht etwas bei Fahrzeugen/technischen Anlagen, ist es 07.
+
+**Zählt der Anschaffungsmonat bei der AfA mit?**
+
+Ja, voll. Gekauft am 29.05. = Mai bis Dezember = 8 Monate.
+
+**Gegenstand unter 800 €: Welche zwei Wege gibt es?**
+
+A: aktivieren und sofort voll abschreiben (07 an 18, dann 57 an 07). B: sofort als Aufwand buchen (54 an 18). Laut Dozent: Bei Variante A beide Buchungssätze angeben.
+
+**Wie wird ein Sonderposten aufgelöst?**
+
+Parallel zur AfA: gleiche Nutzungsdauer, gleiche Monate. Buchung 23 an 41. Das verbessert das Ergebnis, weil die AfA sonst allein belasten würde.
+
+*Merkbild: Gleiches Schicksal wie der Gegenstand.*
+
+**Der Zuschuss kommt erst Monate nach dem Kauf. Was passiert bei der Auflösung?**
+
+Die Monate seit dem Kauf werden nachgeholt. Die Auflösung richtet sich nach der Nutzung des Gegenstands, nicht nach dem Zahlungseingang.
+
+**Was ist eine Zuschreibung? Buchung?**
+
+Der Wert eines Vermögensgegenstands steigt wieder, z. B. Gebäude wird doch nicht abgerissen. Buchung: Anlagekonto an 45. Ergebniswirksame Bilanzverlängerung.
+
+**Was ist eine außerplanmäßige Abschreibung?**
+
+Ein zusätzlicher, dauerhafter Wertverlust, z. B. Unfallschaden. Buchung wie die normale AfA: 57 an Anlagekonto.
+
+**Rückstellung 20.000 €, Rechnung 18.000 €. Was passiert mit den 2.000 €?**
+
+Die Rückstellung wird aufgelöst: 27 an 45. Das verbessert das Ergebnis im Folgejahr um 2.000 €. Gesamtbelastung über beide Jahre: 18.000 €.
+
+**Welche Aufwandskonten gehören zu welcher Rückstellung?**
+
+Pension aktive Beamte: 50 an 25. Pension Versorgungsempfänger: 51 an 25. Instandhaltung: 52 an 27. Prozesskosten: 54 an 28. Urlaub/Überstunden: 50 an 28.
+
+**Was ist das Konto 09?**
+
+Anlagen im Bau und geleistete Anzahlungen. Hier werden die Baukosten gesammelt. Bei Fertigstellung: 03 an 09 („Anlage im Bau leer räumen“).
+
+**Zinsen und Tilgung eines Kredits: Was ist Aufwand?**
+
+Nur die Zinsen (55 an 18). Die Tilgung (32 an 18) ist kein Aufwand, nur eine Auszahlung aus Finanzierungstätigkeit (79).
+
+**In welcher Zeile der Finanzrechnung steht der Kauf eines Fahrzeugs?**
+
+Laut Dozent: Auszahlung aus Investitionstätigkeit, Konto 78, Zeile 26 (Erwerb von beweglichem Anlagevermögen).
+
+**Was gehört zum Jahresabschluss?**
+
+Bilanz, Ergebnisrechnung, Finanzrechnung, Teilrechnungen, Anhang und Lagebericht. Laut Dozent stellt der Rat den Jahresabschluss bis zum 31.12. des Folgejahres fest.
+
+**Die Aufgabe ist unklar formuliert. Was tust du in der Klausur?**
+
+Schreib dazu, wie du den Sachverhalt verstanden hast. Laut Dozent kann es dann Teilpunkte geben, wenn deine Auslegung vertretbar ist.
+
+**Im Sachverhalt steht etwas, das mit dem T-Konto nichts zu tun hat. Was tun?**
+
+Streichen und nicht irritieren lassen. Und: Vorgänge aus Vorjahren stecken schon im Anfangsbestand, die buchst du nicht neu.
+
+**Was sollst du laut Dozent als Erstes in der KFM-Klausur machen?**
+
+Eine kleine Hilfstabelle aufschreiben: Kontenklassen, Plus-Minus-Schema (Aktiv: Zugang Soll, Passiv: Zugang Haben, Aufwand Soll, Ertrag Haben). Dann musst du nichts im Kopf behalten.
+
+**Wie ist die KFM-Klausur laut Dozent aufgebaut?**
+
+Rund 40 % sind Buchungssätze (Geschäftsvorfälle, Konten, Soll und Haben). Dazu Haushaltsrecht. Viele Übungen aus dem Unterricht kommen ähnlich wieder, sie haben „Wiedererkennungswert“.
+
+
+## Übungsfälle mit Lösung
+
+### Familienbus planen (Übungsklausur 2)
+
+**Sachverhalt:** Die Stadt O schafft im 1. Quartal 2026 einen Familienbus an, Einweihung am 01.04. Anschaffungskosten 70.000 €, Nutzungsdauer 8 Jahre. Dazu große mobile Spielgeräte (jedes über 800 €), zusammen 4.000 €, Nutzungsdauer 5 Jahre. Außerdem kleine Spielgeräte und Material (je 20 bis 100 €), zusammen 500 €.
+
+**Aufgabe:** Stelle die Auswirkungen auf den Finanzplan und den Ergebnisplan 2026 und die mittelfristige Planung (+1 bis +3) dar.
+
+**Lösung:** Finanzplan 2026: 70.000 € (Bus) + 4.000 € (große Spielgeräte) + 500 € (Kleinmaterial) als Auszahlungen; in den Folgejahren 0. Ergebnisplan: AfA Bus 70.000 ÷ 8 = 8.750 € pro Jahr, 2026 anteilig 9 Monate ab April = 6.562,50 €, danach 8.750 €. AfA große Spielgeräte 4.000 ÷ 5 = 800 € pro Jahr, 2026 anteilig 600 €, danach 800 €. Kleinmaterial 500 € als Aufwand für Sachleistungen nur 2026, weil Verbrauchsgüter unter 800 € nicht abgeschrieben werden.
+
+### Wo steht was im Haushaltsplan? (Übungsklausur 3)
+
+**Sachverhalt:** Die Fachbereiche der Stadt N melden für 2026: a) Eintrittsgelder des Theaters 50.000 €. b) Gehälter 1.500.000 €. c) Kauf eines Grundstücks für 2 Mio. €. d) Kreditzinsen 8,5 Mio. €.
+
+**Aufgabe:** Prüfe für a bis d, ob und wo sie im Haushaltsplan zu veranschlagen sind. Nenne Haushaltsgröße und Betrag.
+
+**Lösung:** a) Ertrag 50.000 € (Ergebnisplan) und Einzahlung 50.000 € (Finanzplan). b) Aufwand und Auszahlung je 1,5 Mio. €. c) Nur Auszahlung 2 Mio. € im Finanzplan: Das Grundstück kommt in die Bilanz, das Geld geht weg, das Eigenkapital ändert sich nicht. d) Aufwand und Auszahlung je 8,5 Mio. €: Das Geld ist weg, ohne dass Vermögen dazukommt, das Eigenkapital sinkt.
+
+### Neue Laternen in der vorläufigen Haushaltsführung (Übungsklausur 3)
+
+**Sachverhalt:** Es ist August. Der Rat hat die Haushaltssatzung noch nicht beschlossen, frühestens im Oktober. Der Oberbürgermeister will in den nächsten Tagen eine Baufirma beauftragen: Die Fußgängerzone soll neu gepflastert und mit modernen Laternen und Bänken ausgestattet werden. Kosten 150.000 €.
+
+**Aufgabe:** a) Erläutere kurz das Verfahren zum Erlass der Haushaltssatzung. b) Prüfe, ob die Beauftragung jetzt zulässig ist.
+
+**Lösung:** a) Nach § 80 GO stellt der Kämmerer den Entwurf auf, der Bürgermeister bestätigt ihn. Der Entwurf wird dem Rat zugeleitet und öffentlich bekannt gemacht. Der Rat berät und beschließt in öffentlicher Sitzung. Die Satzung wird der Aufsichtsbehörde spätestens einen Monat vor Beginn des Haushaltsjahres angezeigt; frühestens einen Monat nach der Anzeige darf sie bekannt gemacht werden (bei Genehmigungspflicht erst nach Genehmigung). b) Die Satzung ist noch nicht bekannt gemacht, es gilt die vorläufige Haushaltsführung nach § 82 GO. Erlaubt sind nur Aufwendungen und Auszahlungen, zu denen die Stadt rechtlich verpflichtet ist oder die zur Weiterführung notwendiger Aufgaben unaufschiebbar sind. Ein Vertrag besteht noch nicht, also keine Verpflichtung. Die Maßnahme ist eine optische Verbesserung; die Fußgängerzone ist auch ohne sie gefahrlos nutzbar. Ergebnis: Die Beauftragung ist derzeit unzulässig.
+
+### Globaler Minderaufwand und Genehmigung
+
+**Sachverhalt:** Der Ergebnisplan der Stadt K weist ordentliche Aufwendungen von 600 Mio. € und einen Fehlbetrag von 8 Mio. € aus. Eine Ausgleichsrücklage ist nicht vorhanden. Der Kämmerer überlegt, einen globalen Minderaufwand einzuplanen.
+
+**Aufgabe:** a) Bis zu welcher Höhe könnte die Stadt einen globalen Minderaufwand ausweisen? Nenne die Norm. b) Wäre der Haushalt damit ausgeglichen? c) Ohne globalen Minderaufwand: Anzeige oder Genehmigung?
+
+**Lösung:** a) Nach § 79 Abs. 3 Satz 1 GO darf im Ergebnisplan pauschal bis zu 2 % der ordentlichen Aufwendungen gekürzt werden: 2 % von 600 Mio. € = bis zu 12 Mio. €. Das ist nur ein Planungsinstrument. b) Der Fehlbetrag von 8 Mio. € liegt unter 12 Mio. €; mit einem globalen Minderaufwand von 8 Mio. € wäre der Plan rechnerisch ausgeglichen (originär, Erträge = Aufwendungen). c) Ohne Kürzung bleibt ein Fehlbetrag. Ein fiktiver Ausgleich scheitert, weil keine Ausgleichsrücklage vorhanden ist. Der Fehlbetrag verringert die allgemeine Rücklage, also muss die Haushaltssatzung genehmigt werden (§ 75 Abs. 4 GO i. V. m. § 80 Abs. 5 GO).
+
+### Buchungsserie Elektroauto mit Zuschuss
+
+**Sachverhalt:** Die Stadt kauft am 02.02. ein Elektroauto für 20.000 € und zahlt sofort. Nutzungsdauer 10 Jahre. Am 28.05. erhält sie dafür einen Investitionszuschuss von 6.000 € auf das Girokonto.
+
+**Aufgabe:** Bilde alle Buchungssätze für dieses Jahr mit Beträgen und Rechnung.
+
+**Lösung:** 1. Kauf: 07 an 18 20.000 €. 2. AfA: 20.000 € ÷ 10 = 2.000 € pro Jahr; Februar bis Dezember = 11 Monate; 2.000 € ÷ 12 × 11 = 1.833,33 €; 57 an 07 1.833,33 €. 3. Zuschuss: 18 an 23 6.000 €. 4. Auflösung parallel zur AfA, gleiche 11 Monate, auch wenn das Geld erst im Mai kam: 6.000 € ÷ 10 ÷ 12 × 11 = 550 €; 23 an 41 550 €.
+

@@ -596,3 +596,259 @@ Der Dozent betont: Das Gutachten im Kommunalrecht funktioniert genauso wie in AV
 ### Noch nicht im Skript
 
 **Stand 16.12., alle 64 Aufnahmen sind transkribiert.** Eingearbeitet sind jetzt auch die Befangenheitsfälle 3 und 4 mit Lösung, die Beigeordnetenwahl mit der Ausnahme nach § 31 Abs. 3, § 9 GO und der Zugang zu öffentlichen Einrichtungen. Die Aufnahme „Aufgaben der Gemeinde und Organigramm“ bestätigt, was oben schon steht. Nicht als Aufnahme vorhanden sind die schriftliche Musterlösung der Probeklausur und die Anlage 23 (Einwohnerantrag). Dafür bitte die Unterlagen im Kursraum nutzen.
+
+## Was kommt in der Klausur dran? (laut Dozent, Stand 17.12.)
+
+- Klausuraufbau laut Dozent: allgemeine Fragen plus mehrere Sachverhalte aus mehreren Bereichen. Nicht nur Gutachtenstil.
+- Befangenheit nach § 31 GO im Gutachtenstil (Anlage 11 Schema, Fälle aus Anlage 12). Wort „Betreffender“ markieren.
+- Freies Mandat § 43 GO mit Prüfungsschema aus Anlage 9 (Fälle 10a digital, 10b AfD).
+- Widerspruch und Beanstandung § 54 GO, Wirkung, und was die Aufsicht tut.
+- Bürgerbegehren und Einwohnerantrag, besonders die Unterschiede (laut Dozent zum Schluss besprochen und klausurrelevant).
+- Ratssitzung: Leitung, Beschlussfähigkeit § 49, Abstimmung § 50 (Probeklausur Anlage 15a).
+- Bürgermeisterwahl und Stichwahl § 46c KWahlG; Ratsgröße steht im KWahlG.
+- Aufgaben der Gemeinde (Anlage 4) und Hoheitsrechte (Anlage 5) als allgemeine Fragen.
+- Form: Absätze, Zeile frei bei neuem Prüfungspunkt, Zwischenergebnisse. Ergebnis darf im Urteilsstil stehen.
+- Die Probeklausur wird laut Dozent am 18.12. im Detail besprochen, danach Wiederholung.
+
+
+## Ergänzung vom 17.12.: Fragen und Antworten aus allen Aufnahmen und Unterlagen
+
+Diese Punkte stammen aus dem vollständigen Durchgang durch alle Vorlesungen und Kursunterlagen. Sie sind auch als Karten in der App.
+
+**Die sechs Hoheitsrechte der Gemeinde (Anlage 5)?**
+
+Gebietshoheit, Planungshoheit, Rechtssetzungshoheit (Satzungen, § 7 GO), Organisationshoheit, Personalhoheit, Finanzhoheit.
+
+*Merkbild: Merksatz: Gute Pläne regeln Organisation, Personal und Finanzen.*
+
+**Die Stadt legt die Höhe der Hundesteuer per Satzung fest. Welche Hoheit?**
+
+Rechtssetzungshoheit (§ 7 GO): Die Gemeinde regelt eigene Angelegenheiten durch Satzung. Dazu gehören Haushaltssatzung, Hebesätze und Steuersatzungen.
+
+**Die Stadt stellt einen Bebauungsplan auf. Welche Hoheit?**
+
+Planungshoheit: Die Gemeinde entscheidet selbst, wie sie ihre Flächen entwickelt (Flächennutzungs- und Bebauungspläne).
+
+**Die Stadt gibt sich eine neue Geschäftsordnung für den Rat. Welche Hoheit?**
+
+Organisationshoheit: Recht, Organe zu bilden, die Verwaltung zu gliedern und Geschäftsordnungen zu erlassen.
+
+**Die fünf Aufgabenarten der Gemeinde (Anlage 4)?**
+
+1. Freiwillige Selbstverwaltungsaufgaben (Theater, Sportplatz, Wirtschaftsförderung). 2. Pflichtige Selbstverwaltungsaufgaben (Schulträgerschaft, Gemeindestraßen, Erschließung). 3. Pflichtaufgaben zur Erfüllung nach Weisung (§ 3 Abs. 2 GO, z. B. Ordnungsrecht). 4. Staatliche Auftragsangelegenheiten (z. B. Landtagswahl). 5. Organleihe.
+
+*Merkbild: Freiwillig: ob und wie. Pflichtig: nur wie. Weisung: der Staat redet mit.*
+
+**Freiwillige und pflichtige Selbstverwaltungsaufgabe: Unterschied?**
+
+Freiwillig: Die Gemeinde entscheidet, ob und wie sie die Aufgabe erfüllt. Pflichtig: Das Ob ist durch Gesetz vorgegeben, das Wie entscheidet sie selbst.
+
+**Darf eine Stadt eine Suchtberatungsstelle einrichten?**
+
+Ja. Das ist eine freiwillige Selbstverwaltungsaufgabe: eine Angelegenheit der örtlichen Gemeinschaft (Art. 28 Abs. 2 GG, Art. 78 LVerf NRW). Nach § 2 GO ist die Gemeinde in ihrem Gebiet grundsätzlich für alle öffentlichen Aufgaben zuständig.
+
+**Was ist die Gemeinde rechtlich?**
+
+Eine Gebietskörperschaft, also eine juristische Person des öffentlichen Rechts (Anlage 4).
+
+**Wo stehen Satzungen in der Rangfolge der Rechtsquellen?**
+
+Ganz unten: EU-Recht, Grundgesetz, Bundesgesetze, Bundesverordnungen, Landesverfassung, Landesgesetze, Landesverordnungen, Satzungen. Eine Satzung darf höherem Recht nicht widersprechen.
+
+**Wer ist für den Erlass und die Änderung von Satzungen zuständig?**
+
+Nur der Rat (§ 41 Abs. 1 Satz 2 Buchst. f GO). Das kann er nicht übertragen.
+
+**Wann tritt eine Satzung in Kraft?**
+
+Nach öffentlicher Bekanntmachung; ist nichts anderes bestimmt, am Tag nach der Bekanntmachung (§ 7 Abs. 4 GO). Wie bekannt gemacht wird, regelt die Bekanntmachungsverordnung.
+
+**Prüfungsschema freies Mandat (Anlage 9)?**
+
+1. Gewährleistung: persönlich betroffen (Ratsmitglied, Bürgermeister, Ausschussmitglied) und sachlich betroffen (Mitwirkung, Information, Störungsbeseitigung, Gleichbehandlung). 2. Eingriff (durch Vorsitzenden, Ratsbeschluss oder andere Mitglieder). 3. Rechtfertigung (Rechtsgrundlage, Tatbestand, Rechtsfolge).
+
+*Merkbild: Wer ist betroffen? Was ist betroffen? Wer greift ein? Darf er das?*
+
+**Persönliche Betroffenheit beim freien Mandat: welche Normen?**
+
+Ratsmitglieder: § 43 Abs. 1 GO. Bürgermeister: § 40 Abs. 2 Satz 2 i. V. m. § 43 Abs. 1 GO. Ausschussmitglieder: § 58 Abs. 2 Satz 1 i. V. m. § 43 Abs. 1 GO.
+
+**Was bedeutet freies Mandat?**
+
+Ratsmitglieder sind an keine Aufträge gebunden und dürfen ihr Mandat effektiv ausüben (§ 43 Abs. 1 GO). Sie handeln nach ihrer freien, nur durch das Gesetz und das öffentliche Wohl bestimmten Überzeugung.
+
+**Wer kann in das freie Mandat eingreifen?**
+
+Der Vorsitzende (z. B. Ordnungsmaßnahmen), der Rat durch Beschluss (z. B. Geschäftsordnung) oder andere Mitglieder.
+
+**Spannungsverhältnis in der Ratssitzung?**
+
+Zwischen der Sitzungsgewalt des Bürgermeisters (§ 51 GO: leitet, handhabt die Ordnung, übt das Hausrecht aus) und dem freien Mandat der Ratsmitglieder (§ 43 GO).
+
+**Darf die Redezeit nach Fraktionsstärke verteilt werden?**
+
+Ja. Die Redezeit wird nach dem Wahlergebnis auf die Fraktionen verteilt. Das ist laut Unterricht zulässig, weil die Fraktionen unterschiedlich stark gewählt wurden.
+
+**Geschäftsordnung: Einladung nur noch digital. Ratsmitglied A hat keinen PC und kein stabiles Internet. Rechtmäßig?**
+
+Nein. Eingriff durch Ratsbeschluss in Informations- und Mitwirkungsrecht (§ 43 Abs. 1 GO): A erfährt nicht, wann und worüber getagt wird. Der Beschluss wäre rechtswidrig. Praxislösung: beide Formen zulassen, digital und Papier.
+
+**Beschluss: Nur Beschlüsse ohne Stimmen der AfD-Ratsmitglieder sollen gelten. Rechtmäßig?**
+
+Nein. Verstoß gegen das freie Mandat (§ 43 Abs. 1 GO): Mitwirkungsrecht und Gleichbehandlungsrecht der AfD-Ratsmitglieder. Ihre Stimmen müssen denselben Zähl- und Erfolgswert haben. Der Beschluss ist rechtswidrig.
+
+**Muss der Bürgermeister einen rechtswidrigen Ratsbeschluss beanstanden?**
+
+Ja. § 54 Abs. 2 GO: Verletzt ein Beschluss das Recht, hat der Bürgermeister ihn zu beanstanden. Das ist eine Pflicht, kein Ermessen.
+
+**Welche Wirkung hat die Beanstandung?**
+
+Aufschiebende Wirkung (§ 54 Abs. 2 GO): Der Beschluss darf nicht ausgeführt werden. Der Rat entscheidet erneut. Bleibt er dabei, holt der Bürgermeister die Entscheidung der Aufsichtsbehörde ein.
+
+**Der Bürgermeister beanstandet einen rechtswidrigen Beschluss nicht. Wer greift ein?**
+
+Die Kommunalaufsicht. Sie kann den Bürgermeister anweisen, zu beanstanden, und rechtswidrige Beschlüsse selbst beanstanden und aufheben (§ 122 GO).
+
+**Die Aufsichtsmittel der Kommunalaufsicht in Reihenfolge?**
+
+Unterrichtung (§ 121 GO), Beanstandung und Aufhebung (§ 122), Anordnung und Ersatzvornahme (§ 123), Bestellung eines Beauftragten (§ 124), Auflösung des Rates (§ 125). Immer das mildeste Mittel zuerst.
+
+*Merkbild: Erst fragen, dann rügen, dann anordnen, dann selbst machen.*
+
+**Wer ist Aufsichtsbehörde (§ 120 GO)?**
+
+Für kreisangehörige Gemeinden der Landrat als untere staatliche Verwaltungsbehörde, für kreisfreie Städte die Bezirksregierung. Obere Aufsicht: Bezirksregierung, oberste: das Innenministerium (Kommunalministerium).
+
+**Allgemeine Aufsicht und Sonderaufsicht: Unterschied?**
+
+Allgemeine Aufsicht (Rechtsaufsicht): prüft nur, ob die Gemeinde Gesetze einhält, bei Selbstverwaltungsaufgaben. Sonderaufsicht: bei Pflichtaufgaben zur Erfüllung nach Weisung, auch Zweckmäßigkeit (Weisungen).
+
+**Wer leitet die Ratssitzung, wenn der Bürgermeister krank ist?**
+
+Ein ehrenamtlicher Stellvertreter des Bürgermeisters. Der Rat wählt sie aus seiner Mitte; sie vertreten den Bürgermeister bei der Leitung der Ratssitzungen (§ 67 Abs. 1 GO). Deshalb darf Ratsmitglied Köhler leiten.
+
+**Drei Eltern stimmen gegen eine Suchtberatung in der Grundschule ihrer Kinder. Befangen?**
+
+Nein. Ein möglicher Vor- oder Nachteil trifft sie nur als Teil der Gruppe aller Eltern von Schulkindern. § 31 Abs. 3 Nr. 1 GO: Gruppeninteressen führen nicht zur Befangenheit.
+
+**Abstimmung: 11 Nein, 7 Ja, 11 Enthaltungen. Ergebnis?**
+
+Abgelehnt. Beschlüsse werden mit Stimmenmehrheit gefasst (§ 50 Abs. 1 GO). Enthaltungen zählen für die Mehrheit nicht mit: 7 Ja gegen 11 Nein.
+
+**Bruder des Ratsmitglieds sitzt im Vorstand des Vereins, der einen Zuschuss bekommt. Befangen?**
+
+Nein. Der Bruder ist zwar Angehöriger (§ 31 Abs. 5 GO), aber der Vorteil geht an den Verein, nicht an den Bruder. § 31 Abs. 2 Nr. 2 (Vorstand) passt nur auf den „Betreffenden“, und das ist nach herrschender Meinung nur das Ratsmitglied selbst.
+
+**Ratsmitglied ist 60-%-Gesellschafter der Baufirma, die den Auftrag bekommen soll. Befangen?**
+
+Ja. § 31 Abs. 1 i. V. m. Abs. 2 Nr. 2 GO: Die Gesellschafterversammlung ist ein dem Vorstand gleichartiges Organ. Der Vorteil (Auftrag) ist unmittelbar, denn nach dem Ratsbeschluss wird der Vertrag geschlossen.
+
+**Schwester des Ratsmitglieds ist leitende Angestellte der Baufirma. Befangen?**
+
+Nein. Sie ist Angehörige, aber der Vorteil entsteht bei der Firma. § 31 Abs. 2 Nr. 1 (gegen Entgelt beschäftigt) gilt nur für das Ratsmitglied selbst.
+
+**Grundsatzbeschluss zum Abriss, Ratsmitglied hat ein Abrissunternehmen. Befangen?**
+
+Nein. Der Vorteil ist nicht unmittelbar: Nach dem Grundsatzbeschluss muss erst ein Vergabeverfahren laufen. Das ist ein wesentlicher Zwischenschritt.
+
+**Ratsmitglied wohnt direkt neben dem Gebäude, das abgerissen werden soll. Befangen?**
+
+Ja. Er selbst (§ 31 Abs. 1 Satz 1 Nr. 1 GO) hat einen unmittelbaren Nachteil: Lärm und Staub beim Abriss, denen er sich nicht entziehen kann. Er durfte nicht mitstimmen.
+
+**Ratsmitglied betreibt ein Restaurant 300 m vom Kulturhaus, dessen Restaurant schließt. Befangen?**
+
+Nein. Ein Vorteil (weniger Konkurrenz) ist nicht unmittelbar: Die Gäste entscheiden selbst, wo sie essen.
+
+**Rechtsanwalt im Rat vertritt einen Nachbarn in einer Familiensache. Befangen beim Abriss?**
+
+Nein. § 31 Abs. 1 Satz 1 Nr. 3 GO (vertretene Person) wäre der richtige Ansatz, aber die Familiensache hat mit dem Abriss nichts zu tun. Kein Vorteil oder Nachteil durch diese Vertretung.
+
+**Wie formulierst du den persönlichen Anwendungsbereich bei mehreren Ratsmitgliedern?**
+
+Zusammen: „Der persönliche Anwendungsbereich gilt nach § 43 Abs. 2 GO für Ratsmitglieder. E, F und G sind Ratsmitglieder. Er ist somit eröffnet.“ Danach jede Person einzeln prüfen.
+
+**Befangenheit: Wann hörst du mit der Prüfung auf?**
+
+Fehlt schon ein Merkmal (z. B. kein unmittelbarer Vorteil), prüfst du Ausnahmen (§ 31 Abs. 3) und Rechtsfolge nicht mehr. Liegt Befangenheit vor, prüfst du das Schema bis zum Ende.
+
+**Einwohnerantrag und Bürgerbegehren: Unterschied?**
+
+Einwohnerantrag (§ 25 GO): Einwohner beantragen, dass der Rat sich mit einer Angelegenheit befasst; der Rat entscheidet selbst. Bürgerbegehren (§ 26 GO): Bürger beantragen, dass statt des Rates die Bürger selbst im Bürgerentscheid entscheiden.
+
+*Merkbild: Antrag = Rat muss sich kümmern. Begehren = Volk will selbst entscheiden.*
+
+**Wann ist ein Bürgerentscheid erfolgreich?**
+
+Wenn die Mehrheit der gültigen Stimmen dafür ist und diese Mehrheit mindestens einen bestimmten Anteil aller Bürger ausmacht: in Gemeinden bis 50.000 Einwohner 20 %, bis 100.000 15 %, darüber 10 % (§ 26 Abs. 7 GO).
+
+**Welche Pflichtausschüsse muss der Rat bilden?**
+
+Hauptausschuss, Finanzausschuss und Rechnungsprüfungsausschuss (§ 57 Abs. 2 GO).
+
+**Bürgermeisterwahl: A 46,7 %, B 21,3 %, C 21,3 %, D 10,7 %. Wer hat gewonnen?**
+
+Niemand im ersten Wahlgang: Gewählt ist nur, wer mehr als die Hälfte der gültigen Stimmen hat (§ 46c KWahlG). Es folgt eine Stichwahl zwischen den zwei Besten. Für Platz 2 haben B und C gleich viele Stimmen: Das Los entscheidet, wer gegen A antritt.
+
+**Wo steht, wie viele Mitglieder ein Rat hat?**
+
+Im Kommunalwahlgesetz (§ 3 KWahlG), gestaffelt nach Einwohnerzahl. Laut Dozent dort nachschlagen, wenn der Sachverhalt keine Zahl nennt.
+
+**Was hilft dir laut Dozent beim Aufbau der Klausurlösung?**
+
+Absätze bilden und bei jedem neuen Prüfungspunkt eine Zeile frei lassen. Zwischenergebnisse formulieren. Das Endergebnis darf im Urteilsstil stehen, davor alle Prüfungsschritte.
+
+**Nur Gutachtenstil in der KR-Klausur?**
+
+Nein. Laut Dozent gibt es auch allgemeine Fragen zum Kommunalrecht, dazu mehrere Sachverhalte aus mehreren Bereichen.
+
+
+## Übungsfälle mit Lösung
+
+### Nur noch digitale Einladung (Anlage 10a)
+
+**Sachverhalt:** Der Bürgermeister der Stadt D will die Geschäftsordnung ändern lassen: Zu Ratssitzungen soll nur noch digital eingeladen werden. Ratsmitglied A sagt vor der Abstimmung, er habe keinen PC, wolle kein Geld dafür ausgeben, und an seinem Wohnort gebe es kein stabiles Internet (das stimmt). Er sieht sich in seinen Rechten verletzt. Der Bürgermeister fragt den Leiter des Rechtsamts.
+
+**Aufgabe:** Wie wird der Leiter des Rechtsamts antworten? Begründe gutachterlich.
+
+**Lösung:** Zu prüfen ist, ob die Änderung der Geschäftsordnung das Recht des A auf freie Mandatsausübung aus § 43 Abs. 1 GO verletzt. A ist Ratsmitglied und damit persönlich betroffen. Sachlich betroffen sind das Informationsrecht (A erfährt nicht, wann und worüber getagt wird) und das Mitwirkungsrecht (ohne Kenntnis der Sitzung kann er nicht mitwirken). Der Eingriff erfolgt durch einen Ratsbeschluss. Die Geschäftsordnung ist zwar eine Grundlage zur Regelung des Verfahrens, sie darf aber Ratsmitglieder nicht faktisch von der Mandatsausübung ausschließen; A hat keine zumutbare Möglichkeit, digitale Einladungen zu empfangen. Der Eingriff ist nicht gerechtfertigt. Ergebnis: Der Beschluss wäre rechtswidrig. Der Rechtsamtsleiter wird empfehlen, beide Formen (digital und Papier) zuzulassen.
+
+### „Ohne AfD-Stimmen“ und die Beanstandung (Anlage 10b)
+
+**Sachverhalt:** Der alte Stadtrat der Stadt D hat vor der Kommunalwahl 2025 beschlossen, dass nur Ratsbeschlüsse gefasst werden, die ohne Stimmen der AfD-Mitglieder zustande kommen. Der Beschluss gilt weiter. Der neu gewählte Bürgermeister weigert sich, ihn zu beanstanden.
+
+**Aufgabe:** 1. Verstößt der Beschluss gegen das freie Mandat? (gutachterlich) 2. Muss der Bürgermeister nach § 54 Abs. 2 GO beanstanden? 3. Wer greift wie ein, wenn er nicht beanstandet? 4. Welche Wirkung hat das Verfahren nach § 54 Abs. 2 GO?
+
+**Lösung:** 1. Zu prüfen ist, ob der Beschluss gegen § 43 Abs. 1 GO verstößt. Die AfD-Mitglieder sind Ratsmitglieder und persönlich betroffen. Sachlich betroffen sind das Mitwirkungsrecht (ihre Stimmen sollen nicht zählen) und das Gleichbehandlungsrecht (jede Stimme muss denselben Zähl- und Erfolgswert haben). Der Eingriff erfolgt durch Ratsbeschluss; eine Rechtsgrundlage, die das erlaubt, gibt es nicht. Der Beschluss ist rechtswidrig. 2. Ja. Nach § 54 Abs. 2 GO hat der Bürgermeister rechtswidrige Beschlüsse zu beanstanden; das ist eine Pflicht. 3. Dann greift die Kommunalaufsicht ein: Sie kann den Bürgermeister anweisen zu beanstanden und den Beschluss selbst beanstanden und aufheben (§ 122 GO). 4. Die Beanstandung hat aufschiebende Wirkung: Der Beschluss darf nicht ausgeführt werden. Der Rat berät erneut; bleibt er dabei, holt der Bürgermeister die Entscheidung der Aufsichtsbehörde ein.
+
+### Zuschuss an die AWO, Bruder im Vorstand (Anlage 12, Fall 1)
+
+**Sachverhalt:** Der Rat beschließt, dem Ortsverband S der Arbeiterwohlfahrt (e. V.) 20.000 € Investitionszuschuss für den Umbau eines Seniorenheims zu geben. Ratsmitglied C stimmt mit. Der Bruder von C ist im Vorstand des Ortsverbands. Andere Ratsmitglieder halten C für befangen. Der Bürgermeister zweifelt, ob wegen eines Angehörigen überhaupt ein Mitwirkungsverbot denkbar ist.
+
+**Aufgabe:** Durfte C mitwirken? Prüfe § 31 GO.
+
+**Lösung:** C ist Ratsmitglied, der persönliche Anwendungsbereich ist eröffnet (§ 43 Abs. 2 GO). Der Bruder ist Angehöriger (§ 31 Abs. 5 GO); grundsätzlich können Vor- und Nachteile von Angehörigen zur Befangenheit führen (§ 31 Abs. 1 GO), der Zweifel des Bürgermeisters ist insoweit unbegründet. Der Vorteil, der Zuschuss, entsteht aber beim Verein, nicht beim Bruder persönlich. Zwar wäre er unmittelbar, denn nach dem Beschluss wird ausgezahlt. § 31 Abs. 2 Nr. 2 GO (Vorstandsmitglied) erfasst aber nur den „Betreffenden“, nach herrschender Meinung also nur das Ratsmitglied selbst. C ist nicht im Vorstand. Ergebnis: Kein Mitwirkungsverbot; C durfte mitwirken.
+
+### Werkvertrag mit der X-Bau GmbH (Anlage 12, Fall 4)
+
+**Sachverhalt:** Der Rat stimmt über den Abschluss eines Werkvertrags für Umbauarbeiten an einer Schule mit der X-Bau GmbH ab. Ratsmitglied E stimmt mit; seine Schwester ist leitende Mitarbeiterin der X-Bau GmbH. Ratsmitglied F stimmt auch mit; er ist mit 60 % Mehrheitsgesellschafter. Die Gesellschafterversammlung entscheidet über Verträge der GmbH mit Dritten.
+
+**Aufgabe:** Durften E und F mitwirken?
+
+**Lösung:** E und F sind Ratsmitglieder, der persönliche Anwendungsbereich ist eröffnet. E: Die Schwester ist Angehörige. Der Vorteil (Auftrag, Umsatz) entsteht bei der GmbH und ist unmittelbar, weil der Vertrag nach dem Beschluss geschlossen wird. § 31 Abs. 2 Nr. 1 GO (gegen Entgelt beschäftigt) gilt aber nur für das Ratsmitglied selbst, nicht für die Schwester. E durfte mitwirken. F: Nach § 31 Abs. 1 i. V. m. Abs. 2 Nr. 2 GO ist befangen, wer Mitglied des Vorstands, Aufsichtsrats oder eines gleichartigen Organs einer juristischen Person ist, der die Entscheidung einen unmittelbaren Vorteil bringt. Die Gesellschafterversammlung entscheidet über die Verträge der GmbH; sie ist ein gleichartiges Organ. Der Vorteil ist unmittelbar. F war befangen und durfte nicht mitwirken.
+
+### Suchtberatung in der Grundschule (Probeklausur Anlage 15a, Aufgabe 1)
+
+**Sachverhalt:** Die Stadt W (38.150 Einwohner) will in einem leeren Teil der Grundschule eine öffentliche Suchtberatungsstelle für Jugendliche einrichten. In der ordnungsgemäß einberufenen Ratssitzung leitet für den erkrankten Bürgermeister der stellvertretende Bürgermeister Köhler. Ratsmitglied Zögler meint, das sei keine Aufgabe der Stadt, und fragt, warum Köhler leite. Die Ratsmitglieder Müller, Meier und Meister, deren Kinder die Grundschule besuchen, sind dagegen. Abstimmung: 11 Nein (darunter die drei), 7 Ja, 11 Enthaltungen. Köhler erklärt die Vorlage für abgelehnt.
+
+**Aufgabe:** Prüfe in einem Rechtsgutachten, ob die Ratssitzung rechtmäßig verlaufen ist. Gehe auf die Fragen von Zögler und auf die Beschlussfassung ein. (ca. 75 %)
+
+**Lösung:** 1. Zuständigkeit der Stadt: Eine Suchtberatung für Jugendliche ist eine Angelegenheit der örtlichen Gemeinschaft (Art. 28 Abs. 2 GG, Art. 78 LVerf NRW). Nach § 2 GO ist die Gemeinde in ihrem Gebiet grundsätzlich Träger der öffentlichen Verwaltung. Es handelt sich um eine freiwillige Selbstverwaltungsaufgabe; Zöglers Einwand greift nicht. 2. Sitzungsleitung: Der Rat wählt ehrenamtliche Stellvertreter des Bürgermeisters, die ihn bei der Leitung der Ratssitzungen vertreten (§ 67 Abs. 1 GO). Köhler durfte leiten. 3. Befangenheit von Müller, Meier und Meister (§ 31 GO): Sie sind Ratsmitglieder. Ein möglicher Nachteil trifft sie aber nur als Teil der Gruppe der Eltern von Grundschulkindern; nach § 31 Abs. 3 Nr. 1 GO führen solche Gruppeninteressen nicht zum Mitwirkungsverbot. Sie durften mitstimmen. 4. Beschlussfassung: Der Rat gilt als beschlussfähig, solange seine Beschlussunfähigkeit nicht festgestellt ist (§ 49 Abs. 1 GO). Beschlüsse werden mit Stimmenmehrheit gefasst; Enthaltungen zählen für die Mehrheit nicht mit (§ 50 Abs. 1 GO). 7 Ja stehen 11 Nein gegenüber: Die Vorlage ist abgelehnt. Ergebnis: Die Sitzung ist rechtmäßig verlaufen.
+
+### Bürgermeisterwahl in der Stadt S (Probeklausur Anlage 15a, Aufgabe 2)
+
+**Sachverhalt:** In der Stadt S (235.000 Einwohner, 110.000 Bürger) wird der Bürgermeister gewählt. Ergebnis: A (SPD) 46,7 %, B (CDU) 21,3 %, C (parteilos) 21,3 %, D (FDP) 10,7 % der Stimmen.
+
+**Aufgabe:** Erläutere anhand der Normen, ob und wie einer der Kandidaten gewonnen hat bzw. gewinnen könnte. (ca. 25 %)
+
+**Lösung:** Der Bürgermeister wird von den Bürgern direkt gewählt. Nach § 46c KWahlG ist gewählt, wer mehr als die Hälfte der gültigen Stimmen erhalten hat. A hat 46,7 % und damit keine absolute Mehrheit; niemand ist im ersten Wahlgang gewählt. Es findet eine Stichwahl zwischen den beiden Bewerbern mit den höchsten Stimmenzahlen statt. A ist Erster. Für den zweiten Platz haben B und C gleich viele Stimmen; bei Stimmengleichheit entscheidet das Los, wer an der Stichwahl teilnimmt. In der Stichwahl ist gewählt, wer die meisten gültigen Stimmen erhält.
+

@@ -27,7 +27,7 @@ button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{
 textarea,input,select{width:100%;font-size:max(16px,1em);border:2px solid var(--line);border-radius:12px;padding:12px;background:var(--bg)}
 a{color:var(--blue)}.wrap{max-width:760px;margin:0 auto;padding:0 18px}html{overflow-x:hidden}main{overflow-wrap:break-word}button{max-width:100%}.mut{color:var(--mut)}.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1 1 140px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+.step-g{border-left:5px solid var(--blue);padding:2px 0 2px 14px;margin:14px 0}.okx{color:var(--ok);font-weight:700;margin:8px 0 2px}.nox{color:var(--red);font-weight:700;margin:8px 0 2px}.bzl label{font-weight:600}details summary{cursor:pointer;padding:4px 0}ul{padding-left:1.2em}li{margin:6px 0}</style>
 </head>
 <body>
 
@@ -100,8 +100,8 @@ const dayDiff=(a,b)=>{const p=s=>{const[y,m,d]=s.split('-').map(Number);return n
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function toast(t){const e=document.createElement('div');e.className='toast';e.textContent=t;document.body.append(e);setTimeout(()=>e.remove(),2600)}
 
-let C={cards:[],quiz:[],cases:[]};
-const blank=()=>({v:1,cards:{},quiz:{},cases:{},films:{},days:{},exams:{AVR:'',KFM:'',KR:''},name:'',font:19,newPerDay:6,drafts:{},updated:0});
+let C={cards:[],quiz:[],cases:[],buch:[],konten:[],dran:{}};
+const blank=()=>({v:1,cards:{},quiz:{},cases:{},buch:{},films:{},days:{},exams:{AVR:'',KFM:'',KR:''},name:'',font:19,newPerDay:6,drafts:{},updated:0});
 let S=blank();
 try{const l=JSON.parse(localStorage.getItem('lz-state')||'null');if(l&&l.v)S=Object.assign(blank(),l)}catch(e){}
 
@@ -144,11 +144,11 @@ function rateCard(id,r){
 }
 function logDay(k,n=1){const t=today();S.days[t]=S.days[t]||{cards:0,quiz:0,cases:0,sec:0};S.days[t][k]=(S.days[t][k]||0)+n}
 function streak(){let n=0,d=today();if(!active(d))d=addDays(d,-1);let joker=1;while(true){if(active(d)){n++}else if(joker>0&&n>0&&active(addDays(d,-1))){joker--}else break;d=addDays(d,-1);if(n>999)break}return n}
-function active(d){const x=S.days[d];return !!x&&((x.cards||0)+(x.quiz||0)+(x.cases||0)+(x.films||0))>0}
+function active(d){const x=S.days[d];return !!x&&((x.cards||0)+(x.quiz||0)+(x.cases||0)+(x.films||0)+(x.buch||0))>0}
 function mastery(f){const ids=C.cards.filter(c=>!f||c.f===f).map(c=>c.id);if(!ids.length)return 0;return Math.round(100*ids.filter(id=>cs(id).b>=3).length/ids.length)}
 function quizAcc(f){let ok=0,all=0;for(const q of C.quiz){if(f&&q.f!==f)continue;const s=S.quiz[q.id];if(s){ok+=s.ok;all+=s.ok+s.bad}}return all?Math.round(100*ok/all):0}
 function caseAvg(f){const l=C.cases.filter(c=>!f||c.f===f).map(c=>S.cases[c.id]?.best||0);return l.length?Math.round(l.reduce((a,b)=>a+b,0)/l.length):0}
-const ready=f=>Math.round(.6*mastery(f)+.2*quizAcc(f)+.2*caseAvg(f));
+const ready=f=>f==='KFM'?Math.round(.45*mastery(f)+.15*quizAcc(f)+.15*caseAvg(f)+.25*buchPct()):Math.round(.6*mastery(f)+.2*quizAcc(f)+.2*caseAvg(f));
 let sessionStart=0;let tick=0;setInterval(()=>{if(document.visibilityState==='visible'&&sessionStart&&(Date.now()-lastAct<120000||P.play)){logDay('sec',15);if(++tick%4===0)save()}},15000);
 let lastAct=Date.now();for(const ev of['pointerdown','keydown'])addEventListener(ev,()=>{lastAct=Date.now();sessionStart=sessionStart||Date.now()},true);
 
@@ -160,10 +160,10 @@ function buildToday(){
  const pat=ex?[0,0,1,0,2]:[0,1,2];let k=0;while(fresh.length<S.newPerDay&&Object.values(per).some(a=>a.length)&&k<300){const f=order[pat[k%pat.length]];if(per[f].length)fresh.push(per[f].shift());k++}
  const q=shuffle(C.quiz).sort((a,b)=>((S.quiz[b.id]?.bad||0)-(S.quiz[b.id]?.ok||0))-((S.quiz[a.id]?.bad||0)-(S.quiz[a.id]?.ok||0))).slice(0,5).map(x=>x.id);
  const fall=C.cases.filter(c=>!S.cases[c.id]||S.cases[c.id].best<70).sort((a,b)=>(ex&&a.f===ex[0]?-1:0)-(ex&&b.f===ex[0]?-1:0))[0];
- return{date:today(),cards:shuffle([...due,...fresh]),qz:q,fall:fall?.id||'',ci:0,qi:0,done:{cards:false,quiz:false,fall:false}};
+ return{date:today(),cards:shuffle([...due,...fresh]),qz:q,fall:fall?.id||'',bz:pickBuch(3),bi:0,ci:0,qi:0,done:{cards:false,quiz:false,buch:false,fall:false}};
 }
 let T=null;
-function getToday(){if(!S.plan||S.plan.date!==today()){S.plan=buildToday();save()}return S.plan}
+function getToday(){if(!S.plan||S.plan.date!==today()){S.plan=buildToday();save()}if(!S.plan.bz){S.plan.bz=pickBuch(3);S.plan.bi=0;S.plan.done.buch=false;save()}return S.plan}
 
 /* ---------- Ansichten ---------- */
 const V={};
@@ -173,14 +173,15 @@ V.heute=()=>{
  const steps=[
   {k:'cards',t:'Karteikarten',s:p.cards.length?`${p.cards.length} Karten, ca. ${Math.max(5,Math.round(p.cards.length*.6))} Minuten`:'Heute keine fälligen Karten',go:'#lernen'},
   {k:'quiz',t:'Quiz',s:'5 gemischte Fragen aus allen Fächern',go:'#quiz-heute'},
+  {k:'buch',t:'Buchungssätze',s:`${(p.bz||[]).length} Geschäftsvorfälle buchen (KFM)`,go:'#buchen-heute'},
   {k:'fall',t:'Klausurfall',s:p.fall?(C.cases.find(c=>c.id===p.fall)?.t||''):'Alle Fälle sitzen',go:p.fall?'#fall-'+p.fall:'#ueben'}];
  const doneN=steps.filter(s=>p.done[s.k]).length;
  return `${installHint()}<section class="hero">
  <p>${greet()}${S.name?', '+esc(S.name):''}!</p>
- <h1>${doneN===3?'Geschafft für heute.':doneN?'Weiter so, du bist dran.':'Deine Lernrunde für heute'}</h1>
+ <h1>${doneN===steps.length?'Geschafft für heute.':doneN?'Weiter so, du bist dran.':'Deine Lernrunde für heute'}</h1>
  <p>${st?`<b>${st} ${st===1?'Tag':'Tage'}</b> in Folge gelernt.`:'Heute startest du deine Lernserie.'} ${min?`Heute schon ${min} Min.`:''}</p>
  ${ex?`<p>Nächste Klausur: <b>${NAMES[ex[0]]}</b> in <b>${dayDiff(today(),ex[1])} Tagen</b></p>`:''}
- <div class="bar" style="margin-top:12px;background:#ffffff40"><i style="width:${Math.round(doneN/3*100)}%;background:#fff"></i></div>
+ <div class="bar" style="margin-top:12px;background:#ffffff40"><i style="width:${Math.round(doneN/steps.length*100)}%;background:#fff"></i></div>
  </section>
  <div class="steps">${steps.map((s,i)=>`<a class="step ${p.done[s.k]?'done':''}" href="${s.go}" style="color:inherit;text-decoration:none"><span class="n">${p.done[s.k]?'✓':i+1}</span><div><b>${s.t}</b><br><span class="mut small">${esc(s.s)}</span></div></a>`).join('')}</div>
 ${filmTip()}
@@ -215,8 +216,7 @@ function quizView(list,src){
  if(qState.src!==src){qState={pick:null,list:[...list],i:src==='heute'?Math.min(getToday().qi||0,list.length):0,ok:0,src}}
  const L=qState.list;if(qState.i>=L.length){
   if(src==='heute'){const p=getToday();if(!p.done.quiz){p.done.quiz=true;save()}}
-  const r=`${qState.ok} von ${L.length} richtig.`;const nx=src==='heute'?['#fall-'+getToday().fall,'Weiter zum Klausurfall']:['#ueben','Zurück'];
-  if(src==='heute'&&!getToday().fall)nx[0]='#heute';
+  const r=`${qState.ok} von ${L.length} richtig.`;const nx=src==='heute'?['#buchen-heute','Weiter zu den Buchungssätzen']:['#ueben','Zurück'];
   return doneBox('Quiz fertig',r+(qState.ok===L.length?' Stark!':' Die Fehler kommen bald wieder, so lernst du sie sicher.'),nx[0],nx[1])}
  const q=C.quiz.find(x=>x.id===L[qState.i]);const pk=qState.pick;
  return `<p style="margin:16px 0 4px"><a href="${src==='heute'?'#heute':'#ueben'}">← ${src==='heute'?'Heute':'Üben'}</a></p><p class="mut small" style="margin:0 0 6px">Frage ${qState.i+1} von ${L.length}</p><div class="bar"><i style="width:${Math.round(qState.i/L.length*100)}%"></i></div>
@@ -229,6 +229,8 @@ V['quiz-heute']=()=>quizView(getToday().qz,'heute');
 V.ueben=()=>{
  const due=C.cards.filter(c=>isDue(c.id)).length;
  return `<h1 style="margin-top:20px">Üben</h1><p class="mut">Such dir aus, was du extra üben willst. Die tägliche Runde unter „Heute“ ist das Wichtigste.</p>
+ <div class="card"><h2>Buchungssatz-Trainer (KFM)</h2><p class="small mut">${(C.buch||[]).length} Geschäftsvorfälle mit Konto und Betrag · ${buchPct()} % sitzen</p><a href="#buchen"><button class="main" style="width:100%">Buchungssätze üben</button></a></div>
+ <div class="list"><a href="#dran"><b>Was kommt in der Klausur dran?</b><br><span class="small mut">Hinweise der Dozenten, nach Fach</span></a></div>
  ${['AVR','KFM','KR'].map(f=>`<div class="card"><h2>${NAMES[f]}</h2><p class="small mut">${LONG[f]} · ${mastery(f)} % der Karten sitzen</p>
  <div class="row"><a href="#karten-${f}"><button style="width:100%">Karten</button></a><a href="#quiz-${f}"><button style="width:100%">Quiz</button></a></div>
  <div class="list">${C.cases.filter(c=>c.f===f).map(c=>`<a href="#fall-${c.id}"><b>Fall: ${esc(c.t)}</b><br><span class="small mut">${S.cases[c.id]?'Beste Bewertung: '+S.cases[c.id].best+' von 100':'Noch nicht bearbeitet'}</span></a>`).join('')}</div></div>`).join('')}
@@ -249,6 +251,7 @@ function fallView(id){
  const best=S.cases[id]?.best;const ch=S.chk?.[id];const fromPlan=getToday().fall===id;
  return `<p style="margin-top:16px"><a href="${fromPlan?'#heute':'#ueben'}">← ${fromPlan?'Heute':'Üben'}</a></p><span class="tag">${NAMES[c.f]}</span><h1>${esc(c.t)}</h1>
  <div class="card"><h3>Sachverhalt</h3><p>${esc(c.sv)}</p><h3>Aufgabe</h3><p><b>${esc(c.auf)}</b></p><button class="speak" data-say="${esc(c.sv+' Aufgabe: '+c.auf)}">Vorlesen</button></div>
+ ${stepsHTML(c)}
  <label for="ans-${id}"><b>1. Deine Lösung</b></label>
  <p class="small mut">Schreib so, wie du es in der Klausur machen würdest. Zum Diktieren auf der Tastatur das Mikrofon antippen.</p>
  <textarea id="ans-${id}" rows="10" data-draft="${id}">${esc(S.drafts[id]||'')}</textarea>
@@ -271,6 +274,66 @@ function scoreFall(id){
 }
 function fallPrompt(id){const c=C.cases.find(x=>x.id===id);const txt=(S.drafts[id]||'').trim();
  return `Du bist ein fairer, ermutigender Klausurkorrektor im Angestelltenlehrgang (Kommunalverwaltung NRW), Fach ${LONG[c.f]}. Korrigiere meine Lösung. Ich bin 55, will bestehen und brauche ehrliche, einfache Rückmeldung (duzen).\n\nSACHVERHALT: ${c.sv}\nAUFGABE: ${c.auf}\nERWARTUNGSHORIZONT: ${c.rub.map((x,i)=>(i+1)+'. '+x).join(' ')}\nMUSTERLÖSUNG KURZ: ${c.mus}\n\nMEINE LÖSUNG:\n${txt||'(noch leer – erkläre mir bitte Schritt für Schritt, wie ich anfange)'}\n\nGib mir: Punkte von 0 bis 100, was gut war, was fehlt (mit Norm), und einen Tipp für das nächste Mal. Kurz und einfach.`}
+
+/* ---------- Buchungssatz-Trainer ---------- */
+const fmtE=n=>n.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
+const kName=k=>(C.konten||[]).find(x=>x[0]===k)?.[1]||'';
+function bs(id){return S.buch[id]||{ok:0,bad:0,r:-1,last:''}}
+function buchPct(){const L=C.buch||[];if(!L.length)return 0;return Math.round(100*L.filter(b=>bs(b.id).r===1).length/L.length)}
+function pickBuch(n){const sc=b=>{const s=bs(b.id);return s.r===0?'0':s.r===-1?'1':'2'+(s.last||'')};
+ const L=shuffle(C.buch||[]).sort((a,b)=>sc(a)<sc(b)?-1:sc(a)>sc(b)?1:0);
+ const out=[],used=new Set();for(const b of L){if(out.length>=n)break;if(!used.has(b.topic)){out.push(b.id);used.add(b.topic)}}
+ for(const b of L){if(out.length>=n)break;if(!out.includes(b.id))out.push(b.id)}return out}
+const TOPICS=()=>[...new Set((C.buch||[]).map(b=>b.topic))];
+let bState={src:'',list:[],i:0,ans:{},chk:false,ok:0};
+function buchRoute(arg){if(arg==='heute')return buchView(getToday().bz,'heute');if(arg==='mix'||/^t\d+$/.test(arg))return buchView(null,arg);return V.buchen()}
+function buchView(list,src){
+ if(bState.src!==src){let L=list;if(src==='mix')L=pickBuch(10);else if(src[0]==='t'){const tp=TOPICS()[+src.slice(1)];L=(C.buch||[]).filter(b=>b.topic===tp).map(b=>b.id)}
+  L=L||[];bState={src,list:[...L],i:src==='heute'?Math.min(getToday().bi||0,L.length):0,ans:{},chk:false,ok:0}}
+ const L=bState.list;const back=src==='heute'?['#heute','Heute']:['#buchen','Buchungssätze'];
+ if(bState.i>=L.length){
+  if(src==='heute'){const p=getToday();if(!p.done.buch){p.done.buch=true;save()}}
+  const nx=src==='heute'?(getToday().fall?['#fall-'+getToday().fall,'Weiter zum Klausurfall']:['#heute','Zurück zu Heute']):['#buchen','Zurück'];
+  return doneBox('Buchungssätze fertig',`${bState.ok} von ${L.length} ganz richtig gebucht. Rund 40 % der KFM-Klausur sind Buchungssätze, jede Übung zählt.`,nx[0],nx[1])}
+ const b=C.buch.find(x=>x.id===L[bState.i]);if(!b){bState.i++;return buchView(list,src)}
+ const ch=bState.chk,A=bState.ans;
+ const opts=sel=>'<option value="">Konto wählen</option>'+C.konten.map(([k,n])=>`<option value="${k}" ${sel===k?'selected':''}>${k} ${esc(n)}</option>`).join('');
+ const rows=b.z.map((z,j)=>{const a=A[j]||{};const r=ch?lineRes(z,a):null;
+  return `<div class="bzl">${b.z.length>1?`<p class="small mut" style="margin:10px 0 4px">Buchungssatz ${j+1}</p>`:''}
+  <label class="small" for="bs-${j}">Soll</label><select id="bs-${j}" data-bz="${j}:s" ${ch?'disabled':''}>${opts(a.s)}</select>
+  <p style="margin:4px 0;text-align:center;font-weight:700">an</p>
+  <label class="small" for="bh-${j}">Haben</label><select id="bh-${j}" data-bz="${j}:h" ${ch?'disabled':''}>${opts(a.h)}</select>
+  <label class="small" for="bb-${j}" style="display:block;margin-top:8px">Betrag in €</label><input id="bb-${j}" data-bz="${j}:b" inputmode="decimal" autocomplete="off" value="${esc(a.b||'')}" ${ch?'disabled':''} placeholder="z. B. 416,67">
+  ${ch?`<p class="${r.all?'okx':'nox'}">${r.all?'✓ Richtig':'✗ Richtig ist'}: ${z.s} an ${z.h} · ${fmtE(z.b)}</p>${r.all?'':`<p class="small mut" style="margin:0">${z.s} = ${esc(kName(z.s))} · ${z.h} = ${esc(kName(z.h))}${r.acc?' · Die Konten stimmen, nur der Betrag nicht.':''}</p>`}`:''}</div>`}).join('<hr style="border:0;border-top:1px solid var(--line);margin:14px 0">');
+ return `<p style="margin:16px 0 4px"><a href="${back[0]}">← ${back[1]}</a></p><p class="mut small" style="margin:0 0 6px">Aufgabe ${bState.i+1} von ${L.length} · ${esc(b.topic)}</p><div class="bar"><i style="width:${Math.round(bState.i/L.length*100)}%"></i></div>
+ <div class="card"><span class="tag">KFM</span> <span class="tag">Buchungssatz</span><p class="q">${esc(b.t)}</p><button class="speak" data-say="${esc(b.t)}">Vorlesen</button>
+ ${rows}
+ ${ch?`<div class="ans">${b.rech?`<p><b>Rechnung:</b> ${esc(b.rech)}</p>`:''}<p>${esc(b.why)}</p><p class="small"><b>Finanzrechnung:</b> ${esc(b.fr)}</p>
+  <div class="row"><button data-claudebuch="${b.id}">Frag Claude dazu</button><button class="main" id="bnext">Weiter</button></div></div>`
+ :`<p class="small mut" style="margin-top:14px">Tipp: Was wird mehr, was wird weniger? Aktiv-Zugang und Aufwand ins Soll, Passiv-Zugang und Ertrag ins Haben.</p><button class="main" id="bcheck" style="width:100%">Prüfen</button>`}</div>`;
+}
+function parseE(v){v=String(v||'').replace(/[€\s]/g,'');if(!v)return NaN;if(v.includes(','))v=v.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(v))v=v.replace(/\./g,'');return parseFloat(v)}
+function lineRes(z,a){const acc=a.s===z.s&&a.h===z.h;const amt=Math.abs(parseE(a.b)-z.b)<0.015;return{acc,amt,all:acc&&amt}}
+function checkBuch(){const b=C.buch.find(x=>x.id===bState.list[bState.i]);if(!b)return;
+ for(const el of app.querySelectorAll('[data-bz]')){const[j,k]=el.dataset.bz.split(':');bState.ans[j]=bState.ans[j]||{};bState.ans[j][k]=el.value}
+ const all=b.z.every((z,j)=>lineRes(z,bState.ans[j]||{}).all);
+ bState.chk=true;const s=bs(b.id);s[all?'ok':'bad']++;s.r=all?1:0;s.last=today();S.buch[b.id]=s;logDay('buch');
+ if(all)bState.ok++;else if(bState.src!=='heute'&&bState.list.filter(x=>x===b.id).length<2)bState.list.push(b.id);
+ save();route();if(all&&Math.random()<.35)toast(['Richtig gebucht!','Stark!','Sitzt!'][Math.floor(Math.random()*3)])}
+function nextBuch(){bState.i++;bState.ans={};bState.chk=false;if(bState.src==='heute'){const p=getToday();p.bi=Math.min(bState.i,p.bz.length);save()}route();window.scrollTo(0,0)}
+V.buchen=()=>`<p style="margin:16px 0 4px"><a href="#ueben">← Üben</a></p><h1>Buchungssatz-Trainer</h1><p class="mut">Rund 40 % der KFM-Klausur sind Buchungssätze. Hier übst du sie mit Kontonummer und Betrag, wie in der Klausur.</p>
+ <div class="card"><p><b>${buchPct()} %</b> der ${(C.buch||[]).length} Aufgaben sitzen.</p><div class="bar"><i style="width:${buchPct()}%"></i></div>
+ <a href="#buchen-mix"><button class="main" style="width:100%;margin-top:12px">10 gemischte Aufgaben</button></a><p class="small mut">Gemischt lernt man am besten: zuerst deine Fehler von früher, dann neue Aufgaben.</p></div>
+ <div class="list">${TOPICS().map((t,i)=>{const L=C.buch.filter(b=>b.topic===t);const ok=L.filter(b=>bs(b.id).r===1).length;return `<a href="#buchen-t${i}"><b>${esc(t)}</b><br><span class="small mut">${ok} von ${L.length} sicher</span></a>`}).join('')}</div>
+ <details class="card"><summary><b>Kontenliste zum Nachschlagen</b></summary><p class="small">${C.konten.map(([k,n])=>`<b>${k}</b> ${esc(n)}`).join('<br>')}</p><p class="small mut">Finanzrechnung: Aufwand oder Ertrag plus 20 (50 → 70, 40 → 60). Ausnahmen: Investitionen 68/78, Kredite 69/79. Abschreibung, Bildung von Rückstellungen und Auflösungen sind ohne Zahlung.</p></details>`;
+V.dran=()=>`<p style="margin:16px 0 4px"><a href="#ueben">← Üben</a></p><h1>Was kommt dran?</h1><p class="mut">Das haben die Dozenten im Unterricht über die Klausuren gesagt. Ohne Gewähr, aber ein guter Kompass.</p>
+ ${['AVR','KFM','KR'].map(f=>`<div class="card"><h2>${LONG[f]}</h2><ul>${(C.dran?.[f]||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><button class="speak" data-say="${esc((C.dran?.[f]||[]).join(' '))}">Vorlesen</button></div>`).join('')}`;
+/* ---------- Gutachten-Trainer ---------- */
+let gState={};
+function stepsHTML(c){if(!c.steps)return '';const n=gState[c.id]||0;
+ return `<div class="card"><h3>Gutachten-Trainer: Schritt für Schritt</h3><p class="small mut">Überleg dir jeden Schritt selbst oder schreib ihn auf. Dann tippe auf „Zeigen“. So baust du das Gutachten Stück für Stück.</p>
+ ${c.steps.slice(0,Math.min(n+1,c.steps.length)).map((s,i)=>`<div class="step-g"><p><b>${i+1}. ${esc(s.q)}</b></p>${i<n?`<p>${esc(s.a)}</p>`:`<button data-gstep="${c.id}">Zeigen</button>`}</div>`).join('')}
+ ${n>=c.steps.length?`<p class="small"><b>Fertig.</b> Jetzt schreib das ganze Gutachten unten selbst auf.</p><button data-greset="${c.id}">Nochmal von vorn</button>`:''}</div>`}
 
 /* ---------- Tutor ---------- */
 let tut={f:'AVR'};let tqDraft='';
@@ -361,7 +424,7 @@ function jumpFilm(d){const f=VID.films.find(x=>x.id===P.id);const steps=allSteps
 let libs=null;
 function loadLibs(){libs=libs||Promise.all(['marked.min.js','purify.min.js'].map(src=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.append(s)})));return libs}
 V.lesen=()=>`<h1 style="margin-top:20px">Lernskripte</h1><p class="mut">Zum Nachlesen und Anhören. Am besten erst nach dem Abrufen lesen: Dann weißt du, wonach du suchst.</p>
- <div class="list">${['AVR','KFM','KR'].map(f=>`<a href="#skript-${f}"><b>${LONG[f]}</b><br><span class="small mut">Lernskript, einfach erklärt</span></a>`).join('')}</div>`;
+ <div class="list">${['AVR','KFM','KR'].map(f=>`<a href="#skript-${f}"><b>${LONG[f]}</b><br><span class="small mut">Lernskript, einfach erklärt</span></a>`).join('')}<a href="#dran"><b>Was kommt dran?</b><br><span class="small mut">Hinweise der Dozenten zur Klausur</span></a></div>`;
 function skriptView(f){
  setTimeout(async()=>{const box=document.getElementById('sk');if(!box)return;try{const [md]=await Promise.all([loadSkript(f),loadLibs()]);const html=DOMPurify.sanitize(marked.parse(md),{FORBID_TAGS:['style','form','input','button'],FORBID_ATTR:['style']});box.innerHTML=html;
   box.querySelectorAll('h2').forEach(h=>{const b=document.createElement('button');b.className='speak small';b.textContent='Abschnitt vorlesen';b.addEventListener('click',()=>{let t=h.textContent+'. ',n=h.nextElementSibling;while(n&&n.tagName!=='H2'){t+=n.textContent+' ';n=n.nextElementSibling}speak(t)});h.after(b)});
@@ -379,7 +442,7 @@ V.stand=()=>{
  <p class="small mut">Ein verpasster Tag pro Woche unterbricht die Serie nicht. Wichtig ist, dass du dranbleibst.</p><div class="cal" aria-label="Lerntage der letzten 4 Wochen">${days.join('')}</div></div>
  ${['AVR','KFM','KR'].map(f=>{const r=ready(f),ex=S.exams[f];return `<div class="card"><h2>${NAMES[f]}</h2>${ex?`<p class="small">Klausur am ${ex.split('-').reverse().join('.')}${ex>=today()?' · noch '+dayDiff(today(),ex)+' Tage':''}</p>`:''}
  <p><b>Klausurbereitschaft: ${r} %</b></p><div class="bar"><i style="width:${r}%"></i></div>
- <p class="small mut">Karten sicher: ${mastery(f)} % · Quiz richtig: ${quizAcc(f)} % · Fälle im Schnitt: ${caseAvg(f)} von 100</p>
+ <p class="small mut">Karten sicher: ${mastery(f)} % · Quiz richtig: ${quizAcc(f)} % · Fälle im Schnitt: ${caseAvg(f)} von 100${f==='KFM'?' · Buchungssätze sicher: '+buchPct()+' %':''}</p>
  <p class="small">${r<30?'Guter Anfang. Jeder Tag zählt, die Kurve steigt am Anfang langsam und dann schnell.':r<60?'Du bist auf dem Weg. Jetzt besonders die Klausurfälle üben.':r<80?'Stark! Das Fundament steht. Fälle wiederholen, bis sie über 80 Punkte haben.':'Klausurreif. Weiter täglich wiederholen, damit es frisch bleibt.'}</p></div>`}).join('')}
  <p class="small mut">Dein Lernstand ist auf diesem iPhone gespeichert. Mach ab und zu unter <a href="#einstellungen">Einstellungen</a> eine Sicherung.</p>`;
 };
@@ -401,24 +464,29 @@ V.einstellungen=()=>`<h1 style="margin-top:20px">Einstellungen</h1>
 function route(){
  const h=(location.hash||'#heute').slice(1);let html;
  cardState.show=cardState.show&&(h==='lernen'||h.startsWith('karten-'));
- if(V[h])html=V[h]();else if(h.startsWith('karten-'))html=extraCards(h.slice(7));else if(h.startsWith('quiz-'))html=quizView(shuffle(C.quiz.filter(q=>q.f===h.slice(5))).map(q=>q.id),h);else if(h.startsWith('fall-'))html=fallView(h.slice(5));else if(h.startsWith('film-'))html=filmView(h.slice(5));else if(h.startsWith('yt-'))html=ytView(h.slice(3));else if(h.startsWith('skript-'))html=skriptView(h.slice(7));else html=V.heute();
+ if(V[h])html=V[h]();else if(h.startsWith('karten-'))html=extraCards(h.slice(7));else if(h.startsWith('quiz-'))html=quizView(shuffle(C.quiz.filter(q=>q.f===h.slice(5))).map(q=>q.id),h);else if(h.startsWith('fall-'))html=fallView(h.slice(5));else if(h.startsWith('film-'))html=filmView(h.slice(5));else if(h.startsWith('yt-'))html=ytView(h.slice(3));else if(h.startsWith('skript-'))html=skriptView(h.slice(7));else if(h.startsWith('buchen-'))html=buchRoute(h.slice(7));else html=V.heute();
  app.innerHTML=html;
  app.querySelectorAll('.vthumb img').forEach(i=>{const hide=()=>{i.style.display='none'};if(i.complete&&!i.naturalWidth)hide();else i.addEventListener('error',hide)});
- const known=V[h]||/^(karten|quiz|fall|film|yt|skript)-/.test(h);
- const tab=!known?'heute':h.startsWith('karten')||h.startsWith('quiz-')&&h!=='quiz-heute'||h.startsWith('fall')?'ueben':h.startsWith('skript')?'lesen':h.startsWith('film-')||h.startsWith('yt-')?'videos':['lernen','quiz-heute','einstellungen'].includes(h)?'heute':h;
+ const known=V[h]||/^(karten|quiz|fall|film|yt|skript|buchen)-/.test(h);
+ const tab=!known?'heute':h==='buchen-heute'?'heute':h.startsWith('buchen')||h==='dran'?'ueben':h.startsWith('karten')||h.startsWith('quiz-')&&h!=='quiz-heute'||h.startsWith('fall')?'ueben':h.startsWith('skript')?'lesen':h.startsWith('film-')||h.startsWith('yt-')?'videos':['lernen','quiz-heute','einstellungen'].includes(h)?'heute':h;
  document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+tab)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  const tq=document.getElementById('tq');if(tq)tq.value=tqDraft;
  const st=streak();document.getElementById('streakTop').textContent=st?st+(st===1?' Tag':' Tage'):'';
 }
 let lastHash='';
-addEventListener('hashchange',()=>{if(location.hash!==lastHash){cardState.show=false;P.play=false;P.tok++;if(!location.hash.startsWith('#quiz'))qState.src='';lastHash=location.hash;stopSpeak();route();window.scrollTo(0,0)}});
+addEventListener('hashchange',()=>{if(location.hash!==lastHash){cardState.show=false;P.play=false;P.tok++;if(!location.hash.startsWith('#quiz'))qState.src='';if(!location.hash.startsWith('#buchen-'))bState.src='';lastHash=location.hash;stopSpeak();route();window.scrollTo(0,0)}});
 
 /* ---------- Klicks ---------- */
 let lockUntil=0;
 app.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;const ds=b.dataset;
- if(Date.now()<lockUntil&&(b.id==='reveal'||ds.rate!=null||ds.opt!=null||b.id==='qnext')){e.preventDefault();return}
- if(ds.rate!=null||ds.opt!=null||b.id==='qnext'||b.id==='reveal')lockUntil=Date.now()+450;
+ if(Date.now()<lockUntil&&(b.id==='reveal'||ds.rate!=null||ds.opt!=null||b.id==='qnext'||b.id==='bcheck'||b.id==='bnext')){e.preventDefault();return}
+ if(ds.rate!=null||ds.opt!=null||b.id==='qnext'||b.id==='reveal'||b.id==='bcheck'||b.id==='bnext')lockUntil=Date.now()+450;
+ if(b.id==='bcheck'){checkBuch();return}
+ if(b.id==='bnext'){nextBuch();return}
+ if(ds.gstep){gState[ds.gstep]=(gState[ds.gstep]||0)+1;route();return}
+ if(ds.greset){gState[ds.greset]=0;route();return}
+ if(ds.claudebuch){const x=C.buch.find(y=>y.id===ds.claudebuch);openClaude(`Ich lerne für die KFM-Klausur (kommunale Doppik NRW, Angestelltenlehrgang). Erklär mir diesen Buchungssatz ganz einfach, wie einem Stein, Schritt für Schritt: welches Konto, warum Soll, warum Haben, und wie ich den Betrag rechne.\n\nGeschäftsvorfall: ${x.t}\nLösung: ${x.z.map(z=>z.s+' an '+z.h+' '+fmtE(z.b)).join('; ')}\n${x.rech?'Rechnung: '+x.rech+'\n':''}Erklärung: ${x.why}\n\nDanach stell mir eine ähnliche Aufgabe und warte auf meine Antwort.`);return}
  if(b.id==='reveal'){cardState.show=true;route();document.querySelector('.ans')?.scrollIntoView({block:'start',behavior:'smooth'});return}
  if(b.id==='fplay'){const f=VID.films.find(x=>x.id===P.id);const steps=allSteps(f);const idx=steps.findIndex(x=>x.si===P.si&&x.ki===P.ki);
   if(P.play){P.play=false;P.tok++;stopSpeak();drawFilm();return}
@@ -455,11 +523,12 @@ app.addEventListener('click',e=>{
 app.addEventListener('click',e=>{const a=e.target.closest('a[data-quick]');if(a){e.preventDefault();ask(a.dataset.quick)}const c=e.target.closest('input[data-chk]');if(c){const[id,i]=c.dataset.chk.split(':');S.chk=S.chk||{};S.chk[id]=S.chk[id]||{};S.chk[id][+i]=c.checked;save()}});
 app.addEventListener('input',e=>{const t=e.target;
  if(t.dataset.draft){S.drafts[t.dataset.draft]=t.value;save()}
+ if(t.dataset.bz){const[j,k]=t.dataset.bz.split(':');bState.ans[j]=bState.ans[j]||{};bState.ans[j][k]=t.value}
  if(t.id==='nm'){S.name=t.value.slice(0,40);save()}
  if(t.dataset.ex){S.exams[t.dataset.ex]=t.value;save()}
  if(t.id==='tq')tqDraft=t.value;
 });
-app.addEventListener('change',e=>{if(e.target.id==='toc')document.getElementById(e.target.value)?.scrollIntoView({behavior:'smooth'})});
+app.addEventListener('change',e=>{const t=e.target;if(t.dataset.bz){const[j,k]=t.dataset.bz.split(':');bState.ans[j]=bState.ans[j]||{};bState.ans[j][k]=t.value}if(e.target.id==='toc')document.getElementById(e.target.value)?.scrollIntoView({behavior:'smooth'})});
 
 document.getElementById('btnSet').addEventListener('click',()=>location.hash='einstellungen');
 function applyFont(){document.documentElement.style.setProperty('--fs',(S.font||19)+'px')}
@@ -467,6 +536,7 @@ function applyFont(){document.documentElement.style.setProperty('--fs',(S.font||
 /* ---------- Start ---------- */
 applyFont();
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+window.__lz={get C(){return C},get bState(){return bState},get S(){return S},save};
 Promise.all([fetch('content.json').then(r=>r.json()),fetch('videos.json').then(r=>r.json()).catch(()=>({films:[],yt:[]}))]).then(([j,v])=>{C=j;VID=v;lastHash=location.hash;route()}).catch(()=>{app.innerHTML='<p style="padding:30px 0">Die Lerninhalte konnten nicht geladen werden. Bitte die Seite neu öffnen.</p>'});
 }
 </script>

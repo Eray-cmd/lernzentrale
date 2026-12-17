@@ -288,3 +288,231 @@ VwVfG, Grundgesetz (z. B. Art. 12 Berufsfreiheit, **Art. 20 Abs. 3**: kein Hande
 - **Fehlgebrauch = zweckfremde Motive (Sympathie, Feindschaft, VIP).**
 - **Anhörung: Beteiligter (§ 13) + Eingriff in Rechte (Grundrecht nennen) → § 28 I.**
 - **„Jeder andere hätte genauso entschieden“ → § 46, der Fehler ist unbeachtlich.**
+
+## Was kommt in der Klausur dran? (laut Dozent, Stand 17.12.)
+
+- Aufgabe 1 zu 100 %: gutachterlich prüfen, ob ein Verwaltungsakt vorliegt (§ 35 VwVfG, modifizierte Subjektstheorie).
+- Danach die Rechtmäßigkeit: Ermächtigungsgrundlage aus dem beigefügten Spezialgesetz (z. B. GastG), Tatbestand, Rechtsfolge.
+- Teil 2 auf jeden Fall: Fragen und kleine Fälle zu den drei Ermessensfehlern, „immer was mit Geld dran“ (Gebührenrahmen).
+- Verfahren: Anhörung § 28, ausgeschlossene Personen § 20, Befangenheit § 21 VwVfG können drankommen.
+- Unbestimmte Rechtsbegriffe: Erklärungen stehen im Bearbeitungshinweis; Auslegungsmethoden anwenden.
+- Definitionen der VA-Merkmale musst du auswendig können. Die Behördendefinition steht im Gesetz (§ 1 Abs. 2 VwVfG NRW).
+- Klagefrist berechnen (auch für die praktische Prüfung).
+- Häufige Fehler laut Dozent: § 1 OBG als Ermächtigungsgrundlage, § 49 VwVfG statt Spezialgesetz, Spezialgesetz-Auszug ignorieren.
+- Nicht klausurrelevant: Gleichbehandlungsgrundsatz, Soll-Vorschriften, Akteneinsicht. Was im Unterricht nicht besprochen wurde, kommt nicht dran.
+- Zwei Prüfungsklausuren zum Üben gibt es vom Dozenten; die letzten 14 Stunden sind reine Prüfungsvorbereitung.
+
+
+## Ergänzung vom 17.12.: Fragen und Antworten aus allen Aufnahmen und Unterlagen
+
+Diese Punkte stammen aus dem vollständigen Durchgang durch alle Vorlesungen und Kursunterlagen. Sie sind auch als Karten in der App.
+
+**Die vier Schritte des Gutachtenstils?**
+
+1. Obersatz (Frage im Konjunktiv: „X könnte … sein. Dann müsste …“). 2. Voraussetzungen und Definition. 3. Subsumtion: den Sachverhalt unter die Definition legen. 4. Ergebnis („Somit ist …“).
+
+*Merkbild: Erst die Frage, dann die Regel, dann der Fall, dann die Antwort.*
+
+**Gutachtenstil und Urteilsstil: Unterschied?**
+
+Gutachtenstil: Das Ergebnis steht am Ende („könnte … müsste … somit“). Urteilsstil: Das Ergebnis steht vorne, danach die Begründung („… ist ein VA, weil …“). In der Klausur prüfst du im Gutachtenstil; Unproblematisches darfst du kurz im Urteilsstil feststellen.
+
+**Wie formulierst du einen Obersatz zum VA?**
+
+„Fraglich ist, ob es sich bei [Maßnahme] um einen Verwaltungsakt im Sinne des § 35 Satz 1 VwVfG handelt. Dann müssten alle Merkmale des § 35 Satz 1 VwVfG vorliegen.“
+
+**Definition „Maßnahme“?**
+
+Jedes zielgerichtete Handeln (Verhalten) einer Behörde mit Erklärungsgehalt.
+
+**Definition „Einzelfall“?**
+
+Ein konkreter Sachverhalt gegenüber einer bestimmten Person oder einem bestimmten Personenkreis (konkret-individuell). Abstrakt-generelle Regeln für alle (Gesetz, Satzung, Verordnung) sind kein Einzelfall.
+
+**Was ist ein Realakt? Ist er ein VA?**
+
+Ein rein tatsächliches Handeln ohne Regelung, z. B. eine Auskunft, eine Streifenfahrt, das Abschleppen selbst. Kein VA, denn es fehlt die Regelung.
+
+**Formelle Rechtmäßigkeit: Was prüfst du?**
+
+Zuständigkeit (sachlich, örtlich), Verfahren (Anhörung § 28, ausgeschlossene/befangene Personen §§ 20, 21) und Form (Begründung § 39).
+
+*Merkbild: Laut Dozent: Dieses Schema musst du nicht auswendig können, aber die Punkte kennen.*
+
+**Materielle Rechtmäßigkeit: Was prüfst du?**
+
+1. Ermächtigungsgrundlage. 2. Tatbestand (liegen die Voraussetzungen vor?). 3. Rechtsfolge: gebunden oder Ermessen; bei Ermessen Ermessensfehler und Verhältnismäßigkeit.
+
+**Warum braucht die Behörde für einen Eingriff eine Ermächtigungsgrundlage?**
+
+Vorbehalt des Gesetzes (Art. 20 Abs. 3 GG): Greift die Verwaltung in Rechte ein, braucht sie ein Gesetz, das ihr das erlaubt.
+
+**Gaststättenerlaubnis soll widerrufen werden. § 49 VwVfG oder § 15 GastG?**
+
+§ 15 GastG. Das Spezialgesetz geht dem allgemeinen Gesetz vor. Laut Dozent ein häufiger Klausurfehler: Wer nach § 49 VwVfG prüft, obwohl ein Auszug aus dem Spezialgesetz beiliegt, verliert Punkte.
+
+*Merkbild: Der Auszug liegt nicht umsonst bei!*
+
+**Rücknahme und Widerruf: Unterschied?**
+
+Rücknahme: Der VA war schon bei Erlass rechtswidrig (§ 48 VwVfG, bei Gaststätten § 15 Abs. 1 GastG). Widerruf: Der VA war rechtmäßig, später ändert sich etwas (§ 49 VwVfG, bei Gaststätten § 15 Abs. 2 und 3 GastG).
+
+*Merkbild: Rücknahme = Fehler von Anfang an. Widerruf = Fehler kommt später.*
+
+**§ 15 Abs. 2 GastG: gebunden oder Ermessen?**
+
+Gebunden: Die Erlaubnis „ist zu widerrufen“, wenn nachträglich Tatsachen eintreten, die eine Versagung nach § 4 Abs. 1 Nr. 1 GastG (Unzuverlässigkeit) rechtfertigen würden. Die Behörde hat keine Wahl.
+
+**§ 15 Abs. 3 GastG: gebunden oder Ermessen?**
+
+Ermessen: Die Erlaubnis „kann widerrufen werden“, z. B. wenn der Wirt die Betriebsart unbefugt ändert.
+
+**Wann ist ein Gastwirt unzuverlässig (§ 4 Abs. 1 Nr. 1 GastG)?**
+
+Wenn Tatsachen zeigen, dass er sein Gewerbe künftig nicht ordnungsgemäß betreibt, z. B. wenn er dem Alkoholmissbrauch Vorschub leistet oder den Jugendschutz nicht einhält.
+
+**Was sind unbestimmte Rechtsbegriffe? Wo stehen sie?**
+
+Offene Begriffe auf der Tatbestandsseite, z. B. „Zuverlässigkeit“, „Gefahr“, „wichtiger Grund“. Sie werden ausgelegt und sind voll gerichtlich überprüfbar. Kein Ermessen! In der Klausur stehen Erklärungen dazu im Bearbeitungshinweis.
+
+**Die vier Auslegungsmethoden?**
+
+Wortlaut (grammatisch), Systematik (Stellung im Gesetz), Historie (Wille des Gesetzgebers), Sinn und Zweck (teleologisch).
+
+**Was ist eine Soll-Vorschrift?**
+
+Im Regelfall muss die Behörde so handeln. Nur in einem atypischen Ausnahmefall hat sie Ermessen. Laut Dozent für die Prüfungsklausur ohne Relevanz.
+
+**Ermessensüberschreitung: Definition und Beispiel?**
+
+Die Behörde wählt eine Rechtsfolge, die die Norm gar nicht vorsieht. Beispiel: Gebührenrahmen 30 bis 100 €, festgesetzt werden 150 € (oder 10 €). Laut Dozent der Klassiker, „in der Klausur gehört immer was mit Geld dran“.
+
+**Ermessensnichtgebrauch: Definition und Schlagwörter?**
+
+Die Behörde übt ihr Ermessen gar nicht aus, weil sie meint, sie müsse so handeln. Schlagwörter: „Das machen wir immer so“, „Ich habe keine Wahl“, „Das ist Vorschrift“.
+
+**Ermessensfehlgebrauch: Definition und Schlagwörter?**
+
+Die Behörde lässt sich von sachfremden Erwägungen leiten, die nicht dem Zweck der Ermächtigung entsprechen. Schlagwörter: „Der ist doof, den mag ich nicht“, persönliche Rache, Gefälligkeit für Freunde.
+
+**Die drei Stufen der Verhältnismäßigkeit mit Definition?**
+
+Geeignet: Das Mittel fördert den Zweck. Erforderlich: Es gibt kein milderes, gleich geeignetes Mittel. Angemessen: Der Nachteil steht nicht außer Verhältnis zum Zweck. Vorher kurz den legitimen Zweck nennen.
+
+**Ein Wirt verstößt zum ersten Mal. Gibt es ein milderes Mittel als den Widerruf?**
+
+Ja, z. B. eine Auflage oder eine Abmahnung bzw. ein Bußgeld. Dann ist der sofortige Widerruf nicht erforderlich (bei Ermessen).
+
+**Bedingung und Befristung: Unterschied?**
+
+Befristung: Die Wirkung hängt von einem sicheren Zeitpunkt ab („bis 31.12.“). Bedingung: Sie hängt von einem ungewissen Ereignis ab („wenn der Lärmschutz eingebaut ist“).
+
+**Was ist eine Auflage?**
+
+Eine Nebenbestimmung, die dem Begünstigten ein Tun, Dulden oder Unterlassen vorschreibt (§ 36 Abs. 2 Nr. 4 VwVfG), z. B. „Der Biergarten schließt um 22 Uhr“. Sie ist selbst ein VA.
+
+**Wann darf ein gebundener VA mit Nebenbestimmungen versehen werden?**
+
+Nur wenn eine Rechtsvorschrift das zulässt oder wenn sie sicherstellen sollen, dass die gesetzlichen Voraussetzungen erfüllt werden (§ 36 Abs. 1 VwVfG). Beim Ermessens-VA nach pflichtgemäßem Ermessen (§ 36 Abs. 2).
+
+**Wann wird ein VA wirksam?**
+
+Mit der Bekanntgabe an den Betroffenen (§ 43 Abs. 1 VwVfG).
+
+**Darf ein VA mündlich erlassen werden?**
+
+Ja. Ein VA kann schriftlich, elektronisch, mündlich oder in anderer Weise erlassen werden (§ 37 Abs. 2 VwVfG), z. B. eine mündliche Erlaubnis beim Dorffest.
+
+**Wie lang ist die Klagefrist gegen einen VA?**
+
+Ein Monat nach Bekanntgabe (§ 74 Abs. 1 VwGO). In NRW ist das Widerspruchsverfahren weitgehend abgeschafft, darum geht es meist direkt zur Klage.
+
+**Wie berechnest du das Ende einer Monatsfrist?**
+
+Der Tag der Bekanntgabe zählt nicht mit. Die Frist endet im nächsten Monat am Tag mit derselben Zahl, um 24 Uhr. Fällt dieser Tag auf Samstag, Sonntag oder Feiertag, endet sie am nächsten Werktag.
+
+*Merkbild: Bekanntgabe am 6. → Fristende am 6. des Folgemonats.*
+
+**Die Rechtsbehelfsbelehrung fehlt. Welche Frist gilt?**
+
+Ein Jahr statt einem Monat (§ 58 Abs. 2 VwGO).
+
+**Die Anhörung wurde vergessen. Kann man das reparieren?**
+
+Ja, sie kann nachgeholt werden (Heilung nach § 45 Abs. 1 Nr. 3, Abs. 2 VwVfG), bis zum Abschluss der letzten Tatsacheninstanz eines Gerichtsverfahrens.
+
+**Herr P wurde zur Stellungnahme aufgefordert, hat sich aber nicht geäußert. Wurde er angehört?**
+
+Ja. Anhörung heißt: Gelegenheit zur Äußerung. Ob er sie nutzt, ist seine Sache. Sein Einwand „aus heiterem Himmel“ greift nicht.
+
+**Welche Norm ist die ordnungsbehördliche Generalklausel in NRW?**
+
+§ 14 Abs. 1 OBG NRW: Die Ordnungsbehörden können die notwendigen Maßnahmen treffen, um eine Gefahr für die öffentliche Sicherheit oder Ordnung abzuwehren. Nicht § 1 OBG (nur Aufgabennorm)!
+
+**Wie zitierst du richtig?**
+
+Paragraf, Absatz, Satz, Nummer, Gesetz: z. B. § 35 Satz 1 VwVfG oder § 15 Abs. 2 GastG. Das „NRW“ beim VwVfG darfst du laut Dozent weglassen. Abkürzungen nach einmaligem Ausschreiben sind erlaubt.
+
+**Wie ist die AVR-Klausur laut Dozent aufgebaut?**
+
+240 Minuten. Teil 1 (Hauptschwerpunkt): Prüfe im Gutachten, ob ein VA vorliegt (zu 100 % dabei), dann die Rechtmäßigkeit. Teil 2: kurze Fälle zu den Ermessensfehlern (kommen auf jeden Fall) und allgemeine Fragen. Durchschnittlich 16 Seiten.
+
+**Welche Verfahrensfehler können laut Dozent drankommen?**
+
+Die Anhörung nach § 28 VwVfG, ausgeschlossene Personen nach § 20 und Befangenheit nach § 21 VwVfG. Akteneinsicht interessiert ihn nicht.
+
+**Ermächtigungsgrundlage mit Ermessen gefunden. Was prüfst du dann zusätzlich?**
+
+Ob die Behörde das Ermessen fehlerfrei ausgeübt hat (kein Ermessensfehler) und ob die Maßnahme verhältnismäßig ist.
+
+**Ermächtigungsgrundlage ist gebunden. Was prüfst du nicht?**
+
+Kein Ermessen und keine Ermessensfehler. Liegen die Voraussetzungen vor, muss die Behörde handeln.
+
+**Wer ist Beteiligter (§ 13 VwVfG)?**
+
+Vor allem der Antragsteller und derjenige, an den sich der VA richten soll. Nur ein Beteiligter muss nach § 28 angehört werden.
+
+
+## Übungsfälle mit Lösung
+
+### Herr Profit und der lustige Hannes: VA? (Übungsklausur)
+
+**Sachverhalt:** Herr Profit betreibt in Köln die Gaststätte „Zum lustigen Hannes“ mit Erlaubnis von 2024. Ab Januar 2025 zeigt er mittags auf einer kleinen Bühne Darbietungen leicht bekleideter Frauen, ohne Absprache mit den Behörden. Minderjährige Schüler kommen nach dem Unterricht, Alkohol wird auch an sie ausgeschenkt. Das Ordnungsamt ermittelt; Herr Profit äußert sich trotz Aufforderung nicht. Der Oberbürgermeister der Stadt Köln entzieht ihm per Bescheid die Erlaubnis.
+
+**Aufgabe:** Prüfe gutachterlich, um was für eine verwaltungsrechtliche Maßnahme es sich bei der Aufhebung der Gaststättenerlaubnis handelt.
+
+**Lösung:** Fraglich ist, ob die Aufhebung der Gaststättenerlaubnis ein Verwaltungsakt im Sinne des § 35 Satz 1 VwVfG ist. Maßnahme ist jedes zielgerichtete Handeln einer Behörde; der Entzug per Bescheid ist eine Maßnahme. Behörde ist jede Stelle, die Aufgaben der öffentlichen Verwaltung wahrnimmt (§ 1 Abs. 2 VwVfG); der Oberbürgermeister handelt als Behörde. Die Maßnahme ist öffentlich-rechtlich, denn § 15 GastG berechtigt ausschließlich einen Hoheitsträger (modifizierte Subjektstheorie). Eine Regelung liegt vor, denn die Erlaubnis wird verbindlich aufgehoben (Rechtsgestaltung). Es geht um einen konkreten Fall gegenüber einer bestimmten Person, Herrn Profit (Einzelfall). Die Entscheidung wirkt nach außen auf ihn (Außenwirkung). Somit ist die Aufhebung ein Verwaltungsakt.
+
+### Herr Profit: Durfte die Erlaubnis aufgehoben werden? (Übungsklausur)
+
+**Sachverhalt:** Wie im vorigen Fall: Herr Profit zeigt ohne Absprache mittags Darbietungen leicht bekleideter Frauen, minderjährige Schüler schauen zu, Alkohol (nicht nur Bier) wird auch an sie ausgeschenkt. Er wurde zur Stellungnahme aufgefordert und hat sich nicht geäußert. Er meint, die Entscheidung treffe ihn aus heiterem Himmel, und Verhältnismäßigkeit und Ermessen seien nicht beachtet worden.
+
+**Aufgabe:** Prüfe, ob die Voraussetzungen für die Aufhebung vorliegen. Muss hier Ermessen ausgeübt und die Verhältnismäßigkeit geprüft werden? Abwandlung: Die Zustände bestanden schon vor Erteilung der Erlaubnis. Welche Vorschrift passt dann?
+
+**Lösung:** Ermächtigungsgrundlage ist § 15 Abs. 2 GastG; als Spezialgesetz geht er § 49 VwVfG vor. Formell: Herr Profit wurde zur Stellungnahme aufgefordert; damit hatte er Gelegenheit zur Äußerung (§ 28 Abs. 1 VwVfG). Sein Schweigen ändert daran nichts, die Entscheidung kam nicht aus heiterem Himmel. Materiell: Nach Erteilung der Erlaubnis sind Tatsachen eingetreten, die die Versagung nach § 4 Abs. 1 Nr. 1 GastG rechtfertigen würden: Er schenkt Alkohol an Minderjährige aus und hält den Jugendschutz nicht ein; er leistet dem Alkoholmissbrauch Vorschub. Er ist unzuverlässig. Rechtsfolge: Die Erlaubnis „ist zu widerrufen“; das ist eine gebundene Entscheidung. Die Behörde hat kein Ermessen, eine Ermessensprüfung entfällt; die Abwägung hat der Gesetzgeber selbst getroffen. Die Aufhebung ist rechtmäßig. Abwandlung: Lagen die Versagungsgründe schon bei Erteilung vor, war die Erlaubnis von Anfang an rechtswidrig; dann ist sie nach § 15 Abs. 1 GastG zurückzunehmen.
+
+### Klagefrist berechnen
+
+**Sachverhalt:** Die Stadt K schickt Frau S einen Gebührenbescheid. Er wird am Montag, 02.03.2026, zur Post gegeben. Eine Rechtsbehelfsbelehrung ist dabei. Frau S will klagen.
+
+**Aufgabe:** Wann gilt der Bescheid als bekannt gegeben und bis wann muss Frau S Klage erheben? Was wäre ohne Rechtsbehelfsbelehrung?
+
+**Lösung:** Der Bescheid gilt am vierten Tag nach Aufgabe zur Post als bekannt gegeben (§ 41 Abs. 2 VwVfG), also am Freitag, 06.03.2026. Die Klagefrist beträgt einen Monat (§ 74 Abs. 1 VwGO). Der Bekanntgabetag zählt nicht mit; die Frist endet am 06.04.2026. Das ist Ostermontag, ein gesetzlicher Feiertag; die Frist endet daher am nächsten Werktag, Dienstag, 07.04.2026, um 24 Uhr. Ohne Rechtsbehelfsbelehrung könnte Frau S innerhalb eines Jahres klagen (§ 58 Abs. 2 VwGO).
+
+### Drei kleine Ermessensfälle (Teil 2 der Klausur)
+
+**Sachverhalt:** a) Die Gebührensatzung sieht für eine Sondernutzung 30 bis 100 € vor. Sachbearbeiter B setzt 120 € fest, „weil der Antragsteller so viel Arbeit gemacht hat“. b) Nach einer Kann-Vorschrift könnte die Stadt eine Ausnahme vom Halteverbot erteilen. Sachbearbeiterin C lehnt ab: „Ausnahmen gibt es bei uns grundsätzlich nie.“ c) Die Stadt lehnt die Sondernutzung für einen Infostand ab, weil der Antragsteller in der Zeitung den Bürgermeister kritisiert hat.
+
+**Aufgabe:** Benenne jeweils den Ermessensfehler und begründe kurz.
+
+**Lösung:** a) Ermessensüberschreitung: Die Behörde wählt eine Rechtsfolge außerhalb des gesetzlichen Rahmens (120 € statt höchstens 100 €). b) Ermessensnichtgebrauch: C prüft den Einzelfall gar nicht, sondern wendet eine starre Regel an („nie“); sie übt das Ermessen nicht aus. c) Ermessensfehlgebrauch: Die Ablehnung beruht auf einer sachfremden Erwägung; Kritik am Bürgermeister hat mit dem Zweck der Sondernutzungsregeln nichts zu tun. In allen drei Fällen verstößt die Behörde gegen § 40 VwVfG; die Entscheidungen sind rechtswidrig.
+
+### Halteverbotsschild: VA?
+
+**Sachverhalt:** Die Stadt stellt in der Hauptstraße für eine Baustelle ein Schild „absolutes Halteverbot“ auf. Autofahrer A meint, ein Schild könne kein Verwaltungsakt sein, weil es nicht an ihn persönlich gerichtet sei.
+
+**Aufgabe:** Prüfe, ob das Verkehrszeichen ein Verwaltungsakt ist.
+
+**Lösung:** Fraglich ist, ob das Halteverbotsschild ein VA nach § 35 VwVfG ist. Maßnahme, Behörde, öffentliches Recht, Regelung (Verbot zu halten) und Außenwirkung liegen vor. Problematisch ist der Einzelfall, denn das Schild richtet sich nicht an eine namentlich bestimmte Person. Nach § 35 Satz 2 VwVfG ist aber auch eine Allgemeinverfügung ein VA: Sie richtet sich an einen nach allgemeinen Merkmalen bestimmten oder bestimmbaren Personenkreis. Alle Verkehrsteilnehmer, die diese Stelle der Hauptstraße erreichen, sind bestimmbar. Somit ist das Schild ein VA in Form einer Allgemeinverfügung; A irrt.
+
