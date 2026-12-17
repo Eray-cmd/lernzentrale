@@ -801,6 +801,10 @@ Absätze bilden und bei jedem neuen Prüfungspunkt eine Zeile frei lassen. Zwisc
 
 Nein. Laut Dozent gibt es auch allgemeine Fragen zum Kommunalrecht, dazu mehrere Sachverhalte aus mehreren Bereichen.
 
+**Ein Paragraf einer Satzung ist rechtswidrig, die anderen sind in Ordnung. Was gilt?**
+
+Teilnichtigkeit der Satzung (entsprechend § 139 BGB): Nur der rechtswidrige Teil ist nichtig und muss durch eine rechtmäßige Regelung ersetzt werden. Die übrigen Paragrafen bleiben gültig.
+
 
 ## Übungsfälle mit Lösung
 

@@ -1,5 +1,5 @@
 // Offline-Speicher der Lernzentrale. Bei jeder neuen Version VERSION erhöhen.
-const VERSION = 'lernzentrale-v5';
+const VERSION = 'lernzentrale-v6';
 const FILES = ['./', './index.html', './content.json', './videos.json', './manifest.webmanifest',
   './skript-AVR.txt', './skript-KFM.txt', './skript-KR.txt',
   './marked.min.js', './purify.min.js',

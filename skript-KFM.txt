@@ -540,6 +540,24 @@ Alle Aufgaben aus dem Buchungssatz-Trainer der App, nach Thema. Erst selbst buch
 | Im Dezember bezahlt die Stadt eine Versicherung für das ganze nächste Jahr: 2.400 €. | 19 an 18 | 2.400,00 € |
 | Im Dezember zahlt ein Mieter schon die Januarmiete: 1.200 €. | 18 an 39 | 1.200,00 € |
 
+### Übung vom 06.11. (Klausurniveau)
+
+| Geschäftsvorfall | Buchung | Betrag |
+| --- | --- | --- |
+| B) Für die künftigen Pensionen wird eine Rückstellung gebildet: 100.000 € für das aktive Personal und 100.000 € für die Versorgungsempfänger. | 50 an 25 | 100.000,00 € |
+| (Fortsetzung) | 51 an 25 | 100.000,00 € |
+| C) Pensionen von 5.000 € werden an Ruhestandsbeamte ausgezahlt. Die bestehende Pensionsrückstellung wird dafür in Anspruch genommen. | 51 an 18 | 5.000,00 € |
+| (Fortsetzung) | 25 an 51 | 5.000,00 € |
+| D) Die Miete für angemietete Büroräume von 2.500 € ist fällig und wird gezahlt. | 54 an 18 | 2.500,00 € |
+| E) Für einen Kredit zur Liquiditätssicherung werden 500 € Zinsen und 3.000 € Tilgung überwiesen. | 55 an 18 | 500,00 € |
+| (Fortsetzung) | 33 an 18 | 3.000,00 € |
+| F) Das Stadtmuseum erhält einen Zuschuss für die Wechselausstellung in Höhe von 500 €. | 18 an 41 | 500,00 € |
+| G) Die Museumseintritte bei einer Veranstaltung füllen die Museumskasse mit 2.000 €. | 18 an 44 | 2.000,00 € |
+| H) Das vor fünf Jahren für 10.000.000 € massiv erbaute Verwaltungsgebäude wird abgeschrieben. Nutzungsdauer laut Anlage 18: 80 Jahre. | 57 an 03 | 125.000,00 € |
+| I) Ein Lkw (Anschaffungskosten 60.000 €, Nutzungsdauer 15 Jahre) wurde mit 5.000 € gefördert. Buche die Abschreibung für ein volles Jahr und was sonst noch zu tun ist. | 57 an 07 | 4.000,00 € |
+| (Fortsetzung) | 23 an 41 | 333,33 € |
+| J) Für eine nötige Straßeninstandhaltung wird eine Rückstellung von 10.000 € gebildet. | 52 an 27 | 10.000,00 € |
+
 
 ## Ergänzung vom 17.12.: Fragen und Antworten aus allen Aufnahmen und Unterlagen
 
@@ -790,6 +808,42 @@ Eine kleine Hilfstabelle aufschreiben: Kontenklassen, Plus-Minus-Schema (Aktiv: 
 **Wie ist die KFM-Klausur laut Dozent aufgebaut?**
 
 Rund 40 % sind Buchungssätze (Geschäftsvorfälle, Konten, Soll und Haben). Dazu Haushaltsrecht. Viele Übungen aus dem Unterricht kommen ähnlich wieder, sie haben „Wiedererkennungswert“.
+
+**Zuschuss für den laufenden Betrieb oder für eine Investition: Wie buchst du?**
+
+Laufender Betrieb (z. B. Wechselausstellung): sofort Ertrag, 18 an 41. Investition (z. B. Fahrzeug): Sonderposten, 18 an 23, später Auflösung 23 an 41. Zahlt die Stadt selbst einen Zuschuss aus: 53 an 18.
+
+**Welche Regel gilt laut Dozent bei allen Rückstellungsbuchungen?**
+
+Rückstellung hat nie etwas mit liquiden Mitteln (18) zu tun. Bildung: Aufwand an Rückstellung. Inanspruchnahme: Rückstellung an Aufwand. Auflösung: Rückstellung an 45. Die Zahlung an die Firma ist ein eigener Buchungssatz.
+
+**Pension wird gezahlt, die Pensionsrückstellung wird in Anspruch genommen. Buchungen?**
+
+Zahlung: 51 an 18 (Ruhestand) bzw. 50 an 18 (aktiv). Inanspruchnahme: 25 an 51 bzw. 25 an 50.
+
+**Museumseintritte: Konto 43 oder 44?**
+
+44 (privatrechtliche Leistungsentgelte). Die Anlage 20 wirkt wie 43, aber laut Dozent ist das falsch: 43 ist nur für Gebühren auf Grund einer Satzung. Eintritte stehen auf einem Aushang, sind also privatrechtlich.
+
+**Die Stadt zahlt eine Umlage (z. B. an den Kreis oder Landschaftsverband). Buchungssatz?**
+
+53 an 18 (Transferaufwand). Wer Umlagen zahlt, hat immer 53 an 18. Wer sie bekommt: 18 an 41.
+
+**In welchen Zeilen der Ergebnisrechnung stehen die wichtigsten Konten (Anlage 21)?**
+
+Laut Unterricht: Zeile 2 Zuwendungen und Umlagen (41), Zeile 11 Personal (50), Zeile 14 Abschreibungen (57, auch außerplanmäßige), Zeile 15 Transferaufwand (53), Zeile 16 sonstige ordentliche Aufwendungen (54), Zeile 19 Finanzerträge (46), Zeile 20 Zinsen (55). Tipp: Der fett gedruckte Name des Kontos in Anlage 20 ist auch der Name der Zeile.
+
+**In welchen Zeilen der Finanzrechnung stehen die wichtigsten Zahlungen?**
+
+Laut Unterricht: Zeile 2 Zuwendungen (61), Zeile 8 Zinseinzahlungen (66), Zeile 10 Personal (70), Zeile 13 Zinsauszahlungen (75), Zeile 14 Transfer (73). Investitionen (78): Zeile 24 Grundstücke und Gebäude, Zeile 26 bewegliches Vermögen (Fahrzeug, Tisch), Zeile 29 sonstige (z. B. Software).
+
+**Wo steht, dass ein Zuschuss für einen Vermögensgegenstand als Sonderposten passiviert werden muss?**
+
+Laut Unterricht in § 44 Abs. 5 KomHVO (Passivierungspflicht). Der Dozent erwartet, dass du die Buchung so begründen kannst.
+
+**Wo steht, was alles zum Jahresabschluss gehört?**
+
+In § 95 GO, Absätze 3 und 4. Der Katalog ist groß; laut Dozent kann er nicht alles abfragen.
 
 
 ## Übungsfälle mit Lösung
